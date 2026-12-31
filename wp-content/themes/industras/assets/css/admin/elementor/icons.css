@@ -1,0 +1,886 @@
+
+@font-face {
+  font-family: "industras-icon";
+  src: url("../../../fonts/icons/industras-icon-1.0.11.eot");
+  src: url("../../../fonts/icons/industras-icon-1.0.11.eot?#iefix") format("eot"), url("../../../fonts/icons/industras-icon-1.0.11.woff2") format("woff2"), url("../../../fonts/icons/industras-icon-1.0.11.woff") format("woff"), url("../../../fonts/icons/industras-icon-1.0.11.ttf") format("truetype"), url("../../../fonts/icons/industras-icon-1.0.11.svg#industras-icon-1.0.11") format("svg");
+}
+[class*=industras-icon-] {
+  font-family: "industras-icon";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: normal;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.industras-icon-3d-printer:before {
+  content: "";
+}
+
+.industras-icon-acc1:before {
+  content: "";
+}
+
+.industras-icon-acc2:before {
+  content: "";
+}
+
+.industras-icon-account:before {
+  content: "";
+}
+
+.industras-icon-ask:before {
+  content: "";
+}
+
+.industras-icon-badge1:before {
+  content: "";
+}
+
+.industras-icon-breadcrumb:before {
+  content: "";
+}
+
+.industras-icon-bullet-list-line:before {
+  content: "";
+}
+
+.industras-icon-check1:before {
+  content: "";
+}
+
+.industras-icon-checked:before {
+  content: "";
+}
+
+.industras-icon-circle-o:before {
+  content: "";
+}
+
+.industras-icon-clock:before {
+  content: "";
+}
+
+.industras-icon-connection:before {
+  content: "";
+}
+
+.industras-icon-conveyor:before {
+  content: "";
+}
+
+.industras-icon-copy:before {
+  content: "";
+}
+
+.industras-icon-eco-car:before {
+  content: "";
+}
+
+.industras-icon-eco-friendly:before {
+  content: "";
+}
+
+.industras-icon-exp:before {
+  content: "";
+}
+
+.industras-icon-factory:before {
+  content: "";
+}
+
+.industras-icon-factory2:before {
+  content: "";
+}
+
+.industras-icon-filters:before {
+  content: "";
+}
+
+.industras-icon-freeship:before {
+  content: "";
+}
+
+.industras-icon-happy:before {
+  content: "";
+}
+
+.industras-icon-information1:before {
+  content: "";
+}
+
+.industras-icon-instagram-o:before {
+  content: "";
+}
+
+.industras-icon-large-o:before {
+  content: "";
+}
+
+.industras-icon-linkedin-in:before {
+  content: "";
+}
+
+.industras-icon-list-ul:before {
+  content: "";
+}
+
+.industras-icon-machinery:before {
+  content: "";
+}
+
+.industras-icon-mail:before {
+  content: "";
+}
+
+.industras-icon-management:before {
+  content: "";
+}
+
+.industras-icon-medal:before {
+  content: "";
+}
+
+.industras-icon-menu-bar:before {
+  content: "";
+}
+
+.industras-icon-mountain:before {
+  content: "";
+}
+
+.industras-icon-movies:before {
+  content: "";
+}
+
+.industras-icon-phone-call:before {
+  content: "";
+}
+
+.industras-icon-phone:before {
+  content: "";
+}
+
+.industras-icon-phone1:before {
+  content: "";
+}
+
+.industras-icon-phone2:before {
+  content: "";
+}
+
+.industras-icon-play-fill:before {
+  content: "";
+}
+
+.industras-icon-play:before {
+  content: "";
+}
+
+.industras-icon-plus-m:before {
+  content: "";
+}
+
+.industras-icon-post-on:before {
+  content: "";
+}
+
+.industras-icon-quote1:before {
+  content: "";
+}
+
+.industras-icon-quote2:before {
+  content: "";
+}
+
+.industras-icon-renewable-energy:before {
+  content: "";
+}
+
+.industras-icon-reply-line:before {
+  content: "";
+}
+
+.industras-icon-service1:before {
+  content: "";
+}
+
+.industras-icon-setting:before {
+  content: "";
+}
+
+.industras-icon-share-all:before {
+  content: "";
+}
+
+.industras-icon-share1:before {
+  content: "";
+}
+
+.industras-icon-shopping-bag:before {
+  content: "";
+}
+
+.industras-icon-shoppingcart-o:before {
+  content: "";
+}
+
+.industras-icon-skill:before {
+  content: "";
+}
+
+.industras-icon-sliders-v:before {
+  content: "";
+}
+
+.industras-icon-square-o:before {
+  content: "";
+}
+
+.industras-icon-start1:before {
+  content: "";
+}
+
+.industras-icon-tags:before {
+  content: "";
+}
+
+.industras-icon-th-large-o:before {
+  content: "";
+}
+
+.industras-icon-thunder:before {
+  content: "";
+}
+
+.industras-icon-two-line:before {
+  content: "";
+}
+
+.industras-icon-unchecked:before {
+  content: "";
+}
+
+.industras-icon-worker:before {
+  content: "";
+}
+
+.industras-icon-wrench:before {
+  content: "";
+}
+
+.industras-icon-adobe:before {
+  content: "";
+}
+
+.industras-icon-amazon:before {
+  content: "";
+}
+
+.industras-icon-android:before {
+  content: "";
+}
+
+.industras-icon-angular:before {
+  content: "";
+}
+
+.industras-icon-apper:before {
+  content: "";
+}
+
+.industras-icon-apple:before {
+  content: "";
+}
+
+.industras-icon-atlassian:before {
+  content: "";
+}
+
+.industras-icon-behance:before {
+  content: "";
+}
+
+.industras-icon-bitbucket:before {
+  content: "";
+}
+
+.industras-icon-bitcoin:before {
+  content: "";
+}
+
+.industras-icon-bity:before {
+  content: "";
+}
+
+.industras-icon-bluetooth:before {
+  content: "";
+}
+
+.industras-icon-btc:before {
+  content: "";
+}
+
+.industras-icon-centos:before {
+  content: "";
+}
+
+.industras-icon-chrome:before {
+  content: "";
+}
+
+.industras-icon-codepen:before {
+  content: "";
+}
+
+.industras-icon-cpanel:before {
+  content: "";
+}
+
+.industras-icon-discord:before {
+  content: "";
+}
+
+.industras-icon-dochub:before {
+  content: "";
+}
+
+.industras-icon-docker:before {
+  content: "";
+}
+
+.industras-icon-dribbble:before {
+  content: "";
+}
+
+.industras-icon-dropbox:before {
+  content: "";
+}
+
+.industras-icon-drupal:before {
+  content: "";
+}
+
+.industras-icon-ebay:before {
+  content: "";
+}
+
+.industras-icon-facebook-f:before {
+  content: "";
+}
+
+.industras-icon-facebook-o:before {
+  content: "";
+}
+
+.industras-icon-facebook:before {
+  content: "";
+}
+
+.industras-icon-figma:before {
+  content: "";
+}
+
+.industras-icon-firefox:before {
+  content: "";
+}
+
+.industras-icon-google-plus:before {
+  content: "";
+}
+
+.industras-icon-google:before {
+  content: "";
+}
+
+.industras-icon-grunt:before {
+  content: "";
+}
+
+.industras-icon-gulp:before {
+  content: "";
+}
+
+.industras-icon-html5:before {
+  content: "";
+}
+
+.industras-icon-joomla:before {
+  content: "";
+}
+
+.industras-icon-link-brand:before {
+  content: "";
+}
+
+.industras-icon-linkedin:before {
+  content: "";
+}
+
+.industras-icon-mailchimp:before {
+  content: "";
+}
+
+.industras-icon-opencart:before {
+  content: "";
+}
+
+.industras-icon-paypal:before {
+  content: "";
+}
+
+.industras-icon-pinterest-p:before {
+  content: "";
+}
+
+.industras-icon-reddit:before {
+  content: "";
+}
+
+.industras-icon-skype:before {
+  content: "";
+}
+
+.industras-icon-slack:before {
+  content: "";
+}
+
+.industras-icon-snapchat:before {
+  content: "";
+}
+
+.industras-icon-spotify:before {
+  content: "";
+}
+
+.industras-icon-trello:before {
+  content: "";
+}
+
+.industras-icon-twitter:before {
+  content: "";
+}
+
+.industras-icon-vimeo:before {
+  content: "";
+}
+
+.industras-icon-whatsapp:before {
+  content: "";
+}
+
+.industras-icon-wordpress:before {
+  content: "";
+}
+
+.industras-icon-yoast:before {
+  content: "";
+}
+
+.industras-icon-youtube:before {
+  content: "";
+}
+
+.industras-icon-360:before {
+  content: "";
+}
+
+.industras-icon-Check-mark:before {
+  content: "";
+}
+
+.industras-icon-Clip-path-group:before {
+  content: "";
+}
+
+.industras-icon-Mail:before {
+  content: "";
+}
+
+.industras-icon-Online_Support:before {
+  content: "";
+}
+
+.industras-icon-arrow-down:before {
+  content: "";
+}
+
+.industras-icon-arrow-left:before {
+  content: "";
+}
+
+.industras-icon-arrow-right:before {
+  content: "";
+}
+
+.industras-icon-arrow-up:before {
+  content: "";
+}
+
+.industras-icon-bars:before {
+  content: "";
+}
+
+.industras-icon-bullet-list-line2:before {
+  content: "";
+}
+
+.industras-icon-caret-down:before {
+  content: "";
+}
+
+.industras-icon-caret-left:before {
+  content: "";
+}
+
+.industras-icon-caret-right:before {
+  content: "";
+}
+
+.industras-icon-caret-up:before {
+  content: "";
+}
+
+.industras-icon-cart-1:before {
+  content: "";
+}
+
+.industras-icon-cart-empty:before {
+  content: "";
+}
+
+.industras-icon-cart:before {
+  content: "";
+}
+
+.industras-icon-check-square:before {
+  content: "";
+}
+
+.industras-icon-chevron-down:before {
+  content: "";
+}
+
+.industras-icon-chevron-left:before {
+  content: "";
+}
+
+.industras-icon-chevron-right:before {
+  content: "";
+}
+
+.industras-icon-chevron-up:before {
+  content: "";
+}
+
+.industras-icon-circle:before {
+  content: "";
+}
+
+.industras-icon-cloud-download-alt:before {
+  content: "";
+}
+
+.industras-icon-comment:before {
+  content: "";
+}
+
+.industras-icon-comments:before {
+  content: "";
+}
+
+.industras-icon-compare:before {
+  content: "";
+}
+
+.industras-icon-credit-card:before {
+  content: "";
+}
+
+.industras-icon-delivery-truck:before {
+  content: "";
+}
+
+.industras-icon-dot-circle:before {
+  content: "";
+}
+
+.industras-icon-edit:before {
+  content: "";
+}
+
+.industras-icon-envelope:before {
+  content: "";
+}
+
+.industras-icon-expand-alt:before {
+  content: "";
+}
+
+.industras-icon-external-link-alt:before {
+  content: "";
+}
+
+.industras-icon-eye_1:before {
+  content: "";
+}
+
+.industras-icon-file-alt:before {
+  content: "";
+}
+
+.industras-icon-file-archive:before {
+  content: "";
+}
+
+.industras-icon-filter:before {
+  content: "";
+}
+
+.industras-icon-fire1:before {
+  content: "";
+}
+
+.industras-icon-folder-open:before {
+  content: "";
+}
+
+.industras-icon-folder:before {
+  content: "";
+}
+
+.industras-icon-frown:before {
+  content: "";
+}
+
+.industras-icon-gift:before {
+  content: "";
+}
+
+.industras-icon-grid-view-line:before {
+  content: "";
+}
+
+.industras-icon-grip-horizontal:before {
+  content: "";
+}
+
+.industras-icon-heart-fill:before {
+  content: "";
+}
+
+.industras-icon-heart:before {
+  content: "";
+}
+
+.industras-icon-history:before {
+  content: "";
+}
+
+.industras-icon-home:before {
+  content: "";
+}
+
+.industras-icon-info-circle:before {
+  content: "";
+}
+
+.industras-icon-instagram:before {
+  content: "";
+}
+
+.industras-icon-level-up-alt:before {
+  content: "";
+}
+
+.industras-icon-list:before {
+  content: "";
+}
+
+.industras-icon-map-marker-check:before {
+  content: "";
+}
+
+.industras-icon-meh:before {
+  content: "";
+}
+
+.industras-icon-minus-circle:before {
+  content: "";
+}
+
+.industras-icon-minus:before {
+  content: "";
+}
+
+.industras-icon-mobile-android-alt:before {
+  content: "";
+}
+
+.industras-icon-money-bill:before {
+  content: "";
+}
+
+.industras-icon-money:before {
+  content: "";
+}
+
+.industras-icon-paper-plane:before {
+  content: "";
+}
+
+.industras-icon-pencil-alt:before {
+  content: "";
+}
+
+.industras-icon-plus-circle:before {
+  content: "";
+}
+
+.industras-icon-plus:before {
+  content: "";
+}
+
+.industras-icon-quickview:before {
+  content: "";
+}
+
+.industras-icon-random:before {
+  content: "";
+}
+
+.industras-icon-rating-stroke:before {
+  content: "";
+}
+
+.industras-icon-rating:before {
+  content: "";
+}
+
+.industras-icon-repeat:before {
+  content: "";
+}
+
+.industras-icon-reply-all:before {
+  content: "";
+}
+
+.industras-icon-reply:before {
+  content: "";
+}
+
+.industras-icon-search-plus:before {
+  content: "";
+}
+
+.industras-icon-search:before {
+  content: "";
+}
+
+.industras-icon-shield-check:before {
+  content: "";
+}
+
+.industras-icon-shopping-basket:before {
+  content: "";
+}
+
+.industras-icon-shopping-cart:before {
+  content: "";
+}
+
+.industras-icon-sign-out-alt:before {
+  content: "";
+}
+
+.industras-icon-smile:before {
+  content: "";
+}
+
+.industras-icon-spinner:before {
+  content: "";
+}
+
+.industras-icon-square:before {
+  content: "";
+}
+
+.industras-icon-star:before {
+  content: "";
+}
+
+.industras-icon-store:before {
+  content: "";
+}
+
+.industras-icon-sync:before {
+  content: "";
+}
+
+.industras-icon-sync_alt:before {
+  content: "";
+}
+
+.industras-icon-tachometer-alt:before {
+  content: "";
+}
+
+.industras-icon-th-large:before {
+  content: "";
+}
+
+.industras-icon-th-list:before {
+  content: "";
+}
+
+.industras-icon-thumbtack:before {
+  content: "";
+}
+
+.industras-icon-ticket:before {
+  content: "";
+}
+
+.industras-icon-times-circle:before {
+  content: "";
+}
+
+.industras-icon-times:before {
+  content: "";
+}
+
+.industras-icon-trophy-alt:before {
+  content: "";
+}
+
+.industras-icon-truck1:before {
+  content: "";
+}
+
+.industras-icon-user-headset:before {
+  content: "";
+}
+
+.industras-icon-user-shield:before {
+  content: "";
+}
+
+.industras-icon-user:before {
+  content: "";
+}
+
+.industras-icon-video:before {
+  content: "";
+}
+
+.industras-icon-wishlist-empty:before {
+  content: "";
+}
+
+.industras-icon-wishlist:before {
+  content: "";
+}
+

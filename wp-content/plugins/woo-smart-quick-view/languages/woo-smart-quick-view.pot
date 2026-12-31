@@ -1,0 +1,690 @@
+# Copyright (C) 2026 WPClever
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WPC Smart Quick View for WooCommerce 4.4.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-smart-quick-view\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-02T00:47:36+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: woo-smart-quick-view\n"
+
+#. Plugin Name of the plugin
+#: wpc-smart-quick-view.php
+msgid "WPC Smart Quick View for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wpc-smart-quick-view.php
+msgid "https://wpclever.net/"
+msgstr ""
+
+#. Description of the plugin
+#: wpc-smart-quick-view.php
+msgid "WPC Smart Quick View allows users to get a quick look at products without opening the product page."
+msgstr ""
+
+#. Author of the plugin
+#: wpc-smart-quick-view.php
+msgid "WPClever"
+msgstr ""
+
+#. Author URI of the plugin
+#: wpc-smart-quick-view.php
+msgid "https://wpclever.net"
+msgstr ""
+
+#: wpc-smart-quick-view.php:141
+msgid "Title"
+msgstr ""
+
+#: wpc-smart-quick-view.php:142
+msgid "Rating"
+msgstr ""
+
+#: wpc-smart-quick-view.php:143
+msgid "Price"
+msgstr ""
+
+#: wpc-smart-quick-view.php:144
+msgid "Availability"
+msgstr ""
+
+#: wpc-smart-quick-view.php:145
+msgid "Short description"
+msgstr ""
+
+#: wpc-smart-quick-view.php:146
+msgid "Add to cart"
+msgstr ""
+
+#: wpc-smart-quick-view.php:147
+msgid "Meta"
+msgstr ""
+
+#: wpc-smart-quick-view.php:148
+msgid "Description"
+msgstr ""
+
+#: wpc-smart-quick-view.php:149
+msgid "Weight"
+msgstr ""
+
+#: wpc-smart-quick-view.php:150
+msgid "Dimensions"
+msgstr ""
+
+#: wpc-smart-quick-view.php:151
+msgid "Additional information"
+msgstr ""
+
+#: wpc-smart-quick-view.php:499
+#: wpc-smart-quick-view.php:1255
+msgid "View product details"
+msgstr ""
+
+#: wpc-smart-quick-view.php:550
+#: wpc-smart-quick-view.php:1200
+msgid "Quick view"
+msgstr ""
+
+#: wpc-smart-quick-view.php:608
+#: wpc-smart-quick-view.php:637
+msgid "WPC Smart Quick View"
+msgstr ""
+
+#: wpc-smart-quick-view.php:608
+msgid "Smart Quick View"
+msgstr ""
+
+#: wpc-smart-quick-view.php:616
+#: wpc-smart-quick-view.php:657
+#: wpc-smart-quick-view.php:1423
+msgid "Settings"
+msgstr ""
+
+#: wpc-smart-quick-view.php:619
+#: wpc-smart-quick-view.php:661
+#: wpc-smart-quick-view.php:1190
+msgid "Localization"
+msgstr ""
+
+#: wpc-smart-quick-view.php:621
+#: wpc-smart-quick-view.php:639
+msgid "Premium"
+msgstr ""
+
+#: wpc-smart-quick-view.php:643
+msgid "An ultimate quick view solution for WooCommerce."
+msgstr ""
+
+#: wpc-smart-quick-view.php:666
+#: wpc-smart-quick-view.php:1273
+#: wpc-smart-quick-view.php:1424
+msgid "Premium Version"
+msgstr ""
+
+#: wpc-smart-quick-view.php:672
+msgid "Support"
+msgstr ""
+
+#: wpc-smart-quick-view.php:677
+msgid "Essential Kit"
+msgstr ""
+
+#: wpc-smart-quick-view.php:684
+msgid "Settings updated."
+msgstr ""
+
+#: wpc-smart-quick-view.php:721
+msgid "General"
+msgstr ""
+
+#: wpc-smart-quick-view.php:722
+msgid "General settings for quick view button, popup, and sidebar."
+msgstr ""
+
+#: wpc-smart-quick-view.php:725
+msgid "Button type"
+msgstr ""
+
+#: wpc-smart-quick-view.php:728
+msgid "Button"
+msgstr ""
+
+#: wpc-smart-quick-view.php:729
+msgid "Link"
+msgstr ""
+
+#: wpc-smart-quick-view.php:734
+msgid "Use icon"
+msgstr ""
+
+#: wpc-smart-quick-view.php:739
+msgid "Icon on the left"
+msgstr ""
+
+#: wpc-smart-quick-view.php:740
+msgid "Icon on the right"
+msgstr ""
+
+#: wpc-smart-quick-view.php:741
+msgid "Icon only"
+msgstr ""
+
+#: wpc-smart-quick-view.php:742
+#: wpc-smart-quick-view.php:832
+#: wpc-smart-quick-view.php:851
+#: wpc-smart-quick-view.php:860
+#: wpc-smart-quick-view.php:870
+#: wpc-smart-quick-view.php:880
+#: wpc-smart-quick-view.php:915
+#: wpc-smart-quick-view.php:925
+#: wpc-smart-quick-view.php:935
+#: wpc-smart-quick-view.php:1161
+msgid "No"
+msgstr ""
+
+#: wpc-smart-quick-view.php:747
+msgid "Icon"
+msgstr ""
+
+#: wpc-smart-quick-view.php:759
+msgid "Extra CSS class (optional)"
+msgstr ""
+
+#: wpc-smart-quick-view.php:765
+msgid "Add extra CSS class for action button/link, split by one space."
+msgstr ""
+
+#: wpc-smart-quick-view.php:769
+msgid "Position"
+msgstr ""
+
+#: wpc-smart-quick-view.php:774
+msgid "Above title"
+msgstr ""
+
+#: wpc-smart-quick-view.php:775
+msgid "Under title"
+msgstr ""
+
+#: wpc-smart-quick-view.php:776
+msgid "Under rating"
+msgstr ""
+
+#: wpc-smart-quick-view.php:777
+msgid "Under price"
+msgstr ""
+
+#: wpc-smart-quick-view.php:778
+msgid "Above add to cart"
+msgstr ""
+
+#: wpc-smart-quick-view.php:779
+msgid "Under add to cart"
+msgstr ""
+
+#: wpc-smart-quick-view.php:780
+msgid "None (hide it)"
+msgstr ""
+
+#: wpc-smart-quick-view.php:798
+msgid "Shortcode"
+msgstr ""
+
+#. translators: shortcode
+#: wpc-smart-quick-view.php:800
+#, php-format
+msgid "You can add the button manually by using the shortcode %1$s, e.g. %2$s for the product with ID is 99."
+msgstr ""
+
+#: wpc-smart-quick-view.php:804
+msgid "View type"
+msgstr ""
+
+#: wpc-smart-quick-view.php:807
+msgid "Popup"
+msgstr ""
+
+#: wpc-smart-quick-view.php:808
+msgid "Sidebar"
+msgstr ""
+
+#: wpc-smart-quick-view.php:813
+msgid "Popup effect"
+msgstr ""
+
+#: wpc-smart-quick-view.php:816
+msgid "Fade"
+msgstr ""
+
+#: wpc-smart-quick-view.php:817
+msgid "Zoom in"
+msgstr ""
+
+#: wpc-smart-quick-view.php:818
+msgid "Zoom out"
+msgstr ""
+
+#: wpc-smart-quick-view.php:819
+msgid "Newspaper"
+msgstr ""
+
+#: wpc-smart-quick-view.php:820
+msgid "Move horizontal"
+msgstr ""
+
+#: wpc-smart-quick-view.php:821
+msgid "Move from top"
+msgstr ""
+
+#: wpc-smart-quick-view.php:822
+msgid "3d unfold"
+msgstr ""
+
+#: wpc-smart-quick-view.php:823
+msgid "Slide bottom"
+msgstr ""
+
+#: wpc-smart-quick-view.php:828
+msgid "Enable next/previous"
+msgstr ""
+
+#: wpc-smart-quick-view.php:831
+#: wpc-smart-quick-view.php:850
+#: wpc-smart-quick-view.php:859
+#: wpc-smart-quick-view.php:869
+#: wpc-smart-quick-view.php:879
+#: wpc-smart-quick-view.php:914
+#: wpc-smart-quick-view.php:924
+#: wpc-smart-quick-view.php:934
+#: wpc-smart-quick-view.php:1162
+msgid "Yes"
+msgstr ""
+
+#: wpc-smart-quick-view.php:834
+msgid "Enable the next/previous button to navigate to other products."
+msgstr ""
+
+#: wpc-smart-quick-view.php:838
+msgid "Sidebar position"
+msgstr ""
+
+#: wpc-smart-quick-view.php:841
+msgid "Right"
+msgstr ""
+
+#: wpc-smart-quick-view.php:842
+msgid "Left"
+msgstr ""
+
+#: wpc-smart-quick-view.php:847
+msgid "Sidebar heading"
+msgstr ""
+
+#: wpc-smart-quick-view.php:856
+msgid "Back to close"
+msgstr ""
+
+#: wpc-smart-quick-view.php:862
+msgid "Close the popup when pressing on the browser's back button."
+msgstr ""
+
+#: wpc-smart-quick-view.php:866
+msgid "Auto close"
+msgstr ""
+
+#: wpc-smart-quick-view.php:872
+msgid "Auto close the popup after adding a product to the cart."
+msgstr ""
+
+#: wpc-smart-quick-view.php:876
+msgid "Use perfect-scrollbar"
+msgstr ""
+
+#. translators: link
+#: wpc-smart-quick-view.php:882
+#, php-format
+msgid "Read more about %s."
+msgstr ""
+
+#: wpc-smart-quick-view.php:886
+msgid "Categories"
+msgstr ""
+
+#: wpc-smart-quick-view.php:902
+msgid "All categories"
+msgstr ""
+
+#: wpc-smart-quick-view.php:907
+msgid "Only show the Quick View button for products in selected categories."
+msgstr ""
+
+#: wpc-smart-quick-view.php:911
+msgid "Enable for archive"
+msgstr ""
+
+#: wpc-smart-quick-view.php:917
+msgid "Enable quick view for products on shop/archive page."
+msgstr ""
+
+#: wpc-smart-quick-view.php:921
+msgid "Enable for mini-cart"
+msgstr ""
+
+#: wpc-smart-quick-view.php:927
+msgid "Enable quick view for products on mini-cart."
+msgstr ""
+
+#: wpc-smart-quick-view.php:931
+msgid "Enable for cart page"
+msgstr ""
+
+#: wpc-smart-quick-view.php:937
+msgid "Enable quick view for products on the cart page."
+msgstr ""
+
+#: wpc-smart-quick-view.php:944
+msgid "Content"
+msgstr ""
+
+#. translators: link
+#: wpc-smart-quick-view.php:947
+#, php-format
+msgid "Below settings are available on Premium Version only, click %s to buy, just $29!"
+msgstr ""
+
+#. translators: link
+#: wpc-smart-quick-view.php:947
+msgid "here"
+msgstr ""
+
+#: wpc-smart-quick-view.php:949
+msgid "Settings for product content and layout in quick view."
+msgstr ""
+
+#: wpc-smart-quick-view.php:954
+msgid "Images"
+msgstr ""
+
+#: wpc-smart-quick-view.php:957
+msgid "Product image & Product gallery images"
+msgstr ""
+
+#: wpc-smart-quick-view.php:958
+msgid "Product image"
+msgstr ""
+
+#: wpc-smart-quick-view.php:959
+msgid "Product gallery images"
+msgstr ""
+
+#: wpc-smart-quick-view.php:964
+msgid "Image size"
+msgstr ""
+
+#: wpc-smart-quick-view.php:995
+msgid "Product images effect"
+msgstr ""
+
+#: wpc-smart-quick-view.php:998
+msgid "None"
+msgstr ""
+
+#: wpc-smart-quick-view.php:999
+msgid "Fancybox"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1000
+msgid "Zoom"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1005
+msgid "Product summary"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1007
+msgid "Choose fields that you want to show on the quick view popup. You also can drag/drop to rearrange these fields."
+msgstr ""
+
+#: wpc-smart-quick-view.php:1044
+#: wpc-smart-quick-view.php:1091
+#: wpc-smart-quick-view.php:1561
+msgid "Custom attribute"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1048
+#: wpc-smart-quick-view.php:1089
+#: wpc-smart-quick-view.php:1565
+msgid "Custom field"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1052
+#: wpc-smart-quick-view.php:1093
+#: wpc-smart-quick-view.php:1569
+msgid "Custom text/shortcode"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1066
+msgid "Default"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1077
+msgid "Attributes"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1087
+msgid "Custom"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1097
+msgid "+ Add"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1103
+msgid "Add to cart button"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1106
+msgid "Like archive page"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1107
+msgid "Like single page"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1109
+msgid "Choose the functionally for the add to cart button."
+msgstr ""
+
+#: wpc-smart-quick-view.php:1113
+#: wpc-smart-quick-view.php:1238
+msgid "Suggested products"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1119
+msgid "Related products"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1124
+msgid "Upsells products"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1129
+msgid "Cross-sells products"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1134
+msgid "Wishlist"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1142
+msgid "Compare"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1158
+msgid "View details button"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1172
+#: wpc-smart-quick-view.php:1262
+msgid "Save Changes"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1182
+#: wpc-smart-quick-view.php:1267
+msgid "Import / Export"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1191
+msgid "Leave blank to use the default text and its equivalent translation in multiple languages."
+msgstr ""
+
+#: wpc-smart-quick-view.php:1194
+msgid "Button text"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1205
+msgid "Close"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1211
+#: wpc-smart-quick-view.php:1378
+msgid "Close (Esc)"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1216
+msgid "Next"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1222
+#: wpc-smart-quick-view.php:1380
+msgid "Next (Right arrow key)"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1227
+msgid "Previous"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1233
+#: wpc-smart-quick-view.php:1381
+msgid "Previous (Left arrow key)"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1244
+msgid "You may also like&hellip;"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1249
+msgid "View details text"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1275
+msgid "Get the Premium Version just $29!"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1280
+msgid "Extra features for Premium Version:"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1284
+msgid "Add fancybox/zoom effect for product images."
+msgstr ""
+
+#: wpc-smart-quick-view.php:1286
+msgid "Show/hide or re-arrange the part of content in the popup."
+msgstr ""
+
+#: wpc-smart-quick-view.php:1288
+msgid "Add \"View Product Details\" button."
+msgstr ""
+
+#: wpc-smart-quick-view.php:1290
+msgid "Get the lifetime update & premium support."
+msgstr ""
+
+#: wpc-smart-quick-view.php:1440
+msgid "Community support"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1485
+msgid "Before thumbnails"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1486
+msgid "After thumbnails"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1487
+msgid "Before summary"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1488
+msgid "After summary"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1489
+msgid "Before title"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1490
+msgid "After title"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1491
+msgid "Before rating"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1492
+msgid "After rating"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1493
+msgid "Before price"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1494
+msgid "After price"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1495
+msgid "Before excerpt"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1496
+msgid "After excerpt"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1497
+msgid "Before meta"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1498
+msgid "After meta"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1499
+msgid "Before suggested products"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1500
+msgid "After suggested products"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1583
+msgid "move"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1597
+msgid "name"
+msgstr ""
+
+#: wpc-smart-quick-view.php:1600
+msgid "label"
+msgstr ""

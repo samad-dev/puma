@@ -1,0 +1,6525 @@
+# <!=Copyright (C) 2025 Themelexus
+# This file is distributed under the GNU General Public License v2 or later.=!>
+msgid ""
+msgstr ""
+"Project-Id-Version: Industras 1.0.11\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/industras\n"
+"POT-Creation-Date: 2025-06-14 04:25:37+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <EMAIL@ADDRESS>\n"
+"X-Generator: grunt-wp-i18n 1.0.3\n"
+
+#: inc/class-customize.php:265 inc/class-customize.php:284
+#: inc/class-customize.php:303 inc/class-customize.php:322
+msgid "1"
+msgstr ""
+
+#: inc/class-customize.php:266 inc/class-customize.php:285
+#: inc/class-customize.php:304 inc/class-customize.php:323
+msgid "2"
+msgstr ""
+
+#: inc/class-customize.php:267 inc/class-customize.php:286
+#: inc/class-customize.php:305 inc/class-customize.php:324
+msgid "3"
+msgstr ""
+
+#: inc/class-customize.php:268 inc/class-customize.php:287
+#: inc/class-customize.php:306 inc/class-customize.php:325
+msgid "4"
+msgstr ""
+
+#: 404.php:9
+msgid "404 Page not found"
+msgstr ""
+
+#: 404.php:13
+msgid "Oops! Page not found!"
+msgstr ""
+
+#: 404.php:14
+msgid ""
+"You are here because you entered the address of a page that no longer "
+"exists or has been moved to a different address"
+msgstr ""
+
+#: 404.php:16
+msgid "Back The Homepage"
+msgstr ""
+
+#: comments.php:12
+msgid "Leave A Comment"
+msgstr ""
+
+#: comments.php:29
+msgid "Comment Navigation Above"
+msgstr ""
+
+#: comments.php:30 comments.php:51
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:31 comments.php:52
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: comments.php:32 comments.php:53
+msgid "Newer Comments &rarr;"
+msgstr ""
+
+#: comments.php:50
+msgid "Comment Navigation Below"
+msgstr ""
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:71
+msgid "Message"
+msgstr ""
+
+#: content-none.php:3
+msgid "Nothing Found"
+msgstr ""
+
+#: content-none.php:12
+#. translators: 1: URL
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: content-none.php:18
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: content-none.php:23
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: inc/cf7/class-cf7.php:127
+msgid "Date format that the sender entered is invalid"
+msgstr ""
+
+#: inc/cf7/class-cf7.php:128
+msgid "Please enter a date in YYYY-MM-DD format."
+msgstr ""
+
+#: inc/cf7/class-cf7.php:135
+msgid "time"
+msgstr ""
+
+#: inc/cf7/class-cf7.php:143
+msgid "Generate a form-tag for a time input field"
+msgstr ""
+
+#: inc/cf7/class-cf7.php:153 inc/cf7/class-cf7.php:156
+msgid "Field type"
+msgstr ""
+
+#: inc/cf7/class-cf7.php:157
+msgid "Required field"
+msgstr ""
+
+#: inc/cf7/class-cf7.php:163 inc/elementor/widgets/team-box.php:151
+#: inc/elementor/widgets/team-box.php:331
+#: inc/elementor/widgets/testimonial.php:133
+#: inc/elementor/widgets/testimonial.php:737 inc/template-functions.php:1198
+#: woocommerce/single-product-reviews.php:129
+msgid "Name"
+msgstr ""
+
+#: inc/cf7/class-cf7.php:168
+msgid "Default value"
+msgstr ""
+
+#: inc/cf7/class-cf7.php:174
+msgid "Id attribute"
+msgstr ""
+
+#: inc/cf7/class-cf7.php:179
+msgid "Class attribute"
+msgstr ""
+
+#: inc/cf7/class-cf7.php:191
+msgid "Insert Tag"
+msgstr ""
+
+#: inc/class-breadcrumb.php:85 inc/template-functions.php:1267
+msgid "Home"
+msgstr ""
+
+#: inc/class-breadcrumb.php:327
+msgid "Found <em>%d</em> resuilts"
+msgstr ""
+
+#: inc/class-customize.php:17
+msgid "Select Banner"
+msgstr ""
+
+#: inc/class-customize.php:42
+msgid "Select Page"
+msgstr ""
+
+#: inc/class-customize.php:64
+msgid "Select Block"
+msgstr ""
+
+#: inc/class-customize.php:88 inc/elementor/widgets/contactform.php:39
+msgid "Please select form"
+msgstr ""
+
+#: inc/class-customize.php:97 inc/elementor/widgets/contactform.php:48
+msgid "No contact forms found"
+msgstr ""
+
+#: inc/class-customize.php:159
+msgid "Blog"
+msgstr ""
+
+#: inc/class-customize.php:166 inc/class-customize.php:401
+#: inc/class-customize.php:777 inc/class-customize.php:858
+msgid "Archive"
+msgstr ""
+
+#: inc/class-customize.php:180
+msgid "Show Top Block"
+msgstr ""
+
+#: inc/class-customize.php:183 inc/class-customize.php:215
+#: inc/elementor/base_widgets.php:622 inc/elementor/base_widgets.php:648
+#: inc/elementor/base_widgets.php:666 inc/elementor/base_widgets.php:698
+#: inc/megamenu/includes/hook-functions.php:191
+#: inc/megamenu/includes/hook-functions.php:217
+msgid "No"
+msgstr ""
+
+#: inc/class-customize.php:184 inc/class-customize.php:216
+#: inc/elementor/base_widgets.php:621 inc/elementor/base_widgets.php:647
+#: inc/elementor/base_widgets.php:665 inc/elementor/base_widgets.php:697
+#: inc/megamenu/includes/hook-functions.php:190
+#: inc/megamenu/includes/hook-functions.php:201
+#: inc/megamenu/includes/hook-functions.php:218
+msgid "Yes"
+msgstr ""
+
+#: inc/class-customize.php:196
+msgid "Choose Block"
+msgstr ""
+
+#: inc/class-customize.php:198
+msgid "Block will take templates name prefix is \"Blog\""
+msgstr ""
+
+#: inc/class-customize.php:212
+msgid "Exclude Sticky Post"
+msgstr ""
+
+#: inc/class-customize.php:228 inc/class-customize.php:361
+#: inc/class-customize.php:466
+msgid "Sidebar Position"
+msgstr ""
+
+#: inc/class-customize.php:231 inc/class-customize.php:364
+#: inc/class-customize.php:698 inc/class-customize.php:751
+#: inc/elementor/base_widgets.php:250 inc/elementor/base_widgets.php:273
+#: inc/elementor/base_widgets.php:1664
+#: inc/elementor/class-section-sticky.php:65
+#: inc/elementor/widgets/pricing.php:111 inc/elementor/widgets/products.php:252
+#: inc/elementor/widgets/products.php:278 inc/elementor/widgets/project.php:223
+#: inc/elementor/widgets/service.php:222
+msgid "None"
+msgstr ""
+
+#: inc/class-customize.php:232 inc/class-customize.php:365
+#: inc/class-customize.php:469 inc/elementor/base_widgets.php:1047
+#: inc/elementor/base_widgets.php:1169 inc/elementor/base_widgets.php:1528
+#: inc/elementor/base_widgets.php:1733
+#: inc/elementor/custom-widgets/counter.php:13
+#: inc/elementor/custom-widgets/image-box.php:232
+#: inc/elementor/custom-widgets/image-box.php:479
+#: inc/elementor/widgets/brand.php:176 inc/elementor/widgets/breadcrumb.php:115
+#: inc/elementor/widgets/call-to-action.php:331
+#: inc/elementor/widgets/call-to-action.php:460
+#: inc/elementor/widgets/contactform.php:77
+#: inc/elementor/widgets/countdown.php:347
+#: inc/elementor/widgets/countdown.php:392
+#: inc/elementor/widgets/heading.php:189
+#: inc/elementor/widgets/image-gallery.php:387
+#: inc/elementor/widgets/image-hotspots.php:298
+#: inc/elementor/widgets/image-hotspots.php:582
+#: inc/elementor/widgets/mailchimp.php:369
+#: inc/elementor/widgets/nav-menu.php:103 inc/elementor/widgets/pricing.php:887
+#: inc/elementor/widgets/product-categories.php:704
+#: inc/elementor/widgets/product-categories.php:868
+#: inc/elementor/widgets/product-categories.php:922
+#: inc/elementor/widgets/project.php:430 inc/elementor/widgets/project.php:480
+#: inc/elementor/widgets/project.php:566 inc/elementor/widgets/project.php:652
+#: inc/elementor/widgets/service.php:530 inc/elementor/widgets/service.php:616
+#: inc/elementor/widgets/service.php:721
+#: inc/elementor/widgets/slide-scrolling.php:176
+#: inc/elementor/widgets/testimonial.php:415
+#: inc/elementor/widgets/testimonial.php:441
+#: inc/elementor/widgets/text-carousel.php:151
+#: inc/elementor/widgets/text-scrolling.php:237
+#: inc/elementor/widgets/video.php:96
+msgid "Left"
+msgstr ""
+
+#: inc/class-customize.php:233 inc/class-customize.php:366
+#: inc/class-customize.php:470 inc/elementor/base_widgets.php:1051
+#: inc/elementor/base_widgets.php:1173 inc/elementor/base_widgets.php:1536
+#: inc/elementor/base_widgets.php:1741
+#: inc/elementor/custom-widgets/counter.php:21
+#: inc/elementor/custom-widgets/image-box.php:240
+#: inc/elementor/custom-widgets/image-box.php:487
+#: inc/elementor/widgets/brand.php:184 inc/elementor/widgets/breadcrumb.php:123
+#: inc/elementor/widgets/call-to-action.php:339
+#: inc/elementor/widgets/call-to-action.php:468
+#: inc/elementor/widgets/contactform.php:85
+#: inc/elementor/widgets/countdown.php:355
+#: inc/elementor/widgets/countdown.php:400
+#: inc/elementor/widgets/heading.php:197
+#: inc/elementor/widgets/image-gallery.php:395
+#: inc/elementor/widgets/image-hotspots.php:299
+#: inc/elementor/widgets/image-hotspots.php:590
+#: inc/elementor/widgets/mailchimp.php:377
+#: inc/elementor/widgets/nav-menu.php:111 inc/elementor/widgets/pricing.php:895
+#: inc/elementor/widgets/product-categories.php:712
+#: inc/elementor/widgets/product-categories.php:876
+#: inc/elementor/widgets/product-categories.php:930
+#: inc/elementor/widgets/project.php:438 inc/elementor/widgets/project.php:488
+#: inc/elementor/widgets/project.php:574 inc/elementor/widgets/project.php:660
+#: inc/elementor/widgets/service.php:501 inc/elementor/widgets/service.php:538
+#: inc/elementor/widgets/service.php:624 inc/elementor/widgets/service.php:729
+#: inc/elementor/widgets/slide-scrolling.php:184
+#: inc/elementor/widgets/testimonial.php:423
+#: inc/elementor/widgets/testimonial.php:449
+#: inc/elementor/widgets/text-carousel.php:159
+#: inc/elementor/widgets/text-scrolling.php:245
+#: inc/elementor/widgets/video.php:104
+msgid "Right"
+msgstr ""
+
+#: inc/class-customize.php:245
+msgid "Blog style"
+msgstr ""
+
+#: inc/class-customize.php:248
+msgid "Blog Standard"
+msgstr ""
+
+#: inc/class-customize.php:249
+msgid "Blog List"
+msgstr ""
+
+#: inc/class-customize.php:250
+msgid "Blog Grid"
+msgstr ""
+
+#: inc/class-customize.php:262
+msgid "Colunms"
+msgstr ""
+
+#: inc/class-customize.php:281
+msgid "Colunms Laptop"
+msgstr ""
+
+#: inc/class-customize.php:300
+msgid "Colunms Tablet"
+msgstr ""
+
+#: inc/class-customize.php:319
+msgid "Colunms Mobile"
+msgstr ""
+
+#: inc/class-customize.php:348 inc/class-customize.php:497
+msgid "Singular"
+msgstr ""
+
+#: inc/class-customize.php:378
+msgid "Template style"
+msgstr ""
+
+#: inc/class-customize.php:381 inc/elementor/base_widgets.php:1333
+#: inc/elementor/widgets/countdown.php:47
+#: inc/elementor/widgets/link-showcase.php:113
+#: inc/elementor/widgets/posts-grid.php:157
+#: inc/elementor/widgets/product-categories.php:192
+#: inc/elementor/widgets/project.php:207 inc/elementor/widgets/service.php:206
+#: inc/elementor/widgets/vertical-menu.php:128
+msgid "Style 1"
+msgstr ""
+
+#: inc/class-customize.php:382 inc/elementor/base_widgets.php:1334
+#: inc/elementor/widgets/countdown.php:48
+#: inc/elementor/widgets/link-showcase.php:114
+#: inc/elementor/widgets/posts-grid.php:158
+#: inc/elementor/widgets/product-categories.php:193
+#: inc/elementor/widgets/project.php:208 inc/elementor/widgets/service.php:207
+#: inc/elementor/widgets/vertical-menu.php:129
+msgid "Style 2"
+msgstr ""
+
+#: inc/class-customize.php:397
+msgid "Woocommerce"
+msgstr ""
+
+#: inc/class-customize.php:416
+msgid "Banner"
+msgstr ""
+
+#: inc/class-customize.php:418
+msgid "Banner will take templates name prefix is \"Banner\""
+msgstr ""
+
+#: inc/class-customize.php:430
+msgid "Banner Position"
+msgstr ""
+
+#: inc/class-customize.php:433
+msgid "Top Page"
+msgstr ""
+
+#: inc/class-customize.php:434
+msgid "Before Products"
+msgstr ""
+
+#: inc/class-customize.php:448 inc/elementor/widgets/menu-canvas.php:39
+#: inc/elementor/widgets/search.php:38
+msgid "Layout Style"
+msgstr ""
+
+#: inc/class-customize.php:451
+msgid "Sidebar"
+msgstr ""
+
+#: inc/class-customize.php:452
+msgid "Canvas Filter"
+msgstr ""
+
+#: inc/class-customize.php:453
+msgid "Dropdown Filter"
+msgstr ""
+
+#: inc/class-customize.php:454
+msgid "Drawing Filter"
+msgstr ""
+
+#: inc/class-customize.php:483
+msgid "Products pagination"
+msgstr ""
+
+#: inc/class-customize.php:486 inc/elementor/base_widgets.php:1218
+#: inc/elementor/base_widgets.php:1653 inc/elementor/base_widgets.php:1660
+#: inc/elementor/base_widgets.php:1844 inc/elementor/widgets/products.php:253
+msgid "Pagination"
+msgstr ""
+
+#: inc/class-customize.php:487
+msgid "Load More"
+msgstr ""
+
+#: inc/class-customize.php:488
+msgid "Infinit Scroll"
+msgstr ""
+
+#: inc/class-customize.php:512
+msgid "Single Style"
+msgstr ""
+
+#: inc/class-customize.php:515 inc/elementor/base_widgets.php:50
+#: inc/elementor/custom-widgets/button.php:13
+#: inc/elementor/widgets/image-carousel.php:247
+#: inc/elementor/widgets/image-gallery.php:169
+#: inc/elementor/widgets/image-gallery.php:206
+#: inc/elementor/widgets/image-gallery.php:257
+#: inc/elementor/widgets/image-gallery.php:498
+#: inc/elementor/widgets/mailchimp.php:68
+#: inc/elementor/widgets/product-categories.php:636
+#: inc/elementor/widgets/testimonial.php:181
+msgid "Default"
+msgstr ""
+
+#: inc/class-customize.php:516
+msgid "With Background"
+msgstr ""
+
+#: inc/class-customize.php:529
+msgid "Single Sidebar"
+msgstr ""
+
+#: inc/class-customize.php:532 inc/elementor/widgets/testimonial.php:110
+msgid "Hidden"
+msgstr ""
+
+#: inc/class-customize.php:533
+msgid "Show Sidebar"
+msgstr ""
+
+#: inc/class-customize.php:545
+msgid "Gallery Style"
+msgstr ""
+
+#: inc/class-customize.php:548
+msgid "Bottom Thumbnail"
+msgstr ""
+
+#: inc/class-customize.php:549
+msgid "Left Thumbnail"
+msgstr ""
+
+#: inc/class-customize.php:550
+msgid "Right Thumbnail"
+msgstr ""
+
+#: inc/class-customize.php:551
+msgid "Without Thumbnail"
+msgstr ""
+
+#: inc/class-customize.php:552
+msgid "Gallery Thumbnail"
+msgstr ""
+
+#: inc/class-customize.php:553
+msgid "Sticky Content"
+msgstr ""
+
+#: inc/class-customize.php:565
+msgid "Content In Tabs?"
+msgstr ""
+
+#: inc/class-customize.php:566
+msgid "Show content in tabs or accordion .....?"
+msgstr ""
+
+#: inc/class-customize.php:569
+msgid "Default Tabs"
+msgstr ""
+
+#: inc/class-customize.php:570
+msgid "Vertical Tabs"
+msgstr ""
+
+#: inc/class-customize.php:571
+msgid "Accordion"
+msgstr ""
+
+#: inc/class-customize.php:572
+msgid "Expand all"
+msgstr ""
+
+#: inc/class-customize.php:591
+#. translators: %s privacy policy page name and link
+msgid "Security logo"
+msgstr ""
+
+#: inc/class-customize.php:612
+#. translators: %s privacy policy page name and link
+msgid "Single extra description"
+msgstr ""
+
+#: inc/class-customize.php:623
+msgid "Form asking question"
+msgstr ""
+
+#: inc/class-customize.php:640
+msgid "Products per row Laptop"
+msgstr ""
+
+#: inc/class-customize.php:653
+msgid "Products per row tablet"
+msgstr ""
+
+#: inc/class-customize.php:666
+msgid "Products per row mobile"
+msgstr ""
+
+#: inc/class-customize.php:682
+msgid "Products per row list view Laptop"
+msgstr ""
+
+#: inc/class-customize.php:683
+msgid "The number of products in each row of the list view)"
+msgstr ""
+
+#: inc/class-customize.php:693
+msgid "Product Block"
+msgstr ""
+
+#: inc/class-customize.php:718
+msgid "Attributes Show"
+msgstr ""
+
+#: inc/class-customize.php:732
+msgid "Grid - List Layout"
+msgstr ""
+
+#: inc/class-customize.php:735 inc/elementor/widgets/products.php:265
+msgid "Grid"
+msgstr ""
+
+#: inc/class-customize.php:736 inc/elementor/widgets/products.php:266
+msgid "List"
+msgstr ""
+
+#: inc/class-customize.php:748
+msgid "Animation Image Hover"
+msgstr ""
+
+#: inc/class-customize.php:752 inc/elementor/widgets/products.php:279
+#: inc/elementor/widgets/project.php:224 inc/elementor/widgets/service.php:223
+msgid "Bottom to Top"
+msgstr ""
+
+#: inc/class-customize.php:753 inc/elementor/widgets/info-canvas.php:81
+#: inc/elementor/widgets/products.php:280 inc/elementor/widgets/project.php:225
+#: inc/elementor/widgets/service.php:224
+msgid "Top to Bottom"
+msgstr ""
+
+#: inc/class-customize.php:754 inc/elementor/widgets/info-canvas.php:80
+#: inc/elementor/widgets/products.php:281 inc/elementor/widgets/project.php:226
+#: inc/elementor/widgets/service.php:225
+msgid "Right to Left"
+msgstr ""
+
+#: inc/class-customize.php:755 inc/elementor/widgets/info-canvas.php:79
+#: inc/elementor/widgets/products.php:282 inc/elementor/widgets/project.php:227
+#: inc/elementor/widgets/service.php:226
+msgid "Left to Right"
+msgstr ""
+
+#: inc/class-customize.php:756 inc/elementor/widgets/products.php:283
+#: inc/elementor/widgets/project.php:228 inc/elementor/widgets/service.php:227
+msgid "Swap"
+msgstr ""
+
+#: inc/class-customize.php:757 inc/elementor/base_widgets.php:712
+#: inc/elementor/widgets/image-hotspots.php:372
+#: inc/elementor/widgets/products.php:284 inc/elementor/widgets/project.php:229
+#: inc/elementor/widgets/service.php:228
+msgid "Fade"
+msgstr ""
+
+#: inc/class-customize.php:758 inc/elementor/widgets/products.php:285
+#: inc/elementor/widgets/project.php:230 inc/elementor/widgets/service.php:229
+msgid "Zoom In"
+msgstr ""
+
+#: inc/class-customize.php:759 inc/elementor/widgets/products.php:286
+#: inc/elementor/widgets/project.php:231 inc/elementor/widgets/service.php:230
+msgid "Zoom Out"
+msgstr ""
+
+#: inc/class-customize.php:773
+msgid "Service"
+msgstr ""
+
+#: inc/class-customize.php:795
+msgid "Choose service page"
+msgstr ""
+
+#: inc/class-customize.php:803 inc/class-customize.php:884
+#: inc/elementor/widgets/brand.php:153
+#: inc/elementor/widgets/products-recently.php:84
+#: inc/elementor/widgets/products.php:104 inc/elementor/widgets/project.php:101
+#: inc/elementor/widgets/service.php:101
+#: inc/elementor/widgets/slide-scrolling.php:153
+#: inc/elementor/widgets/text-carousel.php:138
+#: inc/elementor/widgets/text-scrolling.php:224
+#: inc/megamenu/includes/hook-functions.php:30
+msgid "Settings"
+msgstr ""
+
+#: inc/class-customize.php:821
+msgid "Service Slug"
+msgstr ""
+
+#: inc/class-customize.php:840
+msgid "Service Label"
+msgstr ""
+
+#: inc/class-customize.php:854 inc/elementor/widgets/project.php:248
+msgid "Project"
+msgstr ""
+
+#: inc/class-customize.php:876
+msgid "Choose project page"
+msgstr ""
+
+#: inc/class-customize.php:902
+msgid "Project Slug"
+msgstr ""
+
+#: inc/class-customize.php:921
+msgid "Project Label"
+msgstr ""
+
+#: inc/class-main.php:212
+msgid "Primary Menu"
+msgstr ""
+
+#: inc/class-main.php:213
+msgid "Handheld Menu"
+msgstr ""
+
+#: inc/class-main.php:214
+msgid "Vertical Menu"
+msgstr ""
+
+#: inc/class-main.php:276 inc/elementor/widgets/pricing.php:1008
+msgid "Small"
+msgstr ""
+
+#: inc/class-main.php:281 inc/elementor/base_widgets.php:886
+#: inc/elementor/base_widgets.php:1347
+#: inc/elementor/custom-widgets/icon-box.php:136
+#: inc/elementor/custom-widgets/image-box.php:374
+#: inc/elementor/widgets/account.php:189 inc/elementor/widgets/brand.php:287
+#: inc/elementor/widgets/call-to-action.php:834
+#: inc/elementor/widgets/call-to-action.php:1045
+#: inc/elementor/widgets/call-to-action.php:1273
+#: inc/elementor/widgets/call-to-action.php:1307
+#: inc/elementor/widgets/heading.php:293
+#: inc/elementor/widgets/info-canvas.php:118
+#: inc/elementor/widgets/language-switcher.php:102
+#: inc/elementor/widgets/link-showcase.php:389
+#: inc/elementor/widgets/link-showcase.php:611
+#: inc/elementor/widgets/link-showcase.php:743
+#: inc/elementor/widgets/mailchimp.php:90
+#: inc/elementor/widgets/mailchimp.php:203
+#: inc/elementor/widgets/mailchimp.php:394
+#: inc/elementor/widgets/menu-canvas.php:71
+#: inc/elementor/widgets/nav-menu.php:178
+#: inc/elementor/widgets/pricing.php:1024 inc/elementor/widgets/process.php:223
+#: inc/elementor/widgets/product-categories.php:363
+#: inc/elementor/widgets/product-categories.php:756
+#: inc/elementor/widgets/product-categories.php:1014
+#: inc/elementor/widgets/service.php:403
+#: inc/elementor/widgets/slide-scrolling.php:293
+#: inc/elementor/widgets/slide-scrolling.php:455
+#: inc/elementor/widgets/team-box.php:451
+#: inc/elementor/widgets/text-carousel.php:233
+#: inc/elementor/widgets/vertical-menu.php:151
+#: inc/elementor/widgets/video.php:177 inc/elementor/widgets/video.php:367
+msgid "Normal"
+msgstr ""
+
+#: inc/class-main.php:286 inc/elementor/widgets/pricing.php:1009
+msgid "Medium"
+msgstr ""
+
+#: inc/class-main.php:291 inc/elementor/widgets/pricing.php:1010
+msgid "Large"
+msgstr ""
+
+#: inc/class-main.php:296
+msgid "Huge"
+msgstr ""
+
+#: inc/class-main.php:320
+msgid "Sidebar Archive"
+msgstr ""
+
+#: inc/class-main.php:325
+msgid "Sidebar Single Post"
+msgstr ""
+
+#: inc/class-main.php:687
+msgid "Post Navigation"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:334
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:335 inc/merlin-config.php:312
+msgid "Install Plugins"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:337
+#. translators: %s: plugin name.
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:339
+#. translators: %s: plugin name.
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:340
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:377
+#. translators: 1: plugin name(s).
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:382
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:387
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:392
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:393
+#: inc/class-tgm-plugin-activation.php:912
+#: inc/class-tgm-plugin-activation.php:2618
+#: inc/class-tgm-plugin-activation.php:3665
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:394
+#: inc/class-tgm-plugin-activation.php:3244
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:395
+#: inc/class-tgm-plugin-activation.php:3037
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:397
+#. translators: 1: plugin name.
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:399
+#. translators: 1: plugin name.
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:401
+#. translators: 1: dashboard link.
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:402
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:403
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:404
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:607
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:608
+msgid "Update Required"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1019
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1019
+#: inc/class-tgm-plugin-activation.php:1022
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1022
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2067
+#. translators: %s: version number
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2358 inc/merlin/class-merlin.php:1121
+msgid "Required"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2361
+msgid "Recommended"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2377
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2380
+msgid "External Source"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2383
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2400
+msgid "Not Installed"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2404
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2406
+#: inc/elementor/widgets/nav-menu.php:307
+msgid "Active"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2412
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2415
+msgid "Requires Update"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2418
+msgid "Update recommended"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2477
+#. translators: 1: number of plugins.
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:2481
+#. translators: 1: number of plugins.
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:2485
+#. translators: 1: number of plugins.
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:2575
+msgid "Installed version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2583
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2595
+msgid "Available version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2618
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2632
+msgid "Plugin"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2633
+msgid "Source"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2634
+#: inc/elementor/class-section-parallax.php:79
+#: inc/elementor/custom-widgets/button.php:9
+msgid "Type"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2638
+msgid "Version"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2639
+msgid "Status"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2688
+#. translators: %2$s: plugin name in screen reader markup
+msgid "Install %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2693
+#. translators: %2$s: plugin name in screen reader markup
+msgid "Update %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2699
+#. translators: %2$s: plugin name in screen reader markup
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2769
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2802 inc/merlin-config.php:280
+#: inc/merlin-config.php:281 inc/merlin-config.php:282
+msgid "Install"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2808
+msgid "Update"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2811 inc/elementor/base_widgets.php:1427
+#: inc/merlin-config.php:284
+msgid "Activate"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2842
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2844
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2885
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2887
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2993
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3019
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3243
+msgid "Plugin activation failed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3583
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3586
+#. translators: 1: plugin name, 2: error message.
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3588
+#. translators: 1: plugin name.
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3592
+msgid ""
+"The installation and activation process is starting. This process may take "
+"a while on some hosts, so please be patient."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3594
+#. translators: 1: plugin name.
+msgid "%s installed and activated successfully."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3594
+#: inc/class-tgm-plugin-activation.php:3602
+msgid "Show Details"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3594
+#: inc/class-tgm-plugin-activation.php:3602
+msgid "Hide Details"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3595
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3597
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3600
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3602
+#. translators: 1: plugin name.
+msgid "%s installed successfully."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3603
+msgid "All installations have been completed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3605
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:33
+msgid "Column Options"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:46
+#: inc/elementor/widgets/image-gallery.php:202
+#: inc/elementor/widgets/image-hotspots.php:459
+msgid "Columns"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:73 inc/elementor/base_widgets.php:94
+#: inc/elementor/widgets/image-gallery.php:229
+#: inc/elementor/widgets/image-hotspots.php:483
+msgid "Column Spacing"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:140 inc/elementor/base_widgets.php:1230
+#: inc/elementor/widgets/banner-carousel.php:538
+#: inc/elementor/widgets/banner-carousel.php:610
+#: inc/elementor/widgets/brand.php:237
+#: inc/elementor/widgets/call-to-action.php:377
+#: inc/elementor/widgets/call-to-action.php:557
+#: inc/elementor/widgets/call-to-action.php:631
+#: inc/elementor/widgets/call-to-action.php:710
+#: inc/elementor/widgets/call-to-action.php:789
+#: inc/elementor/widgets/call-to-action.php:1201
+#: inc/elementor/widgets/countdown.php:296
+#: inc/elementor/widgets/countdown.php:479
+#: inc/elementor/widgets/countdown.php:536
+#: inc/elementor/widgets/image-gallery.php:357
+#: inc/elementor/widgets/image-hotspots.php:436
+#: inc/elementor/widgets/image-hotspots.php:693
+#: inc/elementor/widgets/link-showcase.php:413
+#: inc/elementor/widgets/mailchimp.php:168
+#: inc/elementor/widgets/mailchimp.php:340
+#: inc/elementor/widgets/mailchimp.php:558
+#: inc/elementor/widgets/nav-menu.php:143 inc/elementor/widgets/pricing.php:377
+#: inc/elementor/widgets/pricing.php:445 inc/elementor/widgets/pricing.php:500
+#: inc/elementor/widgets/pricing.php:565 inc/elementor/widgets/pricing.php:860
+#: inc/elementor/widgets/pricing.php:979 inc/elementor/widgets/process.php:191
+#: inc/elementor/widgets/process.php:275
+#: inc/elementor/widgets/product-categories.php:304
+#: inc/elementor/widgets/product-categories.php:650
+#: inc/elementor/widgets/product-categories.php:957
+#: inc/elementor/widgets/product-categories.php:1001
+#: inc/elementor/widgets/product-categories.php:1084
+#: inc/elementor/widgets/products.php:373 inc/elementor/widgets/project.php:256
+#: inc/elementor/widgets/project.php:455 inc/elementor/widgets/service.php:255
+#: inc/elementor/widgets/service.php:371 inc/elementor/widgets/service.php:696
+#: inc/elementor/widgets/slide-scrolling.php:246
+#: inc/elementor/widgets/slide-scrolling.php:267
+#: inc/elementor/widgets/team-box.php:247
+#: inc/elementor/widgets/team-box.php:305
+#: inc/elementor/widgets/testimonial.php:288
+#: inc/elementor/widgets/testimonial.php:557
+#: inc/elementor/widgets/text-carousel.php:183
+#: inc/elementor/widgets/text-scrolling.php:327
+#: inc/elementor/widgets/vertical-menu.php:258
+#: inc/elementor/widgets/video.php:255 inc/elementor/widgets/video.php:506
+msgid "Padding"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:152
+#: inc/elementor/custom-widgets/social-icons.php:9
+#: inc/elementor/widgets/banner-carousel.php:434
+#: inc/elementor/widgets/banner-carousel.php:467
+#: inc/elementor/widgets/banner-carousel.php:550
+#: inc/elementor/widgets/banner-carousel.php:622
+#: inc/elementor/widgets/brand.php:249 inc/elementor/widgets/breadcrumb.php:204
+#: inc/elementor/widgets/call-to-action.php:772
+#: inc/elementor/widgets/call-to-action.php:1213
+#: inc/elementor/widgets/countdown.php:308
+#: inc/elementor/widgets/countdown.php:425
+#: inc/elementor/widgets/countdown.php:492
+#: inc/elementor/widgets/image-carousel.php:232
+#: inc/elementor/widgets/image-gallery.php:369
+#: inc/elementor/widgets/image-hotspots.php:447
+#: inc/elementor/widgets/image-hotspots.php:566
+#: inc/elementor/widgets/image-hotspots.php:682
+#: inc/elementor/widgets/image-hotspots.php:753
+#: inc/elementor/widgets/link-showcase.php:323
+#: inc/elementor/widgets/mailchimp.php:326
+#: inc/elementor/widgets/nav-menu.php:155 inc/elementor/widgets/process.php:167
+#: inc/elementor/widgets/process.php:287
+#: inc/elementor/widgets/product-categories.php:316
+#: inc/elementor/widgets/product-categories.php:662
+#: inc/elementor/widgets/product-categories.php:945
+#: inc/elementor/widgets/product-categories.php:989
+#: inc/elementor/widgets/product-categories.php:1072
+#: inc/elementor/widgets/products.php:386 inc/elementor/widgets/project.php:268
+#: inc/elementor/widgets/project.php:505 inc/elementor/widgets/project.php:591
+#: inc/elementor/widgets/service.php:268 inc/elementor/widgets/service.php:555
+#: inc/elementor/widgets/service.php:684 inc/elementor/widgets/service.php:771
+#: inc/elementor/widgets/slide-scrolling.php:279
+#: inc/elementor/widgets/team-box.php:259
+#: inc/elementor/widgets/team-box.php:316
+#: inc/elementor/widgets/testimonial.php:300
+#: inc/elementor/widgets/testimonial.php:569
+#: inc/elementor/widgets/testimonial.php:721
+#: inc/elementor/widgets/testimonial.php:863
+#: inc/elementor/widgets/testimonial.php:928
+#: inc/elementor/widgets/text-carousel.php:195
+#: inc/elementor/widgets/text-scrolling.php:415
+#: inc/elementor/widgets/vertical-menu.php:342
+#: inc/elementor/widgets/video.php:266 inc/elementor/widgets/video.php:518
+msgid "Margin"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:213
+msgid "Caroseul Options"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:227 inc/elementor/base_widgets.php:237
+msgid "Enable Carousel"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:246
+msgid "Overflow"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:251
+msgid "Overflow to the left"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:252
+msgid "Overflow to the right"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:253
+msgid "Overflow to the center"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:266 inc/elementor/base_widgets.php:756
+msgid "Navigation"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:270
+msgid "Arrows and Dots"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:271 inc/elementor/base_widgets.php:765
+msgid "Arrows"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:272
+msgid "Dots"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:285
+msgid "Custom Navigation"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:319
+msgid "Class Navigation Previous"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:358
+msgid "Class Navigation Next"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:398
+msgid "Previous Arrow Icon"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:464
+msgid "Next Arrow Icon"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:547
+msgid "Additional Options"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:555
+msgid "Items as Group"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:556
+msgid ""
+"Set the number of slides at a time equal to the number of elements per "
+"screen"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:565 inc/elementor/widgets/info-canvas.php:76
+msgid "Direction"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:569
+msgid "Horizontal"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:570
+msgid "Vertical"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:582
+msgid "Vertical Height (px)"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:608
+msgid "Lazyload"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:617
+msgid "Autoplay"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:631
+#: inc/elementor/widgets/text-scrolling.php:297
+msgid "Reverse Direction"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:643
+msgid "Pause on Hover"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:661
+msgid "Pause on Interaction"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:678
+msgid "Autoplay Speed"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:693
+msgid "Infinite Loop"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:707
+msgid "Effect"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:711
+#: inc/elementor/widgets/image-hotspots.php:375
+msgid "Slide"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:724
+msgid "Animation Speed"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:777 inc/elementor/base_widgets.php:1262
+#: inc/elementor/widgets/pricing.php:613 inc/elementor/widgets/pricing.php:920
+#: inc/elementor/widgets/pricing.php:1003
+#: inc/elementor/widgets/testimonial.php:910
+msgid "Size"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:797
+#: inc/elementor/custom-widgets/image-box.php:315
+#: inc/elementor/widgets/account.php:112 inc/elementor/widgets/brand.php:374
+#: inc/elementor/widgets/call-to-action.php:411
+#: inc/elementor/widgets/image-before-after.php:124
+#: inc/elementor/widgets/image-gallery.php:439
+#: inc/elementor/widgets/image-hotspots.php:505
+#: inc/elementor/widgets/info-canvas.php:170
+#: inc/elementor/widgets/process.php:552
+#: inc/elementor/widgets/product-categories.php:123
+#: inc/elementor/widgets/product-categories.php:562
+#: inc/elementor/widgets/slide-scrolling.php:368
+#: inc/elementor/widgets/testimonial.php:253
+#: inc/elementor/widgets/testimonial.php:501
+#: inc/elementor/widgets/testimonial.php:653
+#: inc/elementor/widgets/vertical-menu.php:380
+#: inc/elementor/widgets/video.php:312
+msgid "Width"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:826 inc/elementor/class-custom-css.php:27
+#: inc/elementor/custom-widgets/icon-box.php:49
+#: inc/elementor/widgets/brand.php:409
+#: inc/elementor/widgets/call-to-action.php:289
+#: inc/elementor/widgets/image-before-after.php:156
+#: inc/elementor/widgets/image-gallery.php:461
+#: inc/elementor/widgets/image-hotspots.php:347
+#: inc/elementor/widgets/image-hotspots.php:526
+#: inc/elementor/widgets/info-canvas.php:205
+#: inc/elementor/widgets/link-showcase.php:300
+#: inc/elementor/widgets/process.php:570
+#: inc/elementor/widgets/product-categories.php:204
+#: inc/elementor/widgets/product-categories.php:328
+#: inc/elementor/widgets/product-categories.php:598
+#: inc/elementor/widgets/progress.php:107
+#: inc/elementor/widgets/slide-scrolling.php:403
+#: inc/elementor/widgets/testimonial.php:523
+#: inc/elementor/widgets/video.php:333
+msgid "Height"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:865
+#: inc/elementor/custom-widgets/image-box.php:352
+#: inc/elementor/widgets/banner-carousel.php:422
+#: inc/elementor/widgets/brand.php:273
+#: inc/elementor/widgets/call-to-action.php:389
+#: inc/elementor/widgets/call-to-action.php:1184
+#: inc/elementor/widgets/countdown.php:331
+#: inc/elementor/widgets/image-carousel.php:220
+#: inc/elementor/widgets/image-gallery.php:417
+#: inc/elementor/widgets/image-hotspots.php:555
+#: inc/elementor/widgets/image-hotspots.php:663
+#: inc/elementor/widgets/image-hotspots.php:734
+#: inc/elementor/widgets/link-showcase.php:203
+#: inc/elementor/widgets/link-showcase.php:232
+#: inc/elementor/widgets/link-showcase.php:618
+#: inc/elementor/widgets/link-showcase.php:639
+#: inc/elementor/widgets/link-showcase.php:750
+#: inc/elementor/widgets/link-showcase.php:772
+#: inc/elementor/widgets/mailchimp.php:156
+#: inc/elementor/widgets/mailchimp.php:314
+#: inc/elementor/widgets/mailchimp.php:546
+#: inc/elementor/widgets/pricing.php:1094 inc/elementor/widgets/process.php:203
+#: inc/elementor/widgets/product-categories.php:350
+#: inc/elementor/widgets/project.php:280 inc/elementor/widgets/project.php:370
+#: inc/elementor/widgets/team-box.php:292
+#: inc/elementor/widgets/testimonial.php:479
+#: inc/elementor/widgets/testimonial.php:545
+#: inc/elementor/widgets/text-carousel.php:219
+#: inc/elementor/widgets/vertical-menu.php:246
+#: inc/elementor/widgets/video.php:243 inc/elementor/widgets/video.php:486
+msgid "Border Radius"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:893 inc/elementor/base_widgets.php:930
+#: inc/elementor/base_widgets.php:1283 inc/elementor/base_widgets.php:1354
+#: inc/elementor/base_widgets.php:1434
+#: inc/elementor/custom-widgets/image-box.php:555
+#: inc/elementor/custom-widgets/image-box.php:606
+#: inc/elementor/widgets/account.php:69 inc/elementor/widgets/account.php:196
+#: inc/elementor/widgets/banner-carousel.php:489
+#: inc/elementor/widgets/banner-carousel.php:572
+#: inc/elementor/widgets/brand.php:350 inc/elementor/widgets/countdown.php:414
+#: inc/elementor/widgets/countdown.php:456
+#: inc/elementor/widgets/countdown.php:516
+#: inc/elementor/widgets/header-group.php:81
+#: inc/elementor/widgets/image-carousel.php:200
+#: inc/elementor/widgets/info-canvas.php:125
+#: inc/elementor/widgets/info-canvas.php:147
+#: inc/elementor/widgets/mailchimp.php:210
+#: inc/elementor/widgets/mailchimp.php:486
+#: inc/elementor/widgets/menu-canvas.php:78
+#: inc/elementor/widgets/menu-canvas.php:101
+#: inc/elementor/widgets/pricing.php:478 inc/elementor/widgets/pricing.php:521
+#: inc/elementor/widgets/pricing.php:577 inc/elementor/widgets/pricing.php:633
+#: inc/elementor/widgets/pricing.php:711 inc/elementor/widgets/pricing.php:792
+#: inc/elementor/widgets/process.php:369
+#: inc/elementor/widgets/product-categories.php:762
+#: inc/elementor/widgets/product-categories.php:1020
+#: inc/elementor/widgets/slide-scrolling.php:462
+#: inc/elementor/widgets/team-box.php:339
+#: inc/elementor/widgets/team-box.php:458
+#: inc/elementor/widgets/team-box.php:481
+#: inc/elementor/widgets/testimonial.php:592
+#: inc/elementor/widgets/testimonial.php:689
+#: inc/elementor/widgets/testimonial.php:745
+#: inc/elementor/widgets/testimonial.php:807
+#: inc/elementor/widgets/testimonial.php:851
+#: inc/elementor/widgets/testimonial.php:886
+#: inc/elementor/widgets/text-carousel.php:240
+#: inc/elementor/widgets/text-carousel.php:270
+#: inc/elementor/widgets/text-scrolling.php:185
+#: inc/elementor/widgets/text-scrolling.php:349
+#: inc/elementor/widgets/vertical-menu.php:158
+#: inc/elementor/widgets/vertical-menu.php:292
+#: inc/elementor/widgets/video.php:377 inc/elementor/widgets/video.php:417
+#: inc/elementor/widgets/video.php:542 inc/elementor/widgets/video.php:586
+msgid "Color"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:908 inc/elementor/base_widgets.php:945
+#: inc/elementor/widgets/banner-carousel.php:175
+#: inc/elementor/widgets/brand.php:261
+#: inc/elementor/widgets/call-to-action.php:681
+#: inc/elementor/widgets/call-to-action.php:1064
+#: inc/elementor/widgets/call-to-action.php:1132
+#: inc/elementor/widgets/countdown.php:285
+#: inc/elementor/widgets/countdown.php:467
+#: inc/elementor/widgets/image-hotspots.php:641
+#: inc/elementor/widgets/image-hotspots.php:716
+#: inc/elementor/widgets/mailchimp.php:97
+#: inc/elementor/widgets/mailchimp.php:117
+#: inc/elementor/widgets/mailchimp.php:232
+#: inc/elementor/widgets/mailchimp.php:263
+#: inc/elementor/widgets/mailchimp.php:401
+#: inc/elementor/widgets/mailchimp.php:464
+#: inc/elementor/widgets/pricing.php:431 inc/elementor/widgets/pricing.php:554
+#: inc/elementor/widgets/pricing.php:848 inc/elementor/widgets/pricing.php:968
+#: inc/elementor/widgets/process.php:230 inc/elementor/widgets/process.php:250
+#: inc/elementor/widgets/product-categories.php:371
+#: inc/elementor/widgets/product-categories.php:409
+#: inc/elementor/widgets/product-categories.php:508
+#: inc/elementor/widgets/progress.php:85 inc/elementor/widgets/project.php:292
+#: inc/elementor/widgets/service.php:280
+#: inc/elementor/widgets/testimonial.php:390
+#: inc/elementor/widgets/text-carousel.php:207
+#: inc/elementor/widgets/vertical-menu.php:317
+#: inc/elementor/widgets/video.php:391 inc/elementor/widgets/video.php:430
+msgid "Background Color"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:923 inc/elementor/base_widgets.php:1386
+#: inc/elementor/custom-widgets/icon-box.php:160
+#: inc/elementor/custom-widgets/image-box.php:428
+#: inc/elementor/widgets/account.php:223 inc/elementor/widgets/brand.php:322
+#: inc/elementor/widgets/call-to-action.php:900
+#: inc/elementor/widgets/call-to-action.php:1101
+#: inc/elementor/widgets/call-to-action.php:1332
+#: inc/elementor/widgets/image-hotspots.php:274
+#: inc/elementor/widgets/info-canvas.php:140
+#: inc/elementor/widgets/language-switcher.php:143
+#: inc/elementor/widgets/link-showcase.php:632
+#: inc/elementor/widgets/link-showcase.php:765
+#: inc/elementor/widgets/mailchimp.php:110
+#: inc/elementor/widgets/mailchimp.php:457
+#: inc/elementor/widgets/menu-canvas.php:94
+#: inc/elementor/widgets/nav-menu.php:241
+#: inc/elementor/widgets/pricing.php:1141 inc/elementor/widgets/process.php:243
+#: inc/elementor/widgets/product-categories.php:401
+#: inc/elementor/widgets/product-categories.php:776
+#: inc/elementor/widgets/product-categories.php:1033
+#: inc/elementor/widgets/service.php:431
+#: inc/elementor/widgets/slide-scrolling.php:328
+#: inc/elementor/widgets/slide-scrolling.php:478
+#: inc/elementor/widgets/team-box.php:474
+#: inc/elementor/widgets/text-carousel.php:262
+#: inc/elementor/widgets/vertical-menu.php:193
+#: inc/elementor/widgets/video.php:197 inc/elementor/widgets/video.php:407
+msgid "Hover"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:959
+#: inc/elementor/custom-widgets/icon-box.php:143
+#: inc/elementor/widgets/call-to-action.php:1075
+#: inc/elementor/widgets/call-to-action.php:1143
+#: inc/elementor/widgets/mailchimp.php:128
+#: inc/elementor/widgets/mailchimp.php:285
+#: inc/elementor/widgets/mailchimp.php:444
+#: inc/elementor/widgets/mailchimp.php:497
+#: inc/elementor/widgets/pricing.php:1177 inc/elementor/widgets/search.php:65
+#: inc/elementor/widgets/vertical-menu.php:329
+#: inc/elementor/widgets/video.php:215 inc/elementor/widgets/video.php:444
+msgid "Border Color"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:976
+msgid "Next button"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:988
+msgid "Next Vertical"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:993 inc/elementor/base_widgets.php:1114
+#: inc/elementor/class-section-sticky.php:66
+#: inc/elementor/custom-widgets/image-box.php:200
+#: inc/elementor/custom-widgets/image-box.php:236
+#: inc/elementor/custom-widgets/image-box.php:508
+#: inc/elementor/widgets/call-to-action.php:357
+#: inc/elementor/widgets/image-hotspots.php:296
+#: inc/elementor/widgets/pricing.php:668 inc/elementor/widgets/pricing.php:749
+#: inc/elementor/widgets/product-categories.php:678
+#: inc/elementor/widgets/product-categories.php:895
+#: inc/elementor/widgets/project.php:405 inc/elementor/widgets/service.php:350
+#: inc/elementor/widgets/service.php:493 inc/template-functions.php:1275
+msgid "Top"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:997 inc/elementor/base_widgets.php:1118
+#: inc/elementor/class-section-sticky.php:67
+#: inc/elementor/custom-widgets/image-box.php:204
+#: inc/elementor/custom-widgets/image-box.php:516
+#: inc/elementor/widgets/call-to-action.php:365
+#: inc/elementor/widgets/image-hotspots.php:297
+#: inc/elementor/widgets/pricing.php:676 inc/elementor/widgets/pricing.php:757
+#: inc/elementor/widgets/product-categories.php:686
+#: inc/elementor/widgets/product-categories.php:903
+#: inc/elementor/widgets/project.php:413 inc/elementor/widgets/service.php:358
+msgid "Bottom"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1042
+msgid "Next Horizontal"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1096
+msgid "Prev button"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1108
+msgid "Prev Vertical"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1164
+msgid "Prev Horizontal"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1245 inc/elementor/widgets/heading.php:136
+#: inc/elementor/widgets/pricing.php:645 inc/elementor/widgets/pricing.php:820
+msgid "Position"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1249
+msgid "Outside"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1250
+msgid "Inside"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1298
+msgid "Active Color"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1321
+msgid "Carousel Dots"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1330
+msgid "Style Dot"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1335 inc/elementor/widgets/posts-grid.php:159
+#: inc/elementor/widgets/product-categories.php:194
+#: inc/elementor/widgets/project.php:209 inc/elementor/widgets/service.php:208
+msgid "Style 3"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1366 inc/elementor/base_widgets.php:1406
+#: inc/elementor/base_widgets.php:1446
+#: inc/elementor/class-section-parallax.php:85
+#: inc/elementor/custom-widgets/image-box.php:389
+#: inc/elementor/custom-widgets/image-box.php:443
+#: inc/elementor/widgets/brand.php:294 inc/elementor/widgets/brand.php:329
+#: inc/elementor/widgets/product-categories.php:383
+#: inc/elementor/widgets/product-categories.php:420
+#: inc/elementor/widgets/slide-scrolling.php:300
+#: inc/elementor/widgets/slide-scrolling.php:335
+msgid "Opacity"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1393 inc/elementor/widgets/account.php:82
+#: inc/elementor/widgets/account.php:230
+#: inc/elementor/widgets/header-group.php:95
+#: inc/elementor/widgets/slide-scrolling.php:485
+#: inc/elementor/widgets/testimonial.php:604
+#: inc/elementor/widgets/testimonial.php:701
+#: inc/elementor/widgets/testimonial.php:757
+#: inc/elementor/widgets/testimonial.php:819
+#: inc/elementor/widgets/testimonial.php:898
+#: inc/elementor/widgets/text-scrolling.php:362
+#: inc/elementor/widgets/vertical-menu.php:200
+#: inc/elementor/widgets/video.php:555
+msgid "Color Hover"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1468 inc/elementor/widgets/process.php:444
+msgid "Spacing Y"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1496 inc/elementor/widgets/process.php:471
+msgid "Spacing X"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1524
+msgid "Alignment text"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1532 inc/elementor/base_widgets.php:1737
+#: inc/elementor/custom-widgets/counter.php:17
+#: inc/elementor/custom-widgets/image-box.php:483
+#: inc/elementor/widgets/brand.php:180 inc/elementor/widgets/breadcrumb.php:119
+#: inc/elementor/widgets/call-to-action.php:335
+#: inc/elementor/widgets/call-to-action.php:464
+#: inc/elementor/widgets/contactform.php:81
+#: inc/elementor/widgets/countdown.php:351
+#: inc/elementor/widgets/countdown.php:396
+#: inc/elementor/widgets/heading.php:193
+#: inc/elementor/widgets/image-gallery.php:391
+#: inc/elementor/widgets/image-hotspots.php:586
+#: inc/elementor/widgets/mailchimp.php:373
+#: inc/elementor/widgets/nav-menu.php:107 inc/elementor/widgets/pricing.php:891
+#: inc/elementor/widgets/product-categories.php:708
+#: inc/elementor/widgets/product-categories.php:872
+#: inc/elementor/widgets/product-categories.php:926
+#: inc/elementor/widgets/project.php:434 inc/elementor/widgets/project.php:484
+#: inc/elementor/widgets/project.php:570 inc/elementor/widgets/project.php:656
+#: inc/elementor/widgets/service.php:497 inc/elementor/widgets/service.php:534
+#: inc/elementor/widgets/service.php:620 inc/elementor/widgets/service.php:725
+#: inc/elementor/widgets/slide-scrolling.php:180
+#: inc/elementor/widgets/testimonial.php:419
+#: inc/elementor/widgets/testimonial.php:445
+#: inc/elementor/widgets/text-carousel.php:155
+#: inc/elementor/widgets/text-scrolling.php:241
+#: inc/elementor/widgets/video.php:100
+msgid "Center"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1568 inc/elementor/base_widgets.php:1612
+#: inc/elementor/widgets/project.php:782 inc/elementor/widgets/service.php:853
+#: woocommerce/cart/cross-sells.php:64
+#: woocommerce/single-product/related.php:91
+#: woocommerce/single-product/up-sells.php:67
+msgid "Previous"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1572 inc/elementor/base_widgets.php:1616
+#: inc/elementor/widgets/project.php:786 inc/elementor/widgets/service.php:857
+#: inc/merlin-config.php:277
+#: inc/woocommerce/woocommerce-template-functions.php:663
+#: woocommerce/cart/cross-sells.php:68 woocommerce/loop/pagination.php:55
+#: woocommerce/single-product/related.php:95
+#: woocommerce/single-product/up-sells.php:71
+msgid "Next"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1665 inc/elementor/base_widgets.php:1667
+msgid "Numbers"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1666 inc/elementor/base_widgets.php:1667
+msgid "Previous/Next"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1675
+msgid "Page Limit"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1686
+msgid "Shorten"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1701
+msgid "Previous Label"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1702
+msgid "&laquo; Previous"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1715
+msgid "Next Label"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1716
+msgid "Next &raquo;"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1729
+#: inc/elementor/custom-widgets/counter.php:9
+#: inc/elementor/custom-widgets/image-box.php:475
+#: inc/elementor/widgets/brand.php:172 inc/elementor/widgets/breadcrumb.php:111
+#: inc/elementor/widgets/call-to-action.php:456
+#: inc/elementor/widgets/contactform.php:73
+#: inc/elementor/widgets/countdown.php:343
+#: inc/elementor/widgets/countdown.php:388
+#: inc/elementor/widgets/heading.php:185
+#: inc/elementor/widgets/image-gallery.php:382
+#: inc/elementor/widgets/mailchimp.php:365
+#: inc/elementor/widgets/nav-menu.php:98 inc/elementor/widgets/pricing.php:883
+#: inc/elementor/widgets/slide-scrolling.php:172
+#: inc/elementor/widgets/text-carousel.php:147
+#: inc/elementor/widgets/text-scrolling.php:233
+#: inc/elementor/widgets/video.php:92
+msgid "Alignment"
+msgstr ""
+
+#: inc/elementor/base_widgets.php:1832
+msgid "Page"
+msgstr ""
+
+#: inc/elementor/class-custom-css.php:35
+msgid "Fix height for Container"
+msgstr ""
+
+#: inc/elementor/class-custom-css.php:48
+#: inc/elementor/widgets/image-carousel.php:248
+#: inc/elementor/widgets/image-gallery.php:258
+#: inc/elementor/widgets/pricing.php:129
+msgid "Custom"
+msgstr ""
+
+#: inc/elementor/class-custom-css.php:56
+msgid "Change Scrollup Color"
+msgstr ""
+
+#: inc/elementor/class-custom-css.php:66
+msgid "Background Active"
+msgstr ""
+
+#: inc/elementor/class-custom-css.php:80
+#: inc/elementor/widgets/vertical-menu.php:305
+msgid "Color Active"
+msgstr ""
+
+#: inc/elementor/class-custom-css.php:142
+#: inc/elementor/class-custom-css.php:159
+msgid "Custom CSS"
+msgstr ""
+
+#: inc/elementor/class-custom-css.php:150
+msgid "Add your own custom CSS here"
+msgstr ""
+
+#: inc/elementor/class-custom-css.php:170
+msgid ""
+"Use \"selector\" to target wrapper element. Examples:<br>selector {color: "
+"red;} // For main element<br>selector .child-element {margin: 10px;} // For "
+"child element<br>.my-class {text-align: center;} // Or use any custom "
+"selector"
+msgstr ""
+
+#: inc/elementor/class-elementor.php:67
+msgid "Shortcode"
+msgstr ""
+
+#: inc/elementor/class-elementor.php:146
+msgid "Industras Addons"
+msgstr ""
+
+#: inc/elementor/class-elementor.php:215
+msgid "Industras Icon"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:57
+msgid ""
+"NOTICE: Please note that using both Parallax & Particles together on the "
+"same section may have side effects - use with care!"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:66
+msgid "Enable Parallax"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:72
+msgid "Enable to access extra controls."
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:83
+msgid "Scroll"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:84
+msgid "Scroll + Opacity"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:86
+msgid "Scale"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:87
+msgid "Scale + Opacity"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:92
+msgid "Set the Parallax type needed - default is Scroll effect."
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:99
+msgid ""
+"NOTICE: Speed has some caveats - the higher the speed the greater the zoom "
+"on the image. Negative speed values will also switch the direction of the "
+"movement on scroll!"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:111
+msgid "Speed"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:114
+msgid ""
+"This should be set between -1 to a max of 2 - Decimal points must be used "
+"for fine controls."
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:124
+msgid ""
+"NOTICE: These options are untested and I would love to hear your feedback "
+"on them once you have tried them!"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:136
+msgid "Android Support"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:140
+#: inc/elementor/class-section-parallax.php:157
+msgid "Enable"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:141
+#: inc/elementor/class-section-parallax.php:158
+msgid "Disable"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:146
+msgid "Enable support on Android devices."
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:153
+msgid "iOS Support"
+msgstr ""
+
+#: inc/elementor/class-section-parallax.php:163
+msgid "Enable support on iOs devices."
+msgstr ""
+
+#: inc/elementor/class-section-sticky.php:49
+msgid "Sticky When Up"
+msgstr ""
+
+#: inc/elementor/class-section-sticky.php:62
+msgid "Sticky"
+msgstr ""
+
+#: inc/elementor/class-section-sticky.php:90
+msgid "Desktop"
+msgstr ""
+
+#: inc/elementor/class-section-sticky.php:97
+msgid "Sticky On"
+msgstr ""
+
+#: inc/elementor/class-section-sticky.php:114
+msgid "Offset"
+msgstr ""
+
+#: inc/elementor/class-section-sticky.php:131
+msgid "Effects Offset"
+msgstr ""
+
+#: inc/elementor/class-section-sticky.php:173
+msgid "Stay In Column"
+msgstr ""
+
+#: inc/elementor/custom-widgets/accordion.php:10
+msgid "Show Number"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:14
+msgid "Secondary"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:15
+msgid "OutLine"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:16
+msgid "Info"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:17 inc/merlin/class-merlin.php:1801
+#: inc/merlin/class-merlin.php:2006 inc/merlin/class-merlin.php:2019
+#: inc/merlin/class-merlin.php:2032 inc/merlin/class-merlin.php:2045
+#: inc/merlin/class-merlin.php:2058 inc/merlin/class-merlin.php:2071
+msgid "Success"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:18
+msgid "Warning"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:19
+msgid "Danger"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:20
+#: inc/elementor/custom-widgets/image-box.php:215
+#: inc/elementor/widgets/call-to-action.php:237
+#: inc/elementor/widgets/heading.php:150
+#: inc/elementor/widgets/image-hotspots.php:206
+#: inc/elementor/widgets/pricing.php:351 inc/elementor/widgets/process.php:89
+msgid "Link"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:48
+msgid "Button Categories"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:61
+#: inc/elementor/widgets/call-to-action.php:1024
+#: inc/elementor/widgets/info-canvas.php:90
+#: inc/elementor/widgets/pricing.php:1118
+#: inc/megamenu/includes/hook-functions.php:170
+msgid "Icon Size"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:82
+msgid "Icon Rotate"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:103
+msgid "Icon Rotate Hover"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:124
+#: inc/elementor/widgets/breadcrumb.php:60
+#: inc/elementor/widgets/call-to-action.php:1085
+#: inc/elementor/widgets/call-to-action.php:1154
+#: inc/elementor/widgets/language-switcher.php:131
+#: inc/elementor/widgets/mailchimp.php:433
+#: inc/elementor/widgets/pricing.php:243 inc/elementor/widgets/pricing.php:1071
+#: inc/elementor/widgets/pricing.php:1196
+#: inc/elementor/widgets/vertical-menu.php:400
+#: inc/megamenu/includes/hook-functions.php:166
+msgid "Icon Color"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:138
+msgid "Background Icon"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:152
+msgid "Background Icon Hover"
+msgstr ""
+
+#: inc/elementor/custom-widgets/button.php:166
+#: inc/elementor/widgets/vertical-menu.php:412
+msgid "Icon Color Hover"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-box.php:15
+#: inc/elementor/widgets/testimonial.php:195
+msgid "Circle"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-box.php:16
+#: inc/elementor/widgets/testimonial.php:196
+msgid "Square"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-box.php:17
+msgid "Dashed Circle"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-box.php:27
+msgid "Theme effect "
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-box.php:38
+#: inc/elementor/widgets/call-to-action.php:280
+msgid "Stretch"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-box.php:77
+#: inc/elementor/custom-widgets/image-box.php:98
+msgid "Color Title Hover"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-box.php:92
+msgid "Color Description Hover"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-box.php:106
+#: inc/elementor/widgets/progress.php:168
+msgid "Title Margin"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-box.php:120
+msgid "Description Margin"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-box.php:167
+msgid "Hover Border Color"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-list.php:43
+#: inc/elementor/custom-widgets/icon.php:24
+msgid "Line Height"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-list.php:53
+msgid "Rotate"
+msgstr ""
+
+#: inc/elementor/custom-widgets/icon-list.php:77
+msgid "Theme style"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:23
+#: inc/elementor/widgets/banner-carousel.php:186
+#: inc/elementor/widgets/product-categories.php:246
+#: inc/elementor/widgets/project.php:142
+msgid "Show Button"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:33
+#: inc/elementor/widgets/banner-carousel.php:196
+#: inc/elementor/widgets/call-to-action.php:179
+#: inc/elementor/widgets/pricing.php:299
+#: inc/elementor/widgets/product-categories.php:258
+msgid "Button Text"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:36
+#: inc/elementor/custom-widgets/image-box.php:37
+#: inc/elementor/widgets/banner-carousel.php:199
+#: inc/elementor/widgets/banner-carousel.php:200
+#: inc/elementor/widgets/call-to-action.php:970
+#: inc/elementor/widgets/mailchimp.php:357
+#: inc/elementor/widgets/pricing.php:991
+#: inc/elementor/widgets/product-categories.php:261
+#: inc/elementor/widgets/product-categories.php:262
+msgid "Button"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:51
+msgid "Spacing Button"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:122
+msgid "Image Box"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:129
+#: inc/elementor/widgets/banner-carousel.php:142
+#: inc/elementor/widgets/brand.php:116
+#: inc/elementor/widgets/image-carousel.php:97
+#: inc/elementor/widgets/image-hotspots.php:68
+#: inc/elementor/widgets/link-showcase.php:189
+#: inc/elementor/widgets/link-showcase.php:215
+#: inc/elementor/widgets/process.php:77
+#: inc/elementor/widgets/product-categories.php:154
+#: inc/elementor/widgets/slide-scrolling.php:115
+#: inc/elementor/widgets/team-box.php:130
+#: inc/elementor/widgets/testimonial.php:151
+msgid "Choose Image"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:152
+#: inc/elementor/custom-widgets/image-box.php:529
+#: inc/elementor/widgets/banner-carousel.php:90
+#: inc/elementor/widgets/countdown.php:58
+#: inc/elementor/widgets/countdown.php:372
+#: inc/elementor/widgets/heading.php:102 inc/elementor/widgets/heading.php:109
+#: inc/elementor/widgets/heading.php:228
+#: inc/elementor/widgets/image-carousel.php:87
+#: inc/elementor/widgets/link-showcase.php:127
+#: inc/elementor/widgets/link-showcase.php:129
+#: inc/elementor/widgets/link-showcase.php:130
+#: inc/elementor/widgets/link-showcase.php:337
+#: inc/elementor/widgets/posts-grid.php:85 inc/elementor/widgets/pricing.php:50
+#: inc/elementor/widgets/pricing.php:469 inc/elementor/widgets/process.php:57
+#: inc/elementor/widgets/process.php:299
+#: inc/elementor/widgets/product-categories.php:972
+#: inc/elementor/widgets/progress.php:29
+#: inc/elementor/widgets/slide-scrolling.php:437
+#: inc/elementor/widgets/testimonial.php:89
+#: inc/elementor/widgets/testimonial.php:584
+#: inc/elementor/widgets/text-scrolling.php:341
+#: inc/elementor/widgets/timeline-slider.php:172
+#: inc/elementor/widgets/video.php:73 inc/elementor/widgets/video.php:534
+#: inc/merlin/includes/class-wc-widget-layered-nav.php:67
+#: inc/merlin/includes/class-wc-widget-product-brands.php:48
+msgid "Title"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:157
+msgid "This is the heading"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:158
+#: inc/elementor/widgets/heading.php:114 inc/elementor/widgets/pricing.php:52
+#: inc/elementor/widgets/progress.php:34
+msgid "Enter your title"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:166
+#: inc/elementor/widgets/heading.php:122 inc/elementor/widgets/heading.php:319
+msgid "Sub Title"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:171
+msgid "This is the subtitle"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:172
+#: inc/elementor/widgets/heading.php:127
+msgid "Enter your subtitle"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:180
+#: inc/elementor/custom-widgets/image-box.php:597
+#: inc/elementor/widgets/banner-carousel.php:100
+#: inc/elementor/widgets/call-to-action.php:142
+#: inc/elementor/widgets/call-to-action.php:740
+#: inc/elementor/widgets/pricing.php:62 inc/elementor/widgets/pricing.php:512
+#: inc/elementor/widgets/video.php:82 inc/elementor/widgets/video.php:84
+#: inc/elementor/widgets/video.php:578
+msgid "Description"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:185
+msgid ""
+"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, "
+"luctus nec ullamcorper mattis, pulvinar dapibus leo."
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:186
+#: inc/elementor/widgets/call-to-action.php:148
+#: inc/elementor/widgets/pricing.php:64
+msgid "Enter your description"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:195
+msgid "SubTitle Position"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:220
+#: inc/elementor/widgets/banner-carousel.php:155
+#: inc/elementor/widgets/banner-carousel.php:212
+#: inc/elementor/widgets/brand.php:135
+#: inc/elementor/widgets/call-to-action.php:245
+#: inc/elementor/widgets/image-carousel.php:122
+#: inc/elementor/widgets/link-showcase.php:250
+#: inc/elementor/widgets/pricing.php:353 inc/elementor/widgets/process.php:94
+#: inc/elementor/widgets/product-categories.php:276
+#: inc/elementor/widgets/slide-scrolling.php:135
+#: inc/elementor/widgets/team-box.php:161
+#: inc/elementor/widgets/testimonial.php:161
+#: inc/elementor/widgets/text-carousel.php:121
+#: inc/elementor/widgets/text-scrolling.php:128
+#: inc/elementor/widgets/video.php:51
+msgid "https://your-link.com"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:227
+msgid "Image Position"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:252
+#: inc/elementor/widgets/call-to-action.php:157
+#: inc/elementor/widgets/pricing.php:74
+msgid "Title HTML Tag"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:272
+#: inc/elementor/widgets/banner-carousel.php:278
+#: inc/elementor/widgets/heading.php:216
+#: inc/elementor/widgets/image-carousel.php:174
+#: inc/elementor/widgets/image-gallery.php:292
+#: inc/elementor/widgets/progress.php:66 inc/elementor/widgets/team-box.php:111
+#: inc/elementor/widgets/testimonial.php:232
+msgid "View"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:283
+#: inc/elementor/widgets/image-before-after.php:74
+#: inc/elementor/widgets/image-carousel.php:78
+#: inc/elementor/widgets/image-gallery.php:409
+#: inc/elementor/widgets/image-hotspots.php:62
+#: inc/elementor/widgets/image-hotspots.php:498
+#: inc/elementor/widgets/link-showcase.php:512
+#: inc/elementor/widgets/process.php:541
+#: inc/elementor/widgets/product-categories.php:478
+#: inc/elementor/widgets/project.php:344
+#: inc/elementor/widgets/slide-scrolling.php:259
+#: inc/elementor/widgets/team-box.php:275
+#: inc/elementor/widgets/testimonial.php:493
+#: inc/woocommerce/class-woocommerce-brand.php:56
+#: inc/woocommerce/class-woocommerce-brand.php:85
+msgid "Image"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:291
+#: inc/elementor/custom-widgets/image-box.php:538
+#: inc/elementor/widgets/brand.php:198
+#: inc/elementor/widgets/call-to-action.php:220
+#: inc/elementor/widgets/call-to-action.php:543
+#: inc/elementor/widgets/call-to-action.php:617
+#: inc/elementor/widgets/call-to-action.php:725
+#: inc/elementor/widgets/call-to-action.php:806
+#: inc/elementor/widgets/heading.php:355
+#: inc/elementor/widgets/image-gallery.php:341
+#: inc/elementor/widgets/image-hotspots.php:310
+#: inc/elementor/widgets/pricing.php:335 inc/elementor/widgets/pricing.php:940
+#: inc/elementor/widgets/process.php:342 inc/elementor/widgets/process.php:389
+#: inc/elementor/widgets/slide-scrolling.php:198
+#: inc/elementor/widgets/team-box.php:373
+#: inc/elementor/widgets/team-box.php:421
+#: inc/elementor/widgets/testimonial.php:624
+#: inc/elementor/widgets/testimonial.php:778
+#: inc/elementor/widgets/text-scrolling.php:259
+msgid "Spacing"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:365
+#: inc/elementor/widgets/call-to-action.php:1253
+msgid "Hover Animation"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:407
+#: inc/elementor/widgets/call-to-action.php:1366
+msgid "Transition Duration"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:467
+#: inc/elementor/widgets/account.php:149 inc/elementor/widgets/account.php:157
+#: inc/elementor/widgets/call-to-action.php:41
+#: inc/elementor/widgets/call-to-action.php:403
+#: inc/elementor/widgets/info-canvas.php:60
+#: inc/elementor/widgets/link-showcase.php:292
+#: inc/elementor/widgets/process.php:67 inc/elementor/widgets/process.php:267
+#: inc/elementor/widgets/process.php:360 inc/elementor/widgets/project.php:384
+#: inc/elementor/widgets/service.php:329
+#: inc/elementor/widgets/testimonial.php:122
+#: inc/elementor/widgets/testimonial.php:645 inc/merlin/class-merlin.php:756
+#: inc/merlin/class-merlin.php:2002
+msgid "Content"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:491
+#: inc/elementor/widgets/call-to-action.php:472
+#: inc/elementor/widgets/heading.php:201
+msgid "Justified"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:504
+msgid "Vertical Alignment"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image-box.php:512
+#: inc/elementor/widgets/call-to-action.php:361
+#: inc/elementor/widgets/pricing.php:672 inc/elementor/widgets/pricing.php:753
+#: inc/elementor/widgets/product-categories.php:682
+#: inc/elementor/widgets/product-categories.php:899
+#: inc/elementor/widgets/project.php:409 inc/elementor/widgets/service.php:354
+msgid "Middle"
+msgstr ""
+
+#: inc/elementor/custom-widgets/image.php:10
+#: inc/elementor/custom-widgets/tabs.php:9
+msgid "Theme Style"
+msgstr ""
+
+#: inc/elementor/custom-widgets/text-editor.php:10
+msgid "Text Color Link"
+msgstr ""
+
+#: inc/elementor/custom-widgets/video.php:9
+msgid "Wrapper Video Width"
+msgstr ""
+
+#: inc/elementor/custom-widgets/video.php:44
+msgid "Wrapper Video Height"
+msgstr ""
+
+#: inc/elementor/functions-elementor.php:50
+msgid "Select Hotspots"
+msgstr ""
+
+#: inc/elementor/widgets/account.php:16
+msgid "Industras Account"
+msgstr ""
+
+#: inc/elementor/widgets/account.php:31
+#: inc/elementor/widgets/header-group.php:32
+#: inc/elementor/widgets/mailchimp.php:55
+#: inc/elementor/widgets/vertical-menu.php:65
+msgid "Config"
+msgstr ""
+
+#: inc/elementor/widgets/account.php:38 inc/elementor/widgets/account.php:61
+#: inc/elementor/widgets/call-to-action.php:192
+#: inc/elementor/widgets/header-group.php:73
+#: inc/elementor/widgets/info-canvas.php:109
+#: inc/elementor/widgets/menu-canvas.php:31
+#: inc/elementor/widgets/nav-menu.php:217
+#: inc/elementor/widgets/nav-menu.php:294
+#: inc/elementor/widgets/nav-menu.php:360 inc/elementor/widgets/pricing.php:233
+#: inc/elementor/widgets/pricing.php:312 inc/elementor/widgets/pricing.php:908
+#: inc/elementor/widgets/product-categories.php:146
+#: inc/elementor/widgets/product-categories.php:728
+#: inc/elementor/widgets/testimonial.php:98
+#: inc/elementor/widgets/testimonial.php:878
+#: inc/elementor/widgets/text-scrolling.php:199
+#: inc/elementor/widgets/vertical-menu.php:354
+#: inc/elementor/widgets/video.php:118 inc/elementor/widgets/video.php:281
+#: inc/megamenu/includes/hook-functions.php:152
+msgid "Icon"
+msgstr ""
+
+#: inc/elementor/widgets/account.php:95
+#: inc/elementor/widgets/header-group.php:108
+#: inc/elementor/widgets/vertical-menu.php:363
+#: inc/elementor/widgets/video.php:292
+msgid "Font Size"
+msgstr ""
+
+#: inc/elementor/widgets/account.php:166
+msgid "Content Name"
+msgstr ""
+
+#: inc/elementor/widgets/account.php:176
+msgid "Color Content"
+msgstr ""
+
+#: inc/elementor/widgets/account.php:208
+msgid "Color Name"
+msgstr ""
+
+#: inc/elementor/widgets/account.php:242
+msgid "Color Name Hover"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:43
+msgid "Industras Banner Carousel"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:81
+msgid "Image Carousel"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:110
+msgid "Show Image Side"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:127
+msgid "Choose Image Side"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:154
+#: inc/elementor/widgets/brand.php:130
+#: inc/elementor/widgets/image-carousel.php:121
+#: inc/elementor/widgets/link-showcase.php:245
+#: inc/elementor/widgets/slide-scrolling.php:130
+#: inc/elementor/widgets/team-box.php:160
+#: inc/elementor/widgets/testimonial.php:160
+#: inc/elementor/widgets/text-carousel.php:116
+#: inc/elementor/widgets/text-scrolling.php:123
+#: inc/elementor/widgets/video.php:48
+msgid "Link to"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:166
+#: inc/elementor/widgets/image-carousel.php:133
+msgid "Target"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:210
+#: inc/elementor/widgets/product-categories.php:274
+msgid "Button Link"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:228
+#: inc/elementor/widgets/brand.php:142
+#: inc/elementor/widgets/image-carousel.php:142
+#: inc/elementor/widgets/link-showcase.php:101
+#: inc/elementor/widgets/link-showcase.php:259
+#: inc/elementor/widgets/product-categories.php:168
+#: inc/elementor/widgets/slide-scrolling.php:96
+#: inc/elementor/widgets/slide-scrolling.php:142
+#: inc/elementor/widgets/team-box.php:198
+#: inc/elementor/widgets/testimonial.php:169
+#: inc/elementor/widgets/text-carousel.php:128
+#: inc/elementor/widgets/text-scrolling.php:92
+#: inc/elementor/widgets/text-scrolling.php:213
+msgid "Items"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:238
+msgid "Box Image Height"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:242
+msgid "Auto"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:243
+msgid "Full"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:262
+msgid "Inline Title"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:290
+msgid "Banner Image"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:299
+msgid "Box Side Image"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:306
+#: inc/elementor/widgets/banner-carousel.php:351
+#: inc/elementor/widgets/link-showcase.php:532
+#: inc/elementor/widgets/link-showcase.php:666
+msgid "Image Width"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:343
+msgid "Box Image"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:386
+msgid "Image height"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:450
+msgid "Box Text"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:460
+msgid "Box Position"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:481
+msgid "Box Title"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:500
+#: inc/elementor/widgets/process.php:321
+msgid "Title Color Hover"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:564
+msgid "Box description"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:636
+msgid "Box Button"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:644
+msgid "Button Background Color"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:655
+msgid "Button Hover Background Color"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:666
+msgid "Button Text Color"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:677
+msgid "Button Hover Text Color"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:688
+#: inc/elementor/widgets/pricing.php:1106
+msgid "Button Padding"
+msgstr ""
+
+#: inc/elementor/widgets/banner-carousel.php:700
+msgid "Button Margin"
+msgstr ""
+
+#: inc/elementor/widgets/brand.php:52 inc/elementor/widgets/brand.php:96
+#: inc/merlin/includes/class-wc-widget-product-brands.php:260
+#: inc/merlin/includes/class-wc-widget-product-brands.php:261
+#: inc/merlin/includes/class-wc-widget-product-brands.php:262
+msgid "Brands"
+msgstr ""
+
+#: inc/elementor/widgets/brand.php:105
+msgid "Brand name"
+msgstr ""
+
+#: inc/elementor/widgets/brand.php:107 inc/elementor/widgets/brand.php:108
+msgid "Brand Name"
+msgstr ""
+
+#: inc/elementor/widgets/brand.php:217
+#: inc/elementor/widgets/slide-scrolling.php:218
+#: inc/elementor/widgets/text-scrolling.php:278
+msgid "Border"
+msgstr ""
+
+#: inc/elementor/widgets/brand.php:229
+#: inc/elementor/widgets/image-before-after.php:116
+#: inc/elementor/widgets/info-canvas.php:161
+#: inc/elementor/widgets/pricing.php:368 inc/elementor/widgets/process.php:159
+#: inc/elementor/widgets/team-box.php:239
+#: inc/elementor/widgets/testimonial.php:244
+#: inc/elementor/widgets/text-carousel.php:175
+#: inc/elementor/widgets/video.php:167
+msgid "Wrapper"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:16
+msgid "Industras WooCommerce Breadcrumbs"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:32
+msgid "Style Breadcrumb"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:41
+msgid ""
+"The style of this widget is often affected by your theme and plugins. If "
+"you experience any such issue, try to switch to a basic theme and "
+"deactivate related plugins."
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:49
+#: inc/elementor/widgets/call-to-action.php:1052
+#: inc/elementor/widgets/call-to-action.php:1108
+#: inc/elementor/widgets/heading.php:236 inc/elementor/widgets/heading.php:327
+#: inc/elementor/widgets/image-hotspots.php:615
+#: inc/elementor/widgets/link-showcase.php:345
+#: inc/elementor/widgets/mailchimp.php:422
+#: inc/elementor/widgets/pricing.php:255 inc/elementor/widgets/pricing.php:1034
+#: inc/elementor/widgets/pricing.php:1151
+#: inc/elementor/widgets/progress.php:149 inc/elementor/widgets/project.php:517
+#: inc/elementor/widgets/project.php:603 inc/elementor/widgets/project.php:677
+#: inc/elementor/widgets/search.php:89 inc/elementor/widgets/service.php:567
+#: inc/elementor/widgets/service.php:641 inc/elementor/widgets/service.php:746
+#: inc/elementor/widgets/team-box.php:401
+msgid "Text Color"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:71
+msgid "Link Color"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:82
+msgid "Link Hover"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:93
+msgid "Typography Link"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:102
+msgid "Typography Text"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:137
+#: inc/elementor/widgets/heading.php:165
+msgid "HTML Tag"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:159
+msgid "Style Title"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:167
+#: inc/elementor/widgets/language-switcher.php:120
+#: inc/elementor/widgets/language-switcher.php:150
+#: inc/elementor/widgets/process.php:308
+msgid "Title Color"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:186
+msgid "Hidden Title"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:195
+msgid "Hidden Title Single"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:25
+msgid "Industras Banner"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:46
+msgid "Click here"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:47
+#: inc/elementor/widgets/pricing.php:219
+msgid "Text"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:56
+msgid "Choose Background Image"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:71
+msgid "Image Resolution"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:83
+#: inc/elementor/widgets/project.php:160
+msgid "Sub title"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:88
+msgid "This is the sub title"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:89
+#: inc/elementor/widgets/project.php:166
+msgid "Enter your sub title"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:98
+msgid "Position Sub Title"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:102
+#: inc/elementor/widgets/heading.php:140
+msgid "Above"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:103
+#: inc/elementor/widgets/heading.php:141 inc/elementor/widgets/pricing.php:824
+msgid "Below"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:112
+msgid "Heading 1"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:117
+msgid "This is the heading 1"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:118
+msgid "Enter your heading 1"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:127
+#: inc/elementor/widgets/call-to-action.php:573
+msgid "Heading 2"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:132
+msgid "This is the heading 2"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:133
+msgid "Enter your heading 2"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:147
+msgid "Lorem ipsum dolor sit amet consectetur adipiscing elit dolor"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:184
+#: inc/elementor/widgets/pricing.php:301
+msgid "Click Here"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:205
+#: inc/elementor/widgets/pricing.php:320 inc/elementor/widgets/video.php:131
+msgid "Icon Position"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:209
+#: inc/elementor/widgets/pricing.php:324 inc/elementor/widgets/pricing.php:650
+#: inc/elementor/widgets/video.php:135
+msgid "Before"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:210
+#: inc/elementor/widgets/pricing.php:325 inc/elementor/widgets/pricing.php:654
+#: inc/elementor/widgets/video.php:136
+msgid "After"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:253
+msgid "Apply Link On"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:256
+msgid "Whole Box"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:257
+msgid "Button Only"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:272
+#: inc/elementor/widgets/product-categories.php:296
+msgid "Box"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:327
+msgid "Horizontal Align"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:353
+#: inc/elementor/widgets/image-hotspots.php:132
+#: inc/elementor/widgets/pricing.php:664 inc/elementor/widgets/pricing.php:745
+#: inc/elementor/widgets/product-categories.php:674
+#: inc/elementor/widgets/product-categories.php:835
+#: inc/elementor/widgets/product-categories.php:891
+#: inc/elementor/widgets/project.php:401 inc/elementor/widgets/service.php:346
+msgid "Vertical Position"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:433
+msgid "Padding Content"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:445
+msgid "Background Content"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:499
+msgid "Heading"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:533
+#: inc/elementor/widgets/call-to-action.php:607
+msgid "Enable Effect"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:648
+msgid "Subtitle"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:695
+#: inc/elementor/widgets/product-categories.php:495
+msgid "Border radius"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:762
+#: inc/elementor/widgets/call-to-action.php:1225
+#: inc/elementor/widgets/products.php:352 inc/elementor/widgets/video.php:353
+msgid "Effects"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:825
+msgid "Colors"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:841
+#: inc/elementor/widgets/call-to-action.php:907
+msgid "Heading Color"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:855
+#: inc/elementor/widgets/call-to-action.php:921
+msgid "Heading2 Color"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:869
+#: inc/elementor/widgets/call-to-action.php:935
+msgid "Sub title Color"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:884
+#: inc/elementor/widgets/call-to-action.php:950
+msgid "Description Color"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:981
+#: inc/elementor/widgets/countdown.php:44
+#: inc/elementor/widgets/image-carousel.php:184
+#: inc/elementor/widgets/posts-grid.php:154
+#: inc/elementor/widgets/product-categories.php:188
+#: inc/elementor/widgets/search.php:30
+msgid "Style"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:997
+msgid "Position Bottom"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:1120
+msgid "Box Text Color"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:1237
+msgid "Hover Effects"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:1246
+#: inc/elementor/widgets/video.php:63 inc/elementor/widgets/video.php:184
+#: inc/elementor/widgets/video.php:204
+msgid "Background"
+msgstr ""
+
+#: inc/elementor/widgets/call-to-action.php:1304
+#: inc/elementor/widgets/heading.php:290
+#: inc/elementor/widgets/link-showcase.php:386
+msgid "Blend Mode"
+msgstr ""
+
+#: inc/elementor/widgets/contactform.php:19
+msgid "Industras Contact Form"
+msgstr ""
+
+#: inc/elementor/widgets/contactform.php:34
+#: inc/elementor/widgets/process.php:47 inc/elementor/widgets/video.php:40
+msgid "General"
+msgstr ""
+
+#: inc/elementor/widgets/contactform.php:54
+msgid "Select contact form"
+msgstr ""
+
+#: inc/elementor/widgets/contactform.php:64
+msgid "Form name"
+msgstr ""
+
+#: inc/elementor/widgets/contactform.php:66
+msgid "Contact form"
+msgstr ""
+
+#: inc/elementor/widgets/contactform.php:99
+msgid "Style special"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:18
+msgid "Industras Countdown"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:37
+msgid "Countdown"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:66
+msgid "Due Date"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:70
+#. translators: %s: Time zone.
+msgid "Date set according to your timezone: %s."
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:77
+#: inc/elementor/widgets/countdown.php:144
+#: inc/elementor/widgets/countdown.php:146
+#: inc/elementor/widgets/countdown.php:147
+#: inc/elementor/widgets/countdown.php:573
+#: inc/woocommerce/woocommerce-template-functions.php:1277
+msgid "Days"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:79
+#: inc/elementor/widgets/countdown.php:90
+#: inc/elementor/widgets/countdown.php:101
+#: inc/elementor/widgets/countdown.php:112
+#: inc/elementor/widgets/countdown.php:123
+#: inc/elementor/widgets/image-hotspots.php:285
+#: inc/elementor/widgets/progress.php:58
+#: inc/woocommerce/woocommerce-template-functions.php:2084
+msgid "Show"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:80
+#: inc/elementor/widgets/countdown.php:91
+#: inc/elementor/widgets/countdown.php:102
+#: inc/elementor/widgets/countdown.php:113
+#: inc/elementor/widgets/countdown.php:124
+#: inc/elementor/widgets/image-hotspots.php:286
+#: inc/elementor/widgets/progress.php:59
+msgid "Hide"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:88
+#: inc/elementor/widgets/countdown.php:159
+#: inc/elementor/widgets/countdown.php:161
+#: inc/elementor/widgets/countdown.php:162
+msgid "Hours"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:99
+#: inc/elementor/widgets/countdown.php:174
+#: inc/elementor/widgets/countdown.php:176
+#: inc/elementor/widgets/countdown.php:177
+msgid "Minutes"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:110
+#: inc/elementor/widgets/countdown.php:189
+#: inc/elementor/widgets/countdown.php:191
+#: inc/elementor/widgets/countdown.php:192
+msgid "Seconds"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:121
+msgid "Show Label"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:133
+msgid "Custom Label"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:206
+msgid "Boxes"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:214
+#: inc/megamenu/includes/hook-functions.php:204
+msgid "Container Width"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:240
+msgid "Items Width"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:263
+msgid "Items Height"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:440
+msgid "Digits"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:508
+msgid "Label"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:571
+msgid "Months"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:572
+msgid "Weeks"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:574
+#: inc/woocommerce/woocommerce-template-functions.php:1281
+msgid "Hrs"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:575
+#: inc/woocommerce/woocommerce-template-functions.php:1285
+msgid "Mins"
+msgstr ""
+
+#: inc/elementor/widgets/countdown.php:576
+#: inc/woocommerce/woocommerce-template-functions.php:1289
+msgid "Secs"
+msgstr ""
+
+#: inc/elementor/widgets/header-group.php:16
+msgid "Industras Header Group"
+msgstr ""
+
+#: inc/elementor/widgets/header-group.php:39
+msgid "Show search"
+msgstr ""
+
+#: inc/elementor/widgets/header-group.php:47
+msgid "Show account"
+msgstr ""
+
+#: inc/elementor/widgets/header-group.php:55
+msgid "Show wishlist"
+msgstr ""
+
+#: inc/elementor/widgets/header-group.php:63
+msgid "Show cart"
+msgstr ""
+
+#: inc/elementor/widgets/heading.php:43
+msgid "Industras Heading"
+msgstr ""
+
+#: inc/elementor/widgets/heading.php:115
+msgid "Add Your Heading Text Here"
+msgstr ""
+
+#: inc/elementor/widgets/heading.php:128
+msgid "Add Your Sub Title Text Here"
+msgstr ""
+
+#: inc/elementor/widgets/heading.php:251 inc/elementor/widgets/project.php:531
+#: inc/elementor/widgets/project.php:617 inc/elementor/widgets/project.php:691
+#: inc/elementor/widgets/service.php:581 inc/elementor/widgets/service.php:655
+msgid "Text Color Hover"
+msgstr ""
+
+#: inc/elementor/widgets/heading.php:346
+msgid "Text shadow subtitle"
+msgstr ""
+
+#: inc/elementor/widgets/image-before-after.php:37
+msgid "Industras Image Before After"
+msgstr ""
+
+#: inc/elementor/widgets/image-before-after.php:81
+msgid "Choose Image Before"
+msgstr ""
+
+#: inc/elementor/widgets/image-before-after.php:93
+msgid "Choose Image After"
+msgstr ""
+
+#: inc/elementor/widgets/image-carousel.php:41
+msgid "Industras Image Carousel"
+msgstr ""
+
+#: inc/elementor/widgets/image-carousel.php:109
+msgid "Choose Image 2"
+msgstr ""
+
+#: inc/elementor/widgets/image-carousel.php:161
+msgid "Smooth Carousel"
+msgstr ""
+
+#: inc/elementor/widgets/image-carousel.php:244
+#: inc/elementor/widgets/image-gallery.php:254
+msgid "Up Down"
+msgstr ""
+
+#: inc/elementor/widgets/image-carousel.php:258
+#: inc/elementor/widgets/image-gallery.php:268
+msgid "Image Up Down"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:48
+msgid "Industras Image Gallery"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:107
+msgid "Image Gallery"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:116
+msgid "Filter Title"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:119
+#: inc/elementor/widgets/image-gallery.php:120
+#: inc/elementor/widgets/pricing.php:221
+msgid "List Item"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:127
+msgid "Add Images"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:144
+msgid "Gallery 1"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:156
+#: inc/elementor/widgets/image-gallery.php:164
+#: inc/elementor/widgets/language-switcher.php:86
+#: inc/elementor/widgets/mailchimp.php:62 inc/elementor/widgets/nav-menu.php:56
+#: inc/elementor/widgets/posts-grid.php:146
+#: inc/elementor/widgets/team-box.php:217
+#: inc/elementor/widgets/testimonial.php:217
+#: inc/elementor/widgets/vertical-menu.php:124
+msgid "Layout"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:170
+msgid "Masonry"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:179
+#: inc/elementor/widgets/image-gallery.php:303
+msgid "Filter Bar"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:181
+#: inc/elementor/widgets/pricing.php:176 inc/elementor/widgets/video.php:149
+msgid "Off"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:182
+#: inc/elementor/widgets/pricing.php:175 inc/elementor/widgets/video.php:150
+msgid "On"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:323
+msgid "Space Between"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:492
+#: inc/elementor/widgets/product-categories.php:630
+msgid "Object Fit"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:499
+#: inc/elementor/widgets/product-categories.php:637
+msgid "Fill"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:500
+#: inc/elementor/widgets/product-categories.php:638
+msgid "Cover"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:501
+#: inc/elementor/widgets/product-categories.php:639
+msgid "Contain"
+msgstr ""
+
+#: inc/elementor/widgets/image-gallery.php:544
+msgid "All"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:89
+#: inc/elementor/widgets/image-hotspots.php:226
+msgid "Hotspots"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:107
+#: inc/elementor/widgets/product-categories.php:700
+#: inc/elementor/widgets/product-categories.php:807
+#: inc/elementor/widgets/product-categories.php:918
+#: inc/elementor/widgets/service.php:489
+msgid "Horizontal Position"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:157
+msgid "Content to Show"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:160
+msgid "Text Editor"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:161
+msgid "Elementor Template"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:162
+msgid "Product"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:182
+msgid "Teamplate"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:185
+msgid "Size chart will take templates name prefix is \"Hotspots\""
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:194
+msgid "Product id"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:208
+msgid "Add a custom link or select an existing page link"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:214
+msgid "URL"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:236
+msgid "Hidden Radar Animation"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:245
+msgid "Hotspots Type"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:248
+#: inc/elementor/widgets/image-hotspots.php:260
+#: inc/elementor/widgets/image-hotspots.php:605
+msgid "Tooltips"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:249
+#: inc/elementor/widgets/image-hotspots.php:416
+#: inc/elementor/widgets/timeline-slider.php:93
+msgid "Slider"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:270
+msgid "Trigger"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:273
+msgid "Click"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:283
+msgid "Show Arrow"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:293
+msgid "Positon"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:301
+msgid ""
+"Sets the side of the tooltip. The value may one of the following: 'top', "
+"'bottom', 'left', 'right'. It may also be an array containing one or more "
+"of these values. When using an array, the order of values is taken into "
+"account as order of fallbacks and the absence of a side disables it"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:312
+msgid "The distance between the origin and the tooltip in pixels, default is 6"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:319
+msgid "Min Width"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:327
+msgid "Set a minimum width for the tooltip in pixels, default: 0 (auto width)"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:333
+#: inc/elementor/widgets/product-categories.php:527
+msgid "Max Width"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:341
+msgid "Set a maximum width for the tooltip in pixels, default: null (no max width)"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:369
+#: inc/elementor/widgets/pricing.php:1188
+msgid "Animation"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:373
+msgid "Grow"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:374
+msgid "Swing"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:376
+msgid "Fall"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:385
+msgid "Animation Duration"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:387
+msgid "Set the animation duration in milliseconds, default is 350"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:394
+msgid "Delay"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:396
+msgid "Set the animation delay in milliseconds, default is 10"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:403
+msgid "Hide on Mobiles"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:407
+msgid "Hide tooltips on mobile phones"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:425
+msgid "Slider width"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:578
+msgid "Text Alignment"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:706
+msgid "Container"
+msgstr ""
+
+#: inc/elementor/widgets/image-hotspots.php:764
+msgid "Paddding"
+msgstr ""
+
+#: inc/elementor/widgets/info-canvas.php:16
+msgid "Industras Info Canvas"
+msgstr ""
+
+#: inc/elementor/widgets/info-canvas.php:34
+msgid "Select Info"
+msgstr ""
+
+#: inc/elementor/widgets/info-canvas.php:67
+msgid "Info Page"
+msgstr ""
+
+#: inc/elementor/widgets/info-canvas.php:253
+msgid "No Content"
+msgstr ""
+
+#: inc/elementor/widgets/language-switcher.php:54
+msgid "Language Switcher"
+msgstr ""
+
+#: inc/elementor/widgets/language-switcher.php:109
+msgid "Label Color"
+msgstr ""
+
+#: inc/elementor/widgets/language-switcher.php:166
+msgid "Hover Right"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:53
+msgid "Industras Link Showcase"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:108
+#: inc/elementor/widgets/project.php:203 inc/elementor/widgets/service.php:202
+msgid "Block Style"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:138
+#: inc/elementor/widgets/link-showcase.php:140
+#: inc/elementor/widgets/link-showcase.php:427
+msgid "Number"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:148
+#: inc/elementor/widgets/link-showcase.php:485
+#: inc/elementor/widgets/link-showcase.php:584
+#: inc/elementor/widgets/link-showcase.php:716
+msgid "Position Horizontal"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:173
+msgid "Image Style"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:178
+msgid "Single Image"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:179
+msgid "Multiple Images"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:264
+msgid "Title #1"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:265
+msgid "Subtitle #1"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:266
+#: inc/elementor/widgets/link-showcase.php:271
+msgid "#"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:269
+msgid "Title #2"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:270
+msgid "Subtitle #2"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:435
+msgid "Number Color"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:460
+#: inc/elementor/widgets/link-showcase.php:557
+#: inc/elementor/widgets/link-showcase.php:691
+#: inc/elementor/widgets/video.php:147
+msgid "Position Vertical"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:524
+msgid "Image 1"
+msgstr ""
+
+#: inc/elementor/widgets/link-showcase.php:658
+msgid "Image 2"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:25
+msgid "MailChimp Sign-Up Form"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:66
+#: inc/elementor/widgets/menu-canvas.php:42
+#: inc/elementor/widgets/process.php:145 inc/elementor/widgets/search.php:41
+msgid "Layout 1"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:67
+#: inc/elementor/widgets/menu-canvas.php:43
+#: inc/elementor/widgets/process.php:146 inc/elementor/widgets/search.php:42
+msgid "Layout 2"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:80
+msgid "Form Group"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:182
+msgid "Hidden form checkbox"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:194
+msgid "Input"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:221
+#: inc/elementor/widgets/mailchimp.php:274
+msgid "Color Placeholder"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:243
+msgid "Color Border"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:256
+msgid "Focus"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:411
+msgid "Background Color Icon"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:475
+msgid "Background Color Icon "
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:508
+msgid "Icon Color hover"
+msgstr ""
+
+#: inc/elementor/widgets/mailchimp.php:519
+msgid "Icon Border Color hover"
+msgstr ""
+
+#: inc/elementor/widgets/menu-canvas.php:16
+msgid "Industras Menu Canvas"
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:19
+msgid "Industras Nav Menu"
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:64 inc/elementor/widgets/nav-menu.php:90
+#: inc/elementor/widgets/vertical-menu.php:75
+#: inc/elementor/widgets/vertical-menu.php:116 inc/template-functions.php:1049
+msgid "Menu"
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:70
+#: inc/elementor/widgets/vertical-menu.php:81
+msgid ""
+"Go to the <a href=\"%s\" target=\"_blank\">Menus screen</a> to manage your "
+"menus."
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:78
+#: inc/elementor/widgets/vertical-menu.php:89
+msgid "There are no menus in your site."
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:78
+#: inc/elementor/widgets/vertical-menu.php:89
+msgid "Go to the <a href=\"%s\" target=\"_blank\">Menus screen</a> to create one."
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:125
+msgid "Typography Menu"
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:134
+msgid "Typography Sub Menu"
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:167
+#: inc/elementor/widgets/nav-menu.php:228
+msgid "Divider"
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:184
+#: inc/elementor/widgets/nav-menu.php:247
+#: inc/elementor/widgets/nav-menu.php:313
+msgid "Color Menu"
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:195
+#: inc/elementor/widgets/nav-menu.php:259
+#: inc/elementor/widgets/nav-menu.php:326
+msgid "Color Sub Menu"
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:206
+msgid "Background Dropdown"
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:271
+#: inc/elementor/widgets/nav-menu.php:337
+msgid "Background Item"
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:283
+msgid "Line Color"
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:349
+msgid "Line Color "
+msgstr ""
+
+#: inc/elementor/widgets/nav-menu.php:390 inc/template-functions.php:187
+msgid "Primary Navigation"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:25
+msgid "Posts Grid"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:54
+msgid "Query"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:62
+#: inc/elementor/widgets/products-recently.php:93
+#: inc/elementor/widgets/products.php:113 inc/elementor/widgets/project.php:110
+#: inc/elementor/widgets/service.php:110
+msgid "Posts Per Page"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:72
+#: inc/elementor/widgets/products.php:123 inc/elementor/widgets/service.php:165
+#: inc/merlin-config.php:316 inc/merlin-config.php:320
+msgid "Advanced"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:80
+#: inc/elementor/widgets/products.php:131 inc/elementor/widgets/project.php:174
+#: inc/elementor/widgets/service.php:173
+msgid "Order By"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:84
+#: inc/elementor/widgets/products.php:135 inc/elementor/widgets/project.php:178
+#: inc/elementor/widgets/service.php:177
+#: inc/elementor/widgets/testimonial.php:142
+msgid "Date"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:86
+#: inc/elementor/widgets/products.php:137 inc/elementor/widgets/project.php:180
+#: inc/elementor/widgets/service.php:179
+msgid "Menu Order"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:87
+#: inc/elementor/widgets/products.php:141 inc/elementor/widgets/project.php:182
+#: inc/elementor/widgets/service.php:181
+msgid "Random"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:95
+#: inc/elementor/widgets/products.php:149 inc/elementor/widgets/project.php:190
+#: inc/elementor/widgets/service.php:189
+msgid "Order"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:99
+#: inc/elementor/widgets/products.php:153 inc/elementor/widgets/project.php:194
+#: inc/elementor/widgets/service.php:193
+msgid "ASC"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:100
+#: inc/elementor/widgets/products.php:154 inc/elementor/widgets/project.php:195
+#: inc/elementor/widgets/service.php:194
+msgid "DESC"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:108
+#: inc/elementor/widgets/product-categories.php:87
+#: inc/elementor/widgets/product-categories.php:112
+#: inc/elementor/widgets/products.php:162 inc/template-functions.php:488
+#: inc/template-functions.php:596
+msgid "Categories"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:119
+#: inc/elementor/widgets/products.php:173
+msgid "Category Operator"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:123
+#: inc/elementor/widgets/products.php:177
+#: inc/elementor/widgets/products.php:205
+#: inc/merlin/includes/class-wc-widget-layered-nav.php:80
+msgid "AND"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:124
+#: inc/elementor/widgets/products.php:178
+#: inc/elementor/widgets/products.php:206
+msgid "IN"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:125
+#: inc/elementor/widgets/products.php:179
+#: inc/elementor/widgets/products.php:207
+msgid "NOT IN"
+msgstr ""
+
+#: inc/elementor/widgets/posts-grid.php:136
+msgid "Query Sticky"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:28
+msgid "Industras Pricing"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:43 inc/elementor/widgets/pricing.php:422
+msgid "Header"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:90
+msgid "Special"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:101 inc/elementor/widgets/pricing.php:545
+msgid "Pricing"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:108 inc/elementor/widgets/pricing.php:601
+msgid "Currency Symbol"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:138
+msgid "Custom Symbol"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:149
+msgid "Price"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:161
+msgid "Currency Format"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:173
+#: inc/woocommerce/woocommerce-template-functions.php:910
+msgid "Sale"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:184 inc/elementor/widgets/pricing.php:698
+msgid "Original Price"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:199 inc/elementor/widgets/pricing.php:780
+msgid "Period"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:201
+msgid "Monthly"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:210 inc/elementor/widgets/pricing.php:839
+msgid "Features"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:271
+msgid "List Item #1"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:275
+msgid "List Item #2"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:279
+msgid "List Item #3"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:292 inc/elementor/widgets/pricing.php:959
+msgid "Footer"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:401
+msgid "Border Hover"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:825
+msgid "Beside"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:1007
+msgid "Extra Small"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:1011
+msgid "Extra Large"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:25
+msgid "Industras Process"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:59
+msgid "Process Title"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:69
+msgid "Process Content"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:113
+msgid "Process Items"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:118
+msgid "Process #1"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:119 inc/elementor/widgets/process.php:124
+#: inc/elementor/widgets/process.php:129
+msgid ""
+"If you remember the very first time you have met with the person you love "
+"or your friend, it would be nice to let the person know that you still "
+"remember that very moment."
+msgstr ""
+
+#: inc/elementor/widgets/process.php:123
+msgid "Process #2"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:128
+msgid "Process #3"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:141
+msgid "Process Style"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:147 inc/elementor/widgets/search.php:43
+msgid "Layout 3"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:182
+#: inc/elementor/widgets/slide-scrolling.php:230
+#: inc/elementor/widgets/text-scrolling.php:311
+msgid "Item"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:407
+msgid "Indexpad Number"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:416
+msgid "Indexpad Color"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:499
+msgid "Index"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:508
+msgid "Index Color"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:520
+msgid "Index Background"
+msgstr ""
+
+#: inc/elementor/widgets/process.php:628
+msgid "%s step"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:54
+msgid "Industras Product Categories"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:96
+msgid "Alternate Name"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:104
+msgid "Sub"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:195
+#: inc/elementor/widgets/service.php:209
+msgid "Style 4"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:238
+msgid "Show Count"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:441
+msgid "Width Effects"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:736
+#: inc/elementor/widgets/text-scrolling.php:397
+msgid "Icon size"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:782
+#: inc/elementor/widgets/product-categories.php:1039
+#: inc/elementor/widgets/team-box.php:352
+msgid "Hover Color"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:800
+msgid "Box text"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:864
+#: inc/elementor/widgets/project.php:476 inc/elementor/widgets/project.php:562
+#: inc/elementor/widgets/project.php:648 inc/elementor/widgets/service.php:526
+#: inc/elementor/widgets/service.php:612 inc/elementor/widgets/service.php:717
+msgid "Text Align"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:1056
+msgid "Total"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:1096
+msgid "Color Count Text"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:1107
+msgid "Color Count"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:1188
+msgid "Choose Category"
+msgstr ""
+
+#: inc/elementor/widgets/product-categories.php:1253
+msgid "products"
+msgstr ""
+
+#: inc/elementor/widgets/products-recently.php:53
+msgid "Products Recently"
+msgstr ""
+
+#: inc/elementor/widgets/products-recently.php:102
+msgid "Gutter"
+msgstr ""
+
+#: inc/elementor/widgets/products-recently.php:136
+msgid "There’s no item that you viewed recently."
+msgstr ""
+
+#: inc/elementor/widgets/products.php:58 inc/elementor/widgets/products.php:365
+msgid "Products"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:136
+msgid "Post ID"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:138
+msgid "Number of purchases"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:139
+msgid "Average Product Rating"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:140
+msgid "Product Title"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:190
+msgid "Tags"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:201
+msgid "Tag Operator"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:218
+msgid "Product Type"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:222
+msgid "Newest Products"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:223
+msgid "On Sale Products"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:224
+msgid "Best Selling"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:225
+msgid "Top Rated"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:226
+msgid "Featured Product"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:227
+msgid "Product Name"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:235
+msgid "Products name"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:248
+msgid "Paginate"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:261
+msgid "Product Layout"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:274 inc/elementor/widgets/project.php:219
+#: inc/elementor/widgets/service.php:218
+msgid "Image Hover"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:297
+msgid "Show Discount Badge"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:317
+msgid "Show Time Sale"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:330
+msgid "Show Deal Sold"
+msgstr ""
+
+#: inc/elementor/widgets/products.php:343
+msgid "White Version"
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:14
+msgid "Industras Progress Bar"
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:22 inc/elementor/widgets/progress.php:77
+msgid "Progress Bar"
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:35
+msgid "My Skill"
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:43
+msgid "Percentage"
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:54
+msgid "Display Percentage"
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:96
+msgid "Background Color Progress"
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:126
+msgid "Progress Done Border Radius "
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:141
+msgid "Title Style"
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:182
+msgid "Percentage Style"
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:190
+msgid "Percentage Text"
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:199
+msgid "Percentage Color"
+msgstr ""
+
+#: inc/elementor/widgets/progress.php:229
+msgid "Percentage Margin"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:62
+msgid "Industras Project"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:119
+msgid "Show Title"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:131
+msgid "Show Excerpt Project"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:149 inc/elementor/widgets/service.php:154
+msgid "Show Pagination"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:165 inc/merlin/includes/class-cpt.php:78
+#: inc/template-functions.php:685 inc/template-functions.php:694
+msgid "Projects"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:179
+msgid "Project ID"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:181 inc/elementor/widgets/project.php:553
+msgid "Project Title"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:306
+msgid "Overlay Hover"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:320 inc/elementor/widgets/service.php:305
+msgid "Box Height"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:352
+msgid "Image Height"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:392 inc/elementor/widgets/service.php:337
+msgid "Box Content"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:426
+msgid "Content Align"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:442 inc/elementor/widgets/project.php:492
+#: inc/elementor/widgets/project.php:578 inc/elementor/widgets/project.php:664
+#: inc/elementor/widgets/service.php:542 inc/elementor/widgets/service.php:628
+#: inc/elementor/widgets/service.php:733
+msgid "Justify"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:467
+msgid "Project Subtitle"
+msgstr ""
+
+#: inc/elementor/widgets/project.php:639
+msgid "Project Excerpt"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:15
+msgid "Industras Search Form"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:53
+msgid "Border width"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:77
+msgid "Border Color Focus"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:102
+msgid "Text Hover"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:114
+msgid "Text Color Placeholder"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:126
+msgid "Background Form"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:138 inc/elementor/widgets/service.php:413
+#: inc/elementor/widgets/vertical-menu.php:170
+msgid "Color Icon"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:151
+msgid "Icon Hover"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:164
+msgid "Border Radius Input"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:176
+msgid "Padding Input"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:188
+msgid "Width Button"
+msgstr ""
+
+#: inc/elementor/widgets/search.php:228 inc/elementor/widgets/search.php:241
+msgid "Search"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:62 inc/elementor/widgets/service.php:247
+#: inc/merlin/includes/class-cpt.php:40
+msgid "Services"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:119
+msgid "Show Icon Service"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:131
+msgid "Show Excerpt Service"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:143
+msgid "Show Service Notice"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:178
+msgid "Service ID"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:180 inc/elementor/widgets/service.php:517
+msgid "Service Title"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:291
+msgid "Overlay"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:390
+msgid "Service Icon"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:441
+#: inc/elementor/widgets/vertical-menu.php:212
+msgid "Color Icon Hover"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:462
+msgid "Icon Width"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:603
+msgid "Service Excerpt"
+msgstr ""
+
+#: inc/elementor/widgets/service.php:708
+msgid "Service Notice"
+msgstr ""
+
+#: inc/elementor/widgets/slide-scrolling.php:53
+msgid "Industras Slide Scrolling"
+msgstr ""
+
+#: inc/elementor/widgets/slide-scrolling.php:105
+#: inc/elementor/widgets/text-scrolling.php:101
+msgid "Scrolling name"
+msgstr ""
+
+#: inc/elementor/widgets/slide-scrolling.php:107
+#: inc/elementor/widgets/text-scrolling.php:103
+msgid "Scrolling Name"
+msgstr ""
+
+#: inc/elementor/widgets/team-box.php:41
+msgid "Team Box"
+msgstr ""
+
+#: inc/elementor/widgets/team-box.php:104
+msgid "Team"
+msgstr ""
+
+#: inc/elementor/widgets/team-box.php:120
+msgid "Team list"
+msgstr ""
+
+#: inc/elementor/widgets/team-box.php:142
+#: inc/elementor/widgets/team-box.php:393
+#: inc/elementor/widgets/testimonial.php:799
+msgid "Job"
+msgstr ""
+
+#: inc/elementor/widgets/team-box.php:169
+msgid "Facebook"
+msgstr ""
+
+#: inc/elementor/widgets/team-box.php:170
+msgid "https://www.facebook.com/themelexus"
+msgstr ""
+
+#: inc/elementor/widgets/team-box.php:178
+msgid "Twitter"
+msgstr ""
+
+#: inc/elementor/widgets/team-box.php:179
+msgid "https://twitter.com/themelexus"
+msgstr ""
+
+#: inc/elementor/widgets/team-box.php:188
+msgid "LinkedIn"
+msgstr ""
+
+#: inc/elementor/widgets/team-box.php:189
+msgid "https://linkedin.com/themelexus"
+msgstr ""
+
+#: inc/elementor/widgets/team-box.php:441
+msgid "Icon Social"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:43
+msgid "Industras Testimonials"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:80
+msgid "Testimonials"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:106
+#: inc/elementor/widgets/testimonial.php:843
+msgid "Rating"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:111 inc/template-functions.php:1230
+#: woocommerce/single-product-reviews.php:170
+msgid "Very poor"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:112 inc/template-functions.php:1229
+#: woocommerce/single-product-reviews.php:169
+msgid "Not that bad"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:113 inc/template-functions.php:1228
+#: woocommerce/single-product-reviews.php:168
+msgid "Average"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:114 inc/template-functions.php:1227
+#: woocommerce/single-product-reviews.php:167
+msgid "Good"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:115 inc/template-functions.php:1226
+#: woocommerce/single-product-reviews.php:166
+msgid "Perfect"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:178
+msgid "Icon-view"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:182
+msgid "Stacked"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:183
+msgid "Framed"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:192
+msgid "Shape"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:312
+msgid "Show Backgroup"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:323
+msgid "Horizontal Left"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:348
+msgid "Horizontal Right"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:374
+msgid "Background Hover"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:411
+msgid "Alignment Content"
+msgstr ""
+
+#: inc/elementor/widgets/testimonial.php:437
+msgid "Alignment Info "
+msgstr ""
+
+#: inc/elementor/widgets/text-carousel.php:52
+msgid "Text Carousel"
+msgstr ""
+
+#: inc/elementor/widgets/text-carousel.php:96
+msgid "Texts"
+msgstr ""
+
+#: inc/elementor/widgets/text-carousel.php:105
+#: inc/elementor/widgets/text-carousel.php:107
+#: inc/elementor/widgets/text-carousel.php:108
+msgid "Text Item"
+msgstr ""
+
+#: inc/elementor/widgets/text-scrolling.php:62
+msgid "Industras Text Scrolling"
+msgstr ""
+
+#: inc/elementor/widgets/text-scrolling.php:111
+msgid "Scrolling duration"
+msgstr ""
+
+#: inc/elementor/widgets/text-scrolling.php:136
+msgid "Text Stroke"
+msgstr ""
+
+#: inc/elementor/widgets/text-scrolling.php:148
+msgid "Width Stroke"
+msgstr ""
+
+#: inc/elementor/widgets/text-scrolling.php:170
+msgid "Color Stroke"
+msgstr ""
+
+#: inc/elementor/widgets/text-scrolling.php:288
+msgid "Stroke style"
+msgstr ""
+
+#: inc/elementor/widgets/text-scrolling.php:383
+msgid "Icon Space Color"
+msgstr ""
+
+#: inc/elementor/widgets/timeline-slider.php:49
+msgid "industras Slider Timeline"
+msgstr ""
+
+#: inc/elementor/widgets/timeline-slider.php:83
+msgid "Select"
+msgstr ""
+
+#: inc/elementor/widgets/timeline-slider.php:100
+msgid "Slides to Show"
+msgstr ""
+
+#: inc/elementor/widgets/timeline-slider.php:114
+msgid "Timeline Spacing"
+msgstr ""
+
+#: inc/elementor/widgets/timeline-slider.php:131
+msgid "Timeline Width"
+msgstr ""
+
+#: inc/elementor/widgets/timeline-slider.php:182
+msgid "Choose Template"
+msgstr ""
+
+#: inc/elementor/widgets/vertical-menu.php:22
+msgid "Industras Vertical Menu"
+msgstr ""
+
+#: inc/elementor/widgets/vertical-menu.php:99
+msgid "Menu Layout"
+msgstr ""
+
+#: inc/elementor/widgets/vertical-menu.php:102
+msgid "Dropdown"
+msgstr ""
+
+#: inc/elementor/widgets/vertical-menu.php:103
+msgid "Navbar"
+msgstr ""
+
+#: inc/elementor/widgets/vertical-menu.php:269
+msgid "Separator"
+msgstr ""
+
+#: inc/elementor/widgets/vertical-menu.php:278
+msgid "Sub Menu"
+msgstr ""
+
+#: inc/elementor/widgets/vertical-menu.php:443
+msgid "Vertiacl Navigation"
+msgstr ""
+
+#: inc/elementor/widgets/video.php:20
+msgid "Industras Video"
+msgstr ""
+
+#: inc/elementor/widgets/video.php:50
+msgid "Support video from Youtube and Vimeo"
+msgstr ""
+
+#: inc/elementor/widgets/video.php:58
+msgid "Video Style"
+msgstr ""
+
+#: inc/elementor/widgets/video.php:62
+msgid "Popup"
+msgstr ""
+
+#: inc/elementor/widgets/video.php:75
+msgid "Tile"
+msgstr ""
+
+#: inc/megamenu/includes/admin/class-admin-assets.php:62
+msgid "Close"
+msgstr ""
+
+#: inc/megamenu/includes/admin/class-admin-assets.php:63
+msgid "Save"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:27
+msgid "Back"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:32
+msgid "Page Settings"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:34
+#: inc/megamenu/includes/hook-functions.php:37
+msgid "Navigator"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:41
+#: inc/megamenu/includes/hook-functions.php:43
+msgid "Responsive Mode"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:46
+#: inc/megamenu/includes/hook-functions.php:48
+msgid "History"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:56
+msgid "Publish"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:61
+#: inc/megamenu/includes/hook-functions.php:63
+msgid "Save Options"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:77
+#: inc/megamenu/includes/hook-functions.php:118
+msgid "Access denied"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:154
+msgid "No Use"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:155
+msgid "Custom Class"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:162
+msgid "Icon Class Name"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:175
+msgid "Badges Title"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:179
+msgid "Badges Color"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:183
+msgid "Badges Bg Color"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:188
+msgid "Mega Submenu Enabled"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:194
+msgid "Edit Megamenu Submenu"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:199
+msgid "Sub Megamenu Width"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:202
+msgid "Full Width"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:203
+msgid "Stretch Width"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:209
+msgid "Sub Mega Menu Max Width"
+msgstr ""
+
+#: inc/megamenu/includes/hook-functions.php:215
+msgid "Sub Mega Menu Position Left"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:464
+msgid "Something went wrong. Please refresh the page and try again!"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:613
+msgid "Please define default parameters in the form of an array."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:618
+msgid "Please define an SVG icon filename."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:727
+msgid "Welcome"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:734
+msgid "Child"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:740
+msgid "License"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:748
+msgid "Plugins"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:762
+msgid "Ready"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:867
+msgid "The welcome step has been displayed"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:962
+msgid "The license activation step has been displayed"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1033
+msgid "The child theme installation step has been displayed"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1122
+msgid "req"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1162
+msgid "The plugin installation step has been displayed"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1212
+msgid "Select Demo"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1250
+msgid "The content import step has been displayed"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1330
+msgid "The final step has been displayed"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1407
+msgid "The existing child theme was activated"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1424
+msgid "The newly generated child theme was activated"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1445
+msgid "Yikes! The theme activation failed. Please try again or contact support."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1454
+msgid "Please add your license key before attempting to activate one."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1467
+msgid "The license activation was performed with the following results"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1513 inc/merlin/class-merlin.php:1554
+msgid "An error occurred, please try again."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1526
+#. translators: Expiration date
+msgid "Your license key expired on %s."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1532
+msgid "Your license key has been disabled."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1536
+msgid ""
+"This appears to be an invalid license key. Please try again or contact "
+"support."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1541
+msgid "Your license is not active for this URL."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1546
+#. translators: EDD Item Name
+msgid "This appears to be an invalid license key for %s."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1550
+msgid "Your license key has reached its activation limit."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1644
+msgid "The child theme functions.php content was generated"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1675
+msgid "The child theme style.css content was generated"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1709
+msgid ""
+"The child theme screenshot was copied to the child theme, with the "
+"following result"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1711
+msgid "The child theme screenshot was not generated, because of these results"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1740
+msgid "Activating"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1756
+msgid "Updating"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1772 inc/merlin/class-merlin.php:1788
+#: inc/merlin/class-merlin.php:2005 inc/merlin/class-merlin.php:2018
+#: inc/merlin/class-merlin.php:2031 inc/merlin/class-merlin.php:2044
+#: inc/merlin/class-merlin.php:2057 inc/merlin/class-merlin.php:2070
+#: inc/merlin/class-merlin.php:2115
+msgid "Installing"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1780
+msgid "A plugin with the following data will be processed"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1792
+msgid "A plugin with the following data was processed"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1824
+msgid "The content importer AJAX call failed to start, because of incorrect data"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1829
+msgid "Invalid content!"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1840
+msgid "The content import AJAX call will be executed with this import data"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1882
+msgid "The content import AJAX call failed with this passed data"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1893
+msgid "Error"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1907
+msgid ""
+"The content importer AJAX call for retrieving total content import items "
+"failed to start, because of incorrect data."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:1912
+msgid "Invalid data!"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2003
+msgid "Demo content data."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2004 inc/merlin/class-merlin.php:2017
+#: inc/merlin/class-merlin.php:2030 inc/merlin/class-merlin.php:2043
+#: inc/merlin/class-merlin.php:2056 inc/merlin/class-merlin.php:2069
+msgid "Pending"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2015
+msgid "Widgets"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2016
+msgid "Sample widgets data."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2028
+msgid "Revolution Slider"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2029
+msgid "Sample Revolution sliders data."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2041
+msgid "Home Page"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2042
+msgid "Install homepage xml."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2054
+msgid "Redux Options"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2055
+msgid "Redux framework options."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2067
+msgid "After import setup"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2068
+msgid "After import setup."
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2099
+msgid "The revolution slider import was executed"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2136
+msgid "The home page was set"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2146
+msgid "The blog page was set"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2161
+msgid "The Hello world post status was set to draft"
+msgstr ""
+
+#: inc/merlin/class-merlin.php:2185
+msgid ""
+"This predefined demo import does not have the name parameter: "
+"import_file_name"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:53 inc/merlin/includes/breadcrumb.php:55
+#: inc/merlin/includes/breadcrumb.php:95 inc/merlin/includes/breadcrumb.php:96
+msgid "Breadcrumbs"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:54 inc/merlin/includes/breadcrumb.php:56
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:57
+#: inc/merlin/includes/class-custom-shapes.php:119
+msgid "Add New"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:58
+msgid "Add New Breadcrumb"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:59
+msgid "New Header Footer & Blocks Template"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:60
+msgid "Edit Header Footer & Blocks Template"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:61
+msgid "View Header Footer & Blocks Template"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:62
+msgid "All Breadcrumb"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:63
+msgid "Search Header Footer & Blocks Templates"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:64
+msgid "Parent Header Footer & Blocks Templates:"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:65
+msgid "No Header Footer & Blocks Templates found."
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:66
+msgid "No Header Footer & Blocks Templates found in Trash."
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:109
+msgid "Breadcrumb Options"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:137
+msgid "Display On"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:139
+msgid "Add locations for where this template should appear."
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:147
+msgid "Display Rules"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:151
+msgid "Add Display Rule"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:160
+msgid "Do Not Display On"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:162
+msgid "Add locations for where this template should not appear."
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:169
+msgid "Exclude On"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:172
+msgid "Add Exclusion Rule"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:182
+msgid "User Roles"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:183
+msgid "Display custom template based on user role."
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:190
+msgid "Users"
+msgstr ""
+
+#: inc/merlin/includes/breadcrumb.php:193
+msgid "Add User Rule"
+msgstr ""
+
+#: inc/merlin/includes/class-cpt.php:114
+msgid "Sidebar Single Service"
+msgstr ""
+
+#: inc/merlin/includes/class-cpt.php:116
+msgid "Display in service single page"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:112
+#: inc/merlin/includes/class-custom-shapes.php:140
+msgid "Custom shapes"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:113
+#: inc/merlin/includes/class-custom-shapes.php:139
+msgid "Custom shape"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:114
+msgid "Item Archives"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:115
+msgid "Item Attributes"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:116
+msgid "Parent Item:"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:117
+msgid "All Items"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:118
+msgid "Add New Item"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:120
+msgid "New Item"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:121
+msgid "Edit Item"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:122
+msgid "Update Item"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:123
+msgid "View Item"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:124
+msgid "View Items"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:125
+msgid "Search Item"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:126
+msgid "Not found"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:127
+msgid "Not found in Trash"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:128
+msgid "Featured Image"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:129
+msgid "Set featured image"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:130
+msgid "Remove featured image"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:131
+msgid "Use as featured image"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:132
+msgid "Insert into item"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:133
+msgid "Uploaded to this item"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:134
+msgid "Items list"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:135
+msgid "Items list navigation"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:136
+msgid "Filter items list"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-customizer-importer.php:30
+msgid "The customizer import has finished successfully"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-customizer-importer.php:57
+msgid "Error: The customizer import file is missing! File path: %s"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-customizer-importer.php:70
+msgid ""
+"Error: The customizer import file does not have any content in it. Please "
+"make sure to use the correct customizer import file."
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-customizer-importer.php:80
+msgid ""
+"Error: The customizer import file is not in a correct format. Please make "
+"sure to use the correct customizer import file."
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-customizer-importer.php:86
+msgid ""
+"Error: The customizer import file is not suitable for current theme. You "
+"can only import customizer settings for the same theme or a child theme."
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-downloader.php:49
+msgid "The file was not able to save to disk, while trying to download it"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-downloader.php:66
+msgid "Missing URL for downloading a file!"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-downloader.php:84
+msgid ""
+"An error occurred while fetching file from: %1$s%2$s%3$s!%4$sReason: %5$s - "
+"%6$s."
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-redux-importer.php:32
+msgid "The Redux Framework data was imported"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-widget-importer.php:72
+msgid "Error: Widget import file could not be found."
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-widget-importer.php:83
+msgid "Error: Widget import file does not have any content in it."
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-widget-importer.php:105
+msgid "Error: Widget import data could not be read. Please try a different file."
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-widget-importer.php:144
+msgid "Sidebar does not exist in theme (moving widget to Inactive)"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-widget-importer.php:165
+msgid "Site does not support widget"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-widget-importer.php:198
+msgid "Widget already exists"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-widget-importer.php:256
+msgid "Imported"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-widget-importer.php:260
+msgid "Imported to Inactive"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-widget-importer.php:266
+msgid "No Title"
+msgstr ""
+
+#: inc/merlin/includes/class-merlin-widget-importer.php:328
+msgid "No results for widget import!"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-layered-nav.php:14
+msgid ""
+"Display a list of attributes to filter products in your store.(Industras "
+"custom)"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-layered-nav.php:16
+msgid "Industras Filter Products by Attribute"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-layered-nav.php:66
+msgid "Filter by"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-layered-nav.php:72
+msgid "Attribute"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-layered-nav.php:78
+msgid "Query type"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-layered-nav.php:81
+msgid "OR"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:41
+msgid "A list or dropdown of product brands."
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:43
+#: inc/merlin/includes/class-wc-widget-product-brands.php:47
+msgid "Product Brands"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:53
+msgid "Show as dropdown"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:58
+msgid "Show logo brand"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:63
+msgid "Show product counts"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:68
+msgid "Show hierarchy"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:73
+msgid "Only show children of the current brand"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:78
+msgid "Hide empty brands"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:83
+msgid "Maximum depth"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:238
+msgid "No product brands exist."
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:263
+msgid "All Brands"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:264
+msgid "Parent Brand"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:265
+msgid "Parent Brand:"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:266
+msgid "New Brand Name"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:267
+msgid "Add New Brands"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:268
+msgid "Edit Brand"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:269
+msgid "Update Brand"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:270
+msgid "Separate Brand with commas"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:271
+msgid "Search Brands"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:272
+msgid "Add or remove Brands"
+msgstr ""
+
+#: inc/merlin/includes/class-wc-widget-product-brands.php:273
+msgid "Choose from the most used Brands"
+msgstr ""
+
+#: inc/merlin/includes/class-wp-widget-service.php:13
+msgid "List all service."
+msgstr ""
+
+#: inc/merlin/includes/class-wp-widget-service.php:17
+msgid "Service List"
+msgstr ""
+
+#: inc/merlin/includes/class-wp-widget-service.php:35
+msgid "Browse services"
+msgstr ""
+
+#: inc/merlin/includes/class-wp-widget-service.php:101
+#: inc/merlin/includes/recent-post.php:60
+msgid "(no title)"
+msgstr ""
+
+#: inc/merlin/includes/class-wp-widget-service.php:153
+msgid "Title:"
+msgstr ""
+
+#: inc/merlin/includes/class-wp-widget-service.php:158
+msgid "Number of posts to show:"
+msgstr ""
+
+#: inc/merlin/includes/class-wp-widget-service.php:164
+msgid "Display post date?"
+msgstr ""
+
+#: inc/merlin/includes/product-360-view.php:36
+#: inc/merlin/includes/product-360-view.php:56
+msgid "Delete image"
+msgstr ""
+
+#: inc/merlin/includes/product-360-view.php:36
+#: inc/merlin/includes/product-360-view.php:56
+msgid "Delete"
+msgstr ""
+
+#: inc/merlin/includes/product-360-view.php:56
+msgid "Add Images to Product 360 view Gallery"
+msgstr ""
+
+#: inc/merlin/includes/product-360-view.php:56
+msgid "Add to gallery"
+msgstr ""
+
+#: inc/merlin/includes/product-360-view.php:56
+msgid "Add product 360 view gallery images"
+msgstr ""
+
+#: inc/merlin/includes/product-360-view.php:65
+msgid "Product 360 View Gallery (optional)"
+msgstr ""
+
+#: inc/merlin/includes/recent-post.php:9
+msgid "Recent Posts"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/Importer.php:55
+msgid ""
+"The XMLReader class is missing! Please install the XMLReader PHP extension "
+"on your server"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/Importer.php:68
+msgid "Could not open the XML file for parsing!"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/Importer.php:248
+msgid "Content import start error: "
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/Importer.php:280
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:173
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:291
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:364
+msgid ""
+"This WXR file (version %s) is newer than the importer (version %s) and may "
+"not be supported. Please consider updating."
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/Importer.php:504
+msgid "New AJAX call!"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:135
+msgid "Could not open the file for parsing"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:514
+msgid "The file does not exist, please try again."
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:577
+msgid "Invalid author mapping"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:678
+msgid "Cannot import auto-draft posts"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:770
+msgid "Failed to import \"%s\": Invalid post type %s"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:780
+msgid "%s \"%s\" already exists."
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:858
+msgid "Skipping attachment \"%s\", fetching attachments disabled"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:872
+msgid "Failed to import \"%s\" (%s)"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:904
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1822
+msgid "Imported \"%s\" (%s)"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:909
+msgid "Post %d remapped to %d"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:949
+msgid "Failed to import term: %s - %s"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1094
+msgid "Invalid file type"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1593
+msgid "Failed to import user \"%s\""
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1614
+msgid "Imported user \"%s\""
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1618
+msgid "User %d remapped to %d"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1783
+msgid "Failed to import %s %s"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1827
+msgid "Term %d remapped to %d"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1886
+msgid "Failed to add metakey: %s, metavalue: %s to term_id: %d"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1895
+msgid "Meta for term_id %d : %s => %s ; successfully added!"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1947
+msgid "Remote server returned %1$d %2$s for %3$s"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1969
+msgid "Zero size file downloaded"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:1975
+msgid "Remote file is too large, limit is %s"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2000
+msgid "Running post-processing for post %d"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2013
+msgid "Could not find the post parent for \"%s\" (post #%d)"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2018
+msgid "Post %d was imported with parent %d, but could not be found"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2032
+msgid "Could not find the author for \"%s\" (post #%d)"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2037
+msgid "Post %d was imported with author \"%s\", but could not be found"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2063
+msgid "Post %d was marked for post-processing, but none was required."
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2074
+msgid "Could not update \"%s\" (post #%d) with mapped data"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2119
+msgid "Could not find the menu object for \"%s\" (post #%d)"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2124
+msgid ""
+"Post %d was imported with object \"%d\" of type \"%s\", but could not be "
+"found"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2146
+msgid "Could not find the comment parent for comment #%d"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2150
+msgid "Comment %d was imported with parent %d, but could not be found"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2164
+msgid "Could not find the author for comment #%d"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2168
+msgid "Comment %d was imported with author %d, but could not be found"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2185
+msgid "Could not update comment #%d with mapped data"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2216
+msgid "Faulty term_id provided in terms-to-be-remapped array %s"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2226
+msgid "No taxonomy provided in terms-to-be-remapped array for term #%d"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2236
+msgid "No parent_slug identified in remapping-array for term: %d"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2244
+msgid "The term(%d)\"s parent_slug (%s) is not found in the remapping-array."
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2258
+msgid "No data returned by get_term_by for term_id #%d"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2277
+msgid "Could not update \"%s\" (term #%d) with mapped data"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2287
+msgid "Term %d was successfully updated with parent %d"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2322
+msgid "Starting remapping of featured images"
+msgstr ""
+
+#: inc/merlin/vendor/proteusthemes/wp-content-importer-v2/src/WXRImporter.php:2331
+msgid "Remapping featured image ID %d to new ID %d for post ID %d"
+msgstr ""
+
+#: inc/merlin-config.php:269
+msgid "Theme Setup"
+msgstr ""
+
+#: inc/merlin-config.php:272
+#. translators: 1: Title Tag 2: Theme Name 3: Closing Title Tag
+msgid "%1$s%2$s Themes &lsaquo; Theme Setup: %3$s%4$s"
+msgstr ""
+
+#: inc/merlin-config.php:273
+msgid "Return to the dashboard"
+msgstr ""
+
+#: inc/merlin-config.php:274
+msgid "Disable this wizard"
+msgstr ""
+
+#: inc/merlin-config.php:276
+msgid "Skip"
+msgstr ""
+
+#: inc/merlin-config.php:278
+msgid "Start"
+msgstr ""
+
+#: inc/merlin-config.php:279
+msgid "Cancel"
+msgstr ""
+
+#: inc/merlin-config.php:283
+msgid "Import"
+msgstr ""
+
+#: inc/merlin-config.php:285
+msgid "Later"
+msgstr ""
+
+#: inc/merlin-config.php:288
+#. translators: Theme Name
+msgid "Activate %s"
+msgstr ""
+
+#: inc/merlin-config.php:290
+#. translators: Theme Name
+msgid "%s is Activated"
+msgstr ""
+
+#: inc/merlin-config.php:292
+#. translators: Theme Name
+msgid "Enter your license key to enable remote updates and theme support."
+msgstr ""
+
+#: inc/merlin-config.php:293
+msgid "License key"
+msgstr ""
+
+#: inc/merlin-config.php:294
+msgid "The theme is already registered, so you can go to the next step!"
+msgstr ""
+
+#: inc/merlin-config.php:295
+msgid "Your theme is activated! Remote updates and theme support are enabled."
+msgstr ""
+
+#: inc/merlin-config.php:296
+msgid "Need help?"
+msgstr ""
+
+#: inc/merlin-config.php:299
+#. translators: Theme Name
+msgid "Welcome to %s"
+msgstr ""
+
+#: inc/merlin-config.php:300
+msgid "Hi. Welcome back"
+msgstr ""
+
+#: inc/merlin-config.php:301
+msgid ""
+"This wizard will set up your theme, install plugins, and import content. It "
+"is optional & should take only a few minutes."
+msgstr ""
+
+#: inc/merlin-config.php:302
+msgid ""
+"You may have already run this theme setup wizard. If you would like to "
+"proceed anyway, click on the \"Start\" button below."
+msgstr ""
+
+#: inc/merlin-config.php:304
+msgid "Install Child Theme"
+msgstr ""
+
+#: inc/merlin-config.php:305
+msgid "You're good to go!"
+msgstr ""
+
+#: inc/merlin-config.php:306
+msgid "Let's build & activate a child theme so you may easily make theme changes."
+msgstr ""
+
+#: inc/merlin-config.php:307
+msgid ""
+"Your child theme has already been installed and is now activated, if it "
+"wasn't already."
+msgstr ""
+
+#: inc/merlin-config.php:308
+msgid "Learn about child themes"
+msgstr ""
+
+#: inc/merlin-config.php:309
+msgid "Awesome. Your child theme has already been installed and is now activated."
+msgstr ""
+
+#: inc/merlin-config.php:310
+msgid "Awesome. Your child theme has been created and is now activated."
+msgstr ""
+
+#: inc/merlin-config.php:313
+msgid "You're up to speed!"
+msgstr ""
+
+#: inc/merlin-config.php:314
+msgid "Let's install some essential WordPress plugins to get your site up to speed."
+msgstr ""
+
+#: inc/merlin-config.php:315
+msgid ""
+"The required WordPress plugins are all installed and up to date. Press "
+"\"Next\" to continue the setup wizard."
+msgstr ""
+
+#: inc/merlin-config.php:318
+msgid "Import Content"
+msgstr ""
+
+#: inc/merlin-config.php:319
+msgid ""
+"Let's import content to your website, to help you get familiar with the "
+"theme."
+msgstr ""
+
+#: inc/merlin-config.php:322
+msgid "All done. Have fun!"
+msgstr ""
+
+#: inc/merlin-config.php:325
+#. translators: Theme Author
+msgid "Your theme has been all set up. Enjoy your new theme by %s."
+msgstr ""
+
+#: inc/merlin-config.php:326
+msgid "Extras"
+msgstr ""
+
+#: inc/merlin-config.php:327
+msgid "View your website"
+msgstr ""
+
+#: inc/merlin-config.php:328
+msgid "Explore WordPress"
+msgstr ""
+
+#: inc/merlin-config.php:329
+msgid "Get Theme Support"
+msgstr ""
+
+#: inc/merlin-config.php:330
+msgid "Start Customizing"
+msgstr ""
+
+#: inc/modules/class-login.php:33
+msgid "Wrong username or password. Please try again!!!"
+msgstr ""
+
+#: inc/modules/class-login.php:39
+msgid "Signin successful, redirecting..."
+msgstr ""
+
+#: inc/project/class-project-content.php:320
+#: inc/service/class-service-content.php:313
+msgid "No data was founded"
+msgstr ""
+
+#: inc/template-functions.php:55
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: inc/template-functions.php:76
+msgid "Edit"
+msgstr ""
+
+#: inc/template-functions.php:96
+msgid ". All Rights Reserved."
+msgstr ""
+
+#: inc/template-functions.php:227 inc/template-functions.php:238
+msgid "Mobile Navigation"
+msgstr ""
+
+#: inc/template-functions.php:259
+msgid "Edit this section"
+msgstr ""
+
+#: inc/template-functions.php:315 inc/template-functions.php:408
+msgid "Pages:"
+msgstr ""
+
+#: inc/template-functions.php:390
+#. translators: %s: post title
+msgid "Read More"
+msgstr ""
+
+#: inc/template-functions.php:397
+#: template-parts/posts-grid/item-post-style-1.php:14
+#: template-parts/posts-grid/item-post-style-2.php:14
+#: template-parts/posts-grid/item-post-style-3.php:14
+msgid "Read more"
+msgstr ""
+
+#: inc/template-functions.php:525
+msgid "0 comments"
+msgstr ""
+
+#: inc/template-functions.php:525
+msgid "1 comment"
+msgstr ""
+
+#: inc/template-functions.php:525
+msgid "% comments"
+msgstr ""
+
+#: inc/template-functions.php:570
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#: inc/template-functions.php:616 woocommerce/single-product/meta.php:33
+#. translators: used between list items, there is a space after the comma
+msgid "Tag:"
+msgid_plural "Tags:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/template-functions.php:683
+msgid "Previous Project"
+msgstr ""
+
+#: inc/template-functions.php:687
+msgid "Previous Post"
+msgstr ""
+
+#: inc/template-functions.php:693
+msgid "Next Project"
+msgstr ""
+
+#: inc/template-functions.php:697
+msgid "Next Post"
+msgstr ""
+
+#: inc/template-functions.php:893
+msgid "Sign in"
+msgstr ""
+
+#: inc/template-functions.php:896 woocommerce/myaccount/form-login.php:75
+#: woocommerce/myaccount/form-login.php:111
+msgid "Register"
+msgstr ""
+
+#: inc/template-functions.php:896
+msgid "Create an Account"
+msgstr ""
+
+#: inc/template-functions.php:901
+msgid "Username or email"
+msgstr ""
+
+#: inc/template-functions.php:902 woocommerce/myaccount/form-login.php:80
+msgid "Username"
+msgstr ""
+
+#: inc/template-functions.php:905 inc/template-functions.php:907
+#: woocommerce/myaccount/form-login.php:43
+#: woocommerce/myaccount/form-login.php:96
+msgid "Password"
+msgstr ""
+
+#: inc/template-functions.php:910 woocommerce/myaccount/form-login.php:36
+msgid "Login"
+msgstr ""
+
+#: inc/template-functions.php:916 woocommerce/myaccount/form-login.php:54
+msgid "Lost your password?"
+msgstr ""
+
+#: inc/template-functions.php:925 inc/template-functions.php:939
+#: inc/template-functions.php:960
+msgid "Dashboard"
+msgstr ""
+
+#: inc/template-functions.php:939
+msgid "My account"
+msgstr ""
+
+#: inc/template-functions.php:943
+msgid "Orders"
+msgstr ""
+
+#: inc/template-functions.php:947
+msgid "Downloads"
+msgstr ""
+
+#: inc/template-functions.php:951
+msgid "Edit Address"
+msgstr ""
+
+#: inc/template-functions.php:955
+msgid "Account Details"
+msgstr ""
+
+#: inc/template-functions.php:964
+msgid "Log out"
+msgstr ""
+
+#: inc/template-functions.php:965
+msgid "Log Out"
+msgstr ""
+
+#: inc/template-functions.php:1160
+msgid "Full name"
+msgstr ""
+
+#: inc/template-functions.php:1166 woocommerce/myaccount/form-login.php:88
+msgid "Email address"
+msgstr ""
+
+#: inc/template-functions.php:1172
+msgid "Your  Inquiry"
+msgstr ""
+
+#: inc/template-functions.php:1204 woocommerce/single-product-reviews.php:135
+msgid "Email"
+msgstr ""
+
+#: inc/template-functions.php:1224 woocommerce/single-product-reviews.php:164
+msgid "Your rating"
+msgstr ""
+
+#: inc/template-functions.php:1225 woocommerce/single-product-reviews.php:165
+msgid "Rate&hellip;"
+msgstr ""
+
+#: inc/template-functions.php:1233 woocommerce/single-product-reviews.php:174
+msgid "Your review"
+msgstr ""
+
+#: inc/template-functions.php:1233
+msgid "Your review *"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-brand.php:60
+#: inc/woocommerce/class-woocommerce-brand.php:96
+msgid "Add Image"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-brand.php:61
+#: inc/woocommerce/class-woocommerce-brand.php:97
+msgid "Remove Image"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-extra.php:34
+msgid "Sale quantity"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-extra.php:35
+msgid ""
+"Set this quantity will make the product to be a deal. The sale will end "
+"when this quantity is sold out."
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-extra.php:40
+msgid "%s product is sold"
+msgid_plural "%s products are sold"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/woocommerce/class-woocommerce-settings.php:51
+msgid "Industras settings"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-settings.php:87
+msgid "Select size chart"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-settings.php:107
+msgid "Size chart"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-settings.php:113
+msgid "Size chart will take templates name prefix is \"SizeChart\""
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-settings.php:118
+msgid "Url Video"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-settings.php:123
+msgid "Product Label"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-settings.php:128
+msgid "Extra info"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-settings.php:182
+msgid "Size guide"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce-settings.php:200
+msgid "Enable time sale for all variable"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce.php:98
+msgid "Add to wishlist"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce.php:116
+msgid "Logout"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce.php:123
+msgid "My Account"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce.php:546
+#. translators: %s: rating
+msgid "Rated %s out of 5"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce.php:595
+msgid "WooCommerce Shop"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce.php:597
+msgid "Add widgets here to appear in your sidebar on blog posts and archive pages."
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce.php:605
+msgid "WooCommerce Single Product"
+msgstr ""
+
+#: inc/woocommerce/class-woocommerce.php:607
+msgid "Add widgets here to appear in your sidebar on single product page."
+msgstr ""
+
+#: inc/woocommerce/woocommerce-functions.php:306
+msgid "No results"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:71
+msgid "View your shopping cart"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:73
+msgid "%d"
+msgid_plural "%d"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:123
+msgid "Feed for all posts filed under %s"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:218
+#: inc/woocommerce/woocommerce-template-functions.php:224
+#: inc/woocommerce/woocommerce-template-functions.php:231
+msgid "All category"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:280
+#: woocommerce/product-searchform.php:24
+msgid "Search for:"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:284
+msgid "Search&hellip;"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:337
+msgid "Shopping cart"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:338
+msgid "close"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:644
+msgid "More products"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:648
+#: woocommerce/loop/pagination.php:54
+msgid "Prev"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:722
+msgid "You're viewing:"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:747
+msgid "Unit:"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:787
+#: inc/woocommerce/woocommerce-template-functions.php:789
+msgid "Availability:"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:787
+msgid "In Stock"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:789
+msgid "Out of Stock"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:861
+#: woocommerce/single-product/meta.php:23
+#: woocommerce/single-product/meta.php:36
+msgid "N/A"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:863
+#: woocommerce/single-product/meta.php:36
+msgid "SKU:"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:907
+msgid "Save "
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:928
+msgid "New!"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1185
+msgid "View As"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1186
+msgid "Grid View"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1189
+msgid "List View"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1202
+#: inc/woocommerce/woocommerce-template-functions.php:1204
+msgid "Hide Filters"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1205
+msgid "Show Filters"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1218
+msgid "Short by:"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1236
+msgid "%s review"
+msgid_plural "%s reviews"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1268
+msgid "End in:"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1268
+msgid "Hurry up! Sale ends in:"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1317
+msgid "Available: "
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1352
+#: inc/woocommerce/woocommerce-template-functions.php:1362
+#: woocommerce/content-widget-price-filter.php:32
+#. translators: Filter: verb "to filter"
+msgid "Filter"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1438
+msgid "Out Of Stock"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1502
+msgid "Brands: "
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1514
+msgid "Video"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1525
+msgid "360 View"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1622
+msgid "Ask a Question"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1624
+msgid "Ask about product"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1764
+#: woocommerce/single-product-reviews.php:41
+msgid "Reviews"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:2117
+msgid "Clear All"
+msgstr ""
+
+#: search.php:14
+#. translators: %s: search term
+msgid "Search Results for: %s"
+msgstr ""
+
+#: template-parts/author.php:36
+msgid "Website <i class=\"industras-icon-arrow-up\"></i>"
+msgstr ""
+
+#: template-parts/project/content-project.php:29
+#: template-parts/project/content-project.php:57
+msgid "View Project"
+msgstr ""
+
+#: template-parts/service/content-service.php:71
+msgid "More details"
+msgstr ""
+
+#: woocommerce/cart/cross-sells.php:36
+msgid "You may be interested in&hellip;"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:47
+msgid "Remove this item"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:91
+msgid "No products in the cart."
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:26
+msgid "You must be logged in to checkout."
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:56
+msgid "Your order"
+msgstr ""
+
+#: woocommerce/content-widget-price-filter.php:27
+#: woocommerce/content-widget-price-filter.php:28
+msgid "Min price"
+msgstr ""
+
+#: woocommerce/content-widget-price-filter.php:29
+#: woocommerce/content-widget-price-filter.php:30
+msgid "Max price"
+msgstr ""
+
+#: woocommerce/content-widget-price-filter.php:34
+msgid "Price: "
+msgstr ""
+
+#: woocommerce/content-widget-reviews.php:31
+msgid "by %s"
+msgstr ""
+
+#: woocommerce/global/quantity-input.php:28
+#. translators: %s: Quantity.
+msgid "Quantity"
+msgstr ""
+
+#: woocommerce/loop/pagination.php:33
+msgid "Load more"
+msgstr ""
+
+#: woocommerce/loop/pagination.php:35
+msgid "Loading..."
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:38
+msgid "Username or email address"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:40
+msgid "Enter your username or email address..."
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:45
+#: woocommerce/myaccount/form-login.php:98
+msgid "Enter your password..."
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:49
+msgid "Remember me"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:57
+msgid "Log in"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:82
+msgid "Enter your username..."
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:90
+msgid "Enter your email..."
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:103
+msgid "A password will be sent to your email address."
+msgstr ""
+
+#: woocommerce/order/form-tracking.php:33
+msgid ""
+"To track your order please enter your Order ID in the box below and press "
+"the \"Track\" button. This was given to you on your receipt and in the "
+"confirmation email you should have received."
+msgstr ""
+
+#: woocommerce/order/form-tracking.php:35
+msgid "Order ID"
+msgstr ""
+
+#: woocommerce/order/form-tracking.php:35
+msgid "Found in your order confirmation email."
+msgstr ""
+
+#: woocommerce/order/form-tracking.php:36
+msgid "Billing email"
+msgstr ""
+
+#: woocommerce/order/form-tracking.php:36
+msgid "Email you used during checkout."
+msgstr ""
+
+#: woocommerce/order/form-tracking.php:47
+msgid "Track"
+msgstr ""
+
+#: woocommerce/product-searchform.php:25
+msgid "Search products&hellip;"
+msgstr ""
+
+#: woocommerce/single-product/meta.php:31
+msgid "Category:"
+msgid_plural "Categories:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/single-product/meta.php:41
+msgid "share:"
+msgstr ""
+
+#: woocommerce/single-product/product-image.php:46
+msgid "Awaiting product image"
+msgstr ""
+
+#: woocommerce/single-product/rating.php:39
+msgid "(%s)"
+msgid_plural "(%s)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/single-product/related.php:62
+msgid "Related products"
+msgstr ""
+
+#: woocommerce/single-product/up-sells.php:37
+msgid "You may also like&hellip;"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:38
+#. translators: 1: reviews count 2: product name
+msgid "%1$s review for %2$s"
+msgid_plural "%1$s reviews for %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/single-product-reviews.php:55
+msgid "%1$s verified rating"
+msgid_plural "%1$s verified ratings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/single-product-reviews.php:104
+msgid "There are no reviews yet."
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:115
+#. translators: %s is product title
+msgid "Leave A Reply"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:115
+msgid "Be the first to review &ldquo;%s&rdquo;"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:117
+#. translators: %s is product title
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:121
+msgid "Send message"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:160
+#. translators: %s opening and closing link tags respectively
+msgid "You must be %1$slogged in%2$s to post a review."
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:181
+msgid "Only logged in customers who have purchased this product may leave a review."
+msgstr ""
+
+#. Theme Name of the plugin/theme
+msgid "Industras"
+msgstr ""
+
+#. Theme URI of the plugin/theme
+msgid "http://demo2.themelexus.com/industras/"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Industras - the ultimate Industry & Factory WordPress Theme. Tailored for "
+"businesses in the manufacturing, industrial, and factory sectors, Industras "
+"combines sleek design with powerful functionality."
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "Themelexus"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "http://themelexus.com/"
+msgstr ""
+
+#. Template Name of the plugin/theme
+msgid "Page Override"
+msgstr ""
+
+#. Template Name of the plugin/theme
+msgid "Homepage"
+msgstr ""
+
+#: comments.php:21
+#. translators: 1: number of comments, 2: post title
+msgctxt "comments title"
+msgid "%1$s Comment"
+msgid_plural "%1$s Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:1206
+#: inc/class-tgm-plugin-activation.php:3033
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2427
+#. translators: 1: install status, 2: update status
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2473
+#. translators: 1: number of plugins.
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:2567
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: inc/elementor/widgets/breadcrumb.php:236
+msgctxt "breadcrumb"
+msgid " Home"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:112
+msgctxt "Currency"
+msgid "Dollar"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:113
+msgctxt "Currency"
+msgid "Euro"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:114
+msgctxt "Currency"
+msgid "Baht"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:115
+msgctxt "Currency"
+msgid "Franc"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:116
+msgctxt "Currency"
+msgid "Guilder"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:117
+msgctxt "Currency"
+msgid "Krona"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:118
+msgctxt "Currency"
+msgid "Lira"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:119
+msgctxt "Currency"
+msgid "Peseta"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:120
+msgctxt "Currency"
+msgid "Peso"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:121
+msgctxt "Currency"
+msgid "Pound Sterling"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:122
+msgctxt "Currency"
+msgid "Real"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:123
+msgctxt "Currency"
+msgid "Ruble"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:124
+msgctxt "Currency"
+msgid "Rupee"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:125
+msgctxt "Currency"
+msgid "Rupee (Indian)"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:126
+msgctxt "Currency"
+msgid "Shekel"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:127
+msgctxt "Currency"
+msgid "Yen/Yuan"
+msgstr ""
+
+#: inc/elementor/widgets/pricing.php:128
+msgctxt "Currency"
+msgid "Won"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:110
+msgctxt "Post Type General Name"
+msgid "Custom shapes"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:111
+msgctxt "Post Type Singular Name"
+msgid "Custom shape"
+msgstr ""
+
+#: inc/merlin/includes/class-custom-shapes.php:164
+msgctxt "Elementor Custom Shapes"
+msgid "Custom Shapes"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-functions.php:238
+msgctxt " review count"
+msgid " review"
+msgid_plural " reviews"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:287
+#: woocommerce/product-searchform.php:26
+msgctxt "submit button"
+msgid "Search"
+msgstr ""
+
+#: inc/woocommerce/woocommerce-template-functions.php:1165
+msgctxt "items wishlist"
+msgid "Item"
+msgid_plural "Items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/global/quantity-input.php:43
+msgctxt "Product quantity input tooltip"
+msgid "Qty"
+msgstr ""

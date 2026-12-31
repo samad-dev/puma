@@ -1,0 +1,4517 @@
+{
+ "meta": {
+  "company": "Puma Energy Pakistan (Private) Limited",
+  "title": "Pumps Retail Prices of HSD and PMG",
+  "effective_from": "2026-02-01",
+  "currency": "PKR",
+  "unit": "per Litre",
+  "total": 563,
+  "source": "puma-pumps-prices-from-01-02-2026.pdf"
+ },
+ "data": [
+  {
+   "sno": 1,
+   "name": "A. K. MANN PETROLEUM",
+   "address": "Chak # 112/7R, T. T. Singh-Burewala Road",
+   "city": "Toba Tek Singh",
+   "hsd": 271.3,
+   "pmg": 256.09
+  },
+  {
+   "sno": 2,
+   "name": "A.A ENTERPRISES TMS",
+   "address": "SHAHPUR JAHANIAN TEHSIL MORO DISTRICT",
+   "city": "Moro",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 3,
+   "name": "A.Q MALIKANI PETROLEUM SERVICES",
+   "address": "Survey No.32 Deh Sattar Dino Shah,Tapo Mullan Dist",
+   "city": "Thatta",
+   "hsd": 271.65,
+   "pmg": 256.44
+  },
+  {
+   "sno": 4,
+   "name": "A.S PETROLEUM SERVICE",
+   "address": "Mouza Naroki Majaha, Pattoki-Changa Manga Road",
+   "city": "Pattoki",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 5,
+   "name": "AADIL PETROLEUM SERVICES",
+   "address": "At Aray Wala Mouza Pakki (Near Qasba Shah Sadar Din)KM 26/27 From Dera Gazi Khan, Tunsaroad Indus N-55",
+   "city": "Dera Ghazi Khan",
+   "hsd": 270.08,
+   "pmg": 254.87
+  },
+  {
+   "sno": 6,
+   "name": "ABBAS FILLING STATION",
+   "address": "Block # 165/3 & 4, Sub #3A-3B-4A & 4B, Deh 86Nasrat Main Sanghar Road",
+   "city": "Nawabshah",
+   "hsd": 270.03,
+   "pmg": 254.82
+  },
+  {
+   "sno": 7,
+   "name": "ABBAS PETROLEUM STATION",
+   "address": "Kharian Dinga Road Noonan Wali Distt GujratNoonan Wali",
+   "city": "Noonan Wali - Gujrat",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 8,
+   "name": "ABBASI PETROLEUM STATION",
+   "address": "Servery No. 475, Situated in Deh Moro & Taluka Moro",
+   "city": "Moro",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 9,
+   "name": "ABBASIA FILLING STATION",
+   "address": "Taluka Gularchi Plot No.A3 Khi Road, Shaheed Fazil",
+   "city": "Badin",
+   "hsd": 272.02,
+   "pmg": 256.81
+  },
+  {
+   "sno": 10,
+   "name": "ABDUL RAFAY PETROLEUM",
+   "address": "Mouza Kotla Qasim Khan Dinga Road, Tehsil Lala Mou",
+   "city": "Gujrat",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 11,
+   "name": "ABDUL SATTAR PETROLEUM SERVICE",
+   "address": "Mouza Manga Ottar, (Near Honda Factory), on National Highway (N-5) (South Bond)",
+   "city": "Lahore",
+   "hsd": 269.91,
+   "pmg": 254.7
+  },
+  {
+   "sno": 12,
+   "name": "ABDULLAH PETROLEUM",
+   "address": "Chak Beli Khan / Rawalpindi Road, Tehsil & Distt Rawalpindi",
+   "city": "Rawalpindi",
+   "hsd": 269.92,
+   "pmg": 254.71
+  },
+  {
+   "sno": 13,
+   "name": "ABDULLAH PETROLEUM STATION- GUJRAT",
+   "address": "Mouza Ganja B/W KM 8/9 From Lala Mopuza On NoonwalOn Noonwali-Ganja-Lala Mouza Road",
+   "city": "Gujrat",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 14,
+   "name": "Abdullah Petroleum Service",
+   "address": "Petrol Pump Baloch AJK, Baloch",
+   "city": "Pallandri",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 15,
+   "name": "ABDULLAH RAFIQ PET",
+   "address": "Plot Murabba No.191 Killa No.9_2 10_2 11_2 12_2 Khata No.555 at Mouza Bhango Ghurbi B_W KM No.4_5 From Shorkot on Multan_Jhang Road",
+   "city": "Jhang",
+   "hsd": 271.54,
+   "pmg": 256.33
+  },
+  {
+   "sno": 16,
+   "name": "ABID CNG STATION & PS",
+   "address": "On Jalal Pur Pirwala Road At Mouza KhaipurOpposite Al-Shamas At Shujanad",
+   "city": "Multan",
+   "hsd": 269.53,
+   "pmg": 254.32
+  },
+  {
+   "sno": 17,
+   "name": "ADIL FILLING STATION",
+   "address": "Survey No. 88, Deh & Tapoo Dero Taluka & Distt Dad",
+   "city": "Dadu",
+   "hsd": 269.93,
+   "pmg": 254.72
+  },
+  {
+   "sno": 18,
+   "name": "ADINA FILLING STATION (SWABI)",
+   "address": "Mouza Adina B/W 24-25Km from MardanMardan / Swabi Road,",
+   "city": "Swabi",
+   "hsd": 270.61,
+   "pmg": 255.4
+  },
+  {
+   "sno": 19,
+   "name": "ADMORE CITY PETROLEUM SERVICE",
+   "address": "Mouza Pacca, Near Telephone ExchangeB/W 0-1 Km Karor Pacca, Dunyapur Road",
+   "city": "Karor Pacca",
+   "hsd": 270.21,
+   "pmg": 255.0
+  },
+  {
+   "sno": 20,
+   "name": "MASHALLAH FILLING STATION",
+   "address": "plot khasra No.123_4 56_1 Mouza Khel B_W KM No.14_15From Jaranwala on Lahore_Buchekey_jaranwala Road Tehsil Jaranwala District Faisalabad",
+   "city": "Faisalabad",
+   "hsd": 269.94,
+   "pmg": 254.73
+  },
+  {
+   "sno": 21,
+   "name": "AFRIDI ENERGY PVT LTD",
+   "address": "Survery No.318, Deh Sahib Saman, Tapo and Taluka MatiariMain Highway,",
+   "city": "Hyderabad",
+   "hsd": 271.15,
+   "pmg": 255.94
+  },
+  {
+   "sno": 22,
+   "name": "AFZAL FILLING STATION - GUJRAT",
+   "address": "Mouza Dhool Khurd, Dinga Road, KM 1-15, G.T.Rd",
+   "city": "Gujrat",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 23,
+   "name": "AHMAD PETROLEUM SERVICE",
+   "address": "Mouza Jatoi Shumali on Jamal pur RoadTehsil Jatoi, Dist. Muzaffargarhsil Jatoi",
+   "city": "Muzaffargarh",
+   "hsd": 270.4,
+   "pmg": 255.19
+  },
+  {
+   "sno": 24,
+   "name": "AHMAD PETROLEUM SERVICE",
+   "address": "Plot Khasra No. 131/19 Khata No. 190, B/W 6/7 Km from Shujabad on Jalalpur Pir wala Shujabad Road, at Mouza Basti Mithu Gharbi tehsil Shujabad, District Multan",
+   "city": "Shujabad",
+   "hsd": 270.4,
+   "pmg": 255.19
+  },
+  {
+   "sno": 25,
+   "name": "AHSAN FILLING STATION",
+   "address": "Dajal-Jampur Rd, Rajanpur, Punjab, Pakistan",
+   "city": "Rajanpur",
+   "hsd": 270.65,
+   "pmg": 255.44
+  },
+  {
+   "sno": 26,
+   "name": "AJMAL LILAHA PETROLEUM SERVICE",
+   "address": "Mouza 129/EB, B/W KM 15/16 On Mouhammad NagarJamlera RdTehisl Arifwala",
+   "city": "Pakpattan",
+   "hsd": 269.76,
+   "pmg": 254.55
+  },
+  {
+   "sno": 27,
+   "name": "AJMAL PETROLEUM SERVICE",
+   "address": "Mouza Tibba Sultan Pur B/w 71-72 Km from BahawalpurChowk Asim / Duniya Pur / Saleem Khan Road",
+   "city": "Mailsi - Vehari",
+   "hsd": 269.85,
+   "pmg": 254.64
+  },
+  {
+   "sno": 28,
+   "name": "AKHTAR FILLING STATION",
+   "address": "Mouza Bajkata, B/W 14-15KM from Duggaron Dewane Baba/Swari Road, Teh.Gagra, Dist",
+   "city": "Peshawar",
+   "hsd": 271.41,
+   "pmg": 256.2
+  },
+  {
+   "sno": 29,
+   "name": "AL- BARKET PETROLEUM SERVICE",
+   "address": "Chak 739, GB, Jakhar, Teh. Kamalia Distt Toba Tek",
+   "city": "Kamalia",
+   "hsd": 271.22,
+   "pmg": 256.01
+  },
+  {
+   "sno": 30,
+   "name": "AL EMAAN FILLING STATION",
+   "address": "Mouza Vanike Tarar, On Rasoolnagar-Kothara-Jalalpur Rd.KM 31/32 From Jalalpur Bhattian Tehsil",
+   "city": "Hafizabad",
+   "hsd": 270.5,
+   "pmg": 255.29
+  },
+  {
+   "sno": 31,
+   "name": "AL FARID PETROLEUM SERVICES",
+   "address": "Mouza Kot Ranjeet, B/W 2-3KM from Sheikhupura on Son Sheikhupura / Gujranwala Road",
+   "city": "Sheikhupura",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 32,
+   "name": "AL FAZAL PETROLEUM SERVICE",
+   "address": "head Sulemanki road Havely Lakha depalpur",
+   "city": "Okara",
+   "hsd": 270.52,
+   "pmg": 255.31
+  },
+  {
+   "sno": 33,
+   "name": "AL HAQ PETROLEUM SERVICE",
+   "address": "Mouza Mandi Town, on District Complex Road",
+   "city": "Layyah",
+   "hsd": 271.1,
+   "pmg": 255.89
+  },
+  {
+   "sno": 34,
+   "name": "Al- Harmain Petroleum",
+   "address": "Plot khasra no.582,632,635, Kheawt no.775, Khatooni No.1326 to 1329, At Mohalla Chowk Bhattian, On Chakwal-Mendra Road, B/W kms, 1/2 from Tehsil Chowk,teshil",
+   "city": "Chakwal",
+   "hsd": 270.59,
+   "pmg": 255.38
+  },
+  {
+   "sno": 35,
+   "name": "AL HARMAIN PETROLEUM SERVICES",
+   "address": "Mouza Kotla Azyd Yar Khan B/W KM 12/13 From Rajhan Pur Rd.On Aqil Pur Road Tehsil",
+   "city": "Rajanpur",
+   "hsd": 271.63,
+   "pmg": 256.42
+  },
+  {
+   "sno": 36,
+   "name": "AL IQBAL FILLING STATION",
+   "address": "Mandi ahmad ababd road hujra shah muqeem Distt Okara",
+   "city": "Depalpur",
+   "hsd": 269.66,
+   "pmg": 254.45
+  },
+  {
+   "sno": 37,
+   "name": "AL JANAT PET SERVICE",
+   "address": "SHAHI ROAD SAHJA RAHIM KHAN KHANPUR",
+   "city": "Rahim Yar Khan",
+   "hsd": 272.67,
+   "pmg": 257.46
+  },
+  {
+   "sno": 38,
+   "name": "AL MADINA FILLING STATION-THATTA",
+   "address": "Survery # 221/5, Deh Jarrar Kat Tappa MeharOn National Highway (N-5) Road Tehsil Hassanabal",
+   "city": "Thatta",
+   "hsd": 271.36,
+   "pmg": 256.15
+  },
+  {
+   "sno": 39,
+   "name": "AL- MADINA PETROLEUM PHALIA",
+   "address": "Gujrat-Sargodha Road, Teh. Phalia",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.29,
+   "pmg": 255.08
+  },
+  {
+   "sno": 40,
+   "name": "AL- MUSTAFA FILLING STATION",
+   "address": "Survey No. 10 Deh & Tapo sial Pathan Taulka Gambat",
+   "city": "Khairpur",
+   "hsd": 270.83,
+   "pmg": 255.62
+  },
+  {
+   "sno": 41,
+   "name": "AL NOOR FILLING STATION-MUZAFFARGARH",
+   "address": "Taliri by pass Multan road Distt Muzaffar garh",
+   "city": "Muzaffargarh",
+   "hsd": 269.59,
+   "pmg": 254.38
+  },
+  {
+   "sno": 42,
+   "name": "Al-Rafi Petroelum Service",
+   "address": "Samundri Garh Road, Faisalabad.",
+   "city": "Faisalabad",
+   "hsd": 270.05,
+   "pmg": 254.84
+  },
+  {
+   "sno": 43,
+   "name": "AL- RAZA Petroleum -JHELUM",
+   "address": "Mouza Pir Chak On P.D Khan Road, B/W KM 55/56From Jhelum Tehsil P.D Khan Tehsil P.D Khyan",
+   "city": "Jhelum",
+   "hsd": 270.25,
+   "pmg": 255.04
+  },
+  {
+   "sno": 44,
+   "name": "AL SAIF PETROELUM SERVICES",
+   "address": "Mouza Sunkyah B/W, KM 39/40 Lien Jhelum On Mirpur Chichian Road, Tehsil",
+   "city": "Mirpur",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 45,
+   "name": "Al Wattan Petroleum",
+   "address": "Between KM 26/27 Gujranwala-Sialkot Rd. Mouza GagaTeh. Daska",
+   "city": "Sialkot",
+   "hsd": 270.32,
+   "pmg": 255.11
+  },
+  {
+   "sno": 46,
+   "name": "ALAM FILLING STATION",
+   "address": "Mouza Nagooha, on Mangora Main Road, Tehsil Barikot",
+   "city": "Mingora-swat",
+   "hsd": 271.1,
+   "pmg": 255.89
+  },
+  {
+   "sno": 47,
+   "name": "AL-ARQUM PETROLEUM SERVICE",
+   "address": "Khasra 2457, Khewat 205-209, Khatoni 526, 529Chak Aggo, Gujranwala-Hafizabad Road.",
+   "city": "Gujranwala",
+   "hsd": 270.67,
+   "pmg": 255.46
+  },
+  {
+   "sno": 48,
+   "name": "AL-BARKAT PETROLEUM",
+   "address": "Plot Khewat No.346354 Khasra No.1297 Khatooni No.1195 at Mouza Arzanipur in B_W KM No.55_56 From Kasur on Kasur_Depalpur Road",
+   "city": "Kasur",
+   "hsd": 271.54,
+   "pmg": 256.33
+  },
+  {
+   "sno": 49,
+   "name": "AL-BASHIR PETROLEUM SERVICE",
+   "address": "Mouza Ratto, B/W 13-14Km from Narang on Qadarabad-Runmal Road, Tehsil Phali",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.49,
+   "pmg": 255.28
+  },
+  {
+   "sno": 50,
+   "name": "AL-BASI PETROLEUM SERVICE",
+   "address": "Mouza Jalal Pur Jattan, B/W 14-15Km from Gujranon Tanda Road, Tehsil",
+   "city": "Gujrat",
+   "hsd": 269.72,
+   "pmg": 254.51
+  },
+  {
+   "sno": 51,
+   "name": "Al-Fahad Waziristan F/s.",
+   "address": "Plot Khasra No.48_20_21 At Mouza Gopalpur Km No.921_922 on National Highway Multan Bahawalpur Road Tehsil and District Multan",
+   "city": "Multan",
+   "hsd": 270.07,
+   "pmg": 254.86
+  },
+  {
+   "sno": 52,
+   "name": "PAK MIANWALI PETROLEUM SERVICE",
+   "address": "B/W KmM 52-53 From Khanewal-Lodhran-Bahawalpur Rd.Mailsi",
+   "city": "Mailsi - Vehari",
+   "hsd": 270.05,
+   "pmg": 254.84
+  },
+  {
+   "sno": 53,
+   "name": "Al-Falah Filling Station",
+   "address": "KLP Road, Chak 64NP, Near Shaikh Wahin, Rahimyar Khan",
+   "city": "Rahim Yar Khan",
+   "hsd": 272.4,
+   "pmg": 257.19
+  },
+  {
+   "sno": 54,
+   "name": "AL-FATEH PETROLEUM SERVICE",
+   "address": "Mouza Badiana Pasroor Road, Sialkot",
+   "city": "Sialkot",
+   "hsd": 270.78,
+   "pmg": 255.57
+  },
+  {
+   "sno": 55,
+   "name": "AL-GHANI PETROLEUM SERVICE",
+   "address": "Village Sardar Garhi B/W 1693-1694KMon National Highway (N-5)",
+   "city": "Peshawar",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 56,
+   "name": "AL-GHOUSIA FILLING STATION",
+   "address": "Plot Survey No.450-451, Deh Ubauro, Near National Near National Highway, Taluka Ubauro",
+   "city": "Ubauro",
+   "hsd": 271.6,
+   "pmg": 256.39
+  },
+  {
+   "sno": 57,
+   "name": "AL-HAFEEZ FILLING STATION",
+   "address": "Mouza Chorasta main khan on Plot No. Khasra No. 15-16 Khewat No. 8-8 Khatooni No. 155 to 203 in Km No. 8-9 from Depalpur District Okara",
+   "city": "Okara",
+   "hsd": 269.93,
+   "pmg": 254.72
+  },
+  {
+   "sno": 58,
+   "name": "Hamza Abbas Fs.",
+   "address": "Plot Khasra No.2529, at Mouza Mandana Mangral B/W KM 1415, From Rawat Kalar Syedan Road, Tehsil Kalar Syedan, District Rawalpindi",
+   "city": "Kallar Syedan",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 59,
+   "name": "AL-HAIDER PETROLEUM SERVICE",
+   "address": "Near ghara more multan road veahri Distt VehariMailsi",
+   "city": "Mailsi - Vehari",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 60,
+   "name": "AL-HAMAD PETROLEUM SERVICE",
+   "address": "Mouza Bosal, At 1 KM From Bosal, On gujra Boal BhoAhsan Road, Teh. Malikwal Mandi Bahauddin",
+   "city": "Mandi Bahauddin",
+   "hsd": 271.01,
+   "pmg": 255.8
+  },
+  {
+   "sno": 61,
+   "name": "AL-HAMMAD FILLING STATION",
+   "address": "Mouza Dehri Chappar B/W 2-3 Km from HaripurChappar Road, Tehsil & Dist. Haripur",
+   "city": "Haripur",
+   "hsd": 271.06,
+   "pmg": 255.85
+  },
+  {
+   "sno": 62,
+   "name": "SHAJAR 3 FILLING STATION",
+   "address": "\"Mouza Hamid Pur Kanora, 10-11 KM on Multan\"Mouza Hamid Pur Kanora",
+   "city": "Multan",
+   "hsd": 269.98,
+   "pmg": 254.77
+  },
+  {
+   "sno": 63,
+   "name": "AL-HUSNAIN PETROLEUM SERVICE",
+   "address": "Plot Khasra No. 417-8-6-7 Khewat No. 82-82 khatooni No. 238 Tarindah Muhammad Pannah H. Punjab Road in Km No. 24-25 at Mouza Muhammad pur",
+   "city": "Bahawalpur",
+   "hsd": 270.97,
+   "pmg": 255.76
+  },
+  {
+   "sno": 64,
+   "name": "ALI ABDULLAH FILLING STATION",
+   "address": "At plot Khewat No. 54/55, Khatooni No. 134-139, Khasra No. 61/25/1, In HM No. 5- 6 on Hasilpur Chunawala Road Tehsil Hasilpur, District Bhawalpur.",
+   "city": "Hasilpur",
+   "hsd": 269.98,
+   "pmg": 254.77
+  },
+  {
+   "sno": 65,
+   "name": "ALI BHAI PETROLEUM SERVICE",
+   "address": "Depalpur chowk okara Distt Okara",
+   "city": "Okara",
+   "hsd": 269.65,
+   "pmg": 254.44
+  },
+  {
+   "sno": 66,
+   "name": "ALI FILLING &CNG STATION",
+   "address": "Nawabshah Kumbh Road, Survey 385/1&2, Deh Ghai ChakiraniAt Bhukkar Khan Nizamani. Tando Adam",
+   "city": "Khairpur Mirus",
+   "hsd": 270.85,
+   "pmg": 255.64
+  },
+  {
+   "sno": 67,
+   "name": "ALI FILLING STATION",
+   "address": "Mouza Khan Ghar B/W 910-911 KM from Karachion Muzaffargarh - Ali Pur Road",
+   "city": "Muzaffargarh",
+   "hsd": 269.61,
+   "pmg": 254.4
+  },
+  {
+   "sno": 68,
+   "name": "ALI HUSSNAIN PETROLEUM SERVICE",
+   "address": "At Hafizabad B/W 0-1Km from Hafizabad on Vanikey Tarar Road",
+   "city": "Hafizabad",
+   "hsd": 270.17,
+   "pmg": 254.96
+  },
+  {
+   "sno": 69,
+   "name": "ALI PETROLEUM SERVICE",
+   "address": "Plot Khasra No.3147/2942/1672,2691/1678, Khewat No.38, Khatooni No.129, Mouza Shahpur City, in B/W KM No.9/10, From Khushab-Sargodha Road, Tehsil",
+   "city": "Shahpur",
+   "hsd": 271.7,
+   "pmg": 256.49
+  },
+  {
+   "sno": 70,
+   "name": "ALI ZAR PETROLEUM SERVICE",
+   "address": "Mouza Sadhokey/Jalalpur Bhattian. KM 37 Tehsil Pindi Bhattian",
+   "city": "Hafizabad",
+   "hsd": 270.57,
+   "pmg": 255.36
+  },
+  {
+   "sno": 71,
+   "name": "ALIF ABAD FILLING STATION",
+   "address": "Alif Abad Pairan, Jaglot City, Post Office Gilgit,",
+   "city": "Jaglot",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 72,
+   "name": "AL-IMRAN PETROLEUM",
+   "address": "kila sohnda sing Hujra shah muqeem depalpur Distt",
+   "city": "Depalpur",
+   "hsd": 269.66,
+   "pmg": 254.45
+  },
+  {
+   "sno": 73,
+   "name": "AL-KHAIR FILLING STATION",
+   "address": "Mouza Hasalanwala, Pharianwali-Dinga RdB/W KM 4-5 Teh. Phalia",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.15,
+   "pmg": 254.94
+  },
+  {
+   "sno": 74,
+   "name": "ALLAH JOWAIA FILLING STATION",
+   "address": "Mouza Cheenawali, KM 15/16 Near Adda KhanpurQadirabad-Jalalpur Bhatian",
+   "city": "Hafizabad",
+   "hsd": 270.63,
+   "pmg": 255.42
+  },
+  {
+   "sno": 75,
+   "name": "AL-MACCA CNG & PETROLEUM CENTER",
+   "address": "Mouza Rahim Yar Khan on General Bus Stand RdShahbaz Pur Road, Tehsil",
+   "city": "Rahim Yar Khan",
+   "hsd": 272.64,
+   "pmg": 257.43
+  },
+  {
+   "sno": 76,
+   "name": "AL-MADINA PETROLEUM PAKPATTAN",
+   "address": "Mouza Pakka Sidhar Chak Azmat Road, Pak Pattan",
+   "city": "Pakpattan",
+   "hsd": 269.94,
+   "pmg": 254.73
+  },
+  {
+   "sno": 77,
+   "name": "AL-MAHMOOD PETROLEUM SERVICE",
+   "address": "Mouza Ramzan Joyia, B/W 796-799 Kmon National Highway (N-5) Road, Ahmed Pur",
+   "city": "Ahmedpur",
+   "hsd": 271.45,
+   "pmg": 256.24
+  },
+  {
+   "sno": 78,
+   "name": "AL-MAJEED PETROLEUM SAUWAL",
+   "address": "Mouza Sauwal on P.D. Khan - Gharibwal Cement Factoryb/w 18-19Km From Chak Mujahid Mar Tehsi",
+   "city": "Pind Dadan Khan",
+   "hsd": 270.66,
+   "pmg": 255.45
+  },
+  {
+   "sno": 79,
+   "name": "ALMAS GASOLINE",
+   "address": "Mouza Jageer Hora KLP Road, Tehsil & Distt. Lodhran",
+   "city": "Lodhran",
+   "hsd": 271.57,
+   "pmg": 256.36
+  },
+  {
+   "sno": 80,
+   "name": "ZIA PETROLEUM SERVICE",
+   "address": "Mouza Tatral Tehlum Jehlum Road",
+   "city": "Chakwal",
+   "hsd": 270.52,
+   "pmg": 255.31
+  },
+  {
+   "sno": 81,
+   "name": "AL-MUSTAFA FILLING STATION - ATTOCK",
+   "address": "Khaur, 43/44 KM From Fateh Jhang/Dhullian Road, Te",
+   "city": "Attock",
+   "hsd": 270.91,
+   "pmg": 255.7
+  },
+  {
+   "sno": 82,
+   "name": "AL-NASEER CNG & PETROLEUM SERVICE",
+   "address": "Sara-E-Alamgir Near Jehlum KM 1430 Sara-E-Alamgir",
+   "city": "Sara-e-alamgir",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 83,
+   "name": "AL-NAZIR PETROLEUM",
+   "address": "Mouza Dhounkal, G.T. Road, Gujranwala",
+   "city": "Gujranwala",
+   "hsd": 271.26,
+   "pmg": 256.05
+  },
+  {
+   "sno": 84,
+   "name": "AL-NOOR FILLING STATION (TANGWANI KANDHKOT",
+   "address": "S)urvey No. 474/04-38 Deh Jhalo Tapoo Gulw ali TaulkaTangwani District Kashmore",
+   "city": "Kandhkot",
+   "hsd": 270.27,
+   "pmg": 255.06
+  },
+  {
+   "sno": 85,
+   "name": "AL-NOOR FILLING STATION-KHUSHAB",
+   "address": "Mouza Noorpur Thal, Tehsil Noorpur Distt. Khushab",
+   "city": "Khushab",
+   "hsd": 270.64,
+   "pmg": 255.43
+  },
+  {
+   "sno": 86,
+   "name": "AL-NOOR WATOO FILLING STATION",
+   "address": "Plot Khasra No.42_8 42_9 Khewat No.41 Old 40 New Khatooni No.209_228197_216 old198_217 at Mouza No.371_GB B_W KM No.9_10",
+   "city": "Nankana Sahib",
+   "hsd": 270.08,
+   "pmg": 254.87
+  },
+  {
+   "sno": 87,
+   "name": "AL-QAIM PETROLEUM SERVICE",
+   "address": "Mouza Gandrah Khurd, B/W 4&5 KM Gujrat Bhimber Rd",
+   "city": "Gujrat",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 88,
+   "name": "AL-QAYAM FILLING & CNG STATION",
+   "address": "Khasra No.2, Qittas No.9, Urban III, Mahal & MouzaNo.9 Saeiab Rd",
+   "city": "Quetta",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 89,
+   "name": "AL-RAHEEM PETROLEUM SERVICE",
+   "address": "3km Faisal Abad road Checha watni Distt Sahiwal",
+   "city": "Sahiwal",
+   "hsd": 269.88,
+   "pmg": 254.67
+  },
+  {
+   "sno": 90,
+   "name": "AL-RAZZAQ CNG & FILLING STATION",
+   "address": "Survey No.75, Plot No.42, Phase-I,K-28, Trans LyarHawksbay Road",
+   "city": "Karachi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 91,
+   "name": "AL-REHMAN FILLING STATION- LADHRAN",
+   "address": "Between 23-24 KM On Lodhran-Jalalpur-Peerwala Road",
+   "city": "Lodhran",
+   "hsd": 270.89,
+   "pmg": 255.68
+  },
+  {
+   "sno": 92,
+   "name": "AL-REHMAN FILLING STATION, CHAKWAL",
+   "address": "Mouza Bhaun, Chakwal-Bannu-Kalarkahr Rd.Near Kohinoor Mill No.3",
+   "city": "Chakwal",
+   "hsd": 270.64,
+   "pmg": 255.43
+  },
+  {
+   "sno": 93,
+   "name": "AL-REHMAN PETROLEUM & CNG FILLING STATION",
+   "address": "Plot # 447,540,317. Survery # 246, Main BazarMain Hyderabad-Badin Road",
+   "city": "Matli",
+   "hsd": 272.53,
+   "pmg": 257.32
+  },
+  {
+   "sno": 94,
+   "name": "Al-Rehman Petroleum Service",
+   "address": "Plot Khasra No.179_9 13_1 Khata No.51 at Mouza Shadanlund on National highway N_55 Road Tehsil and District D.G Khan",
+   "city": "Dera Ghazi Khan",
+   "hsd": 270.0,
+   "pmg": 254.79
+  },
+  {
+   "sno": 95,
+   "name": "AL-SADEED PETROLEUM SERVICE",
+   "address": "Mouza Qadirabad, On Qadirabad-Phalia-Khutalia Rd.",
+   "city": "Phalia",
+   "hsd": 270.58,
+   "pmg": 255.37
+  },
+  {
+   "sno": 96,
+   "name": "AL-SADIQ PETROLEUM SERVICE",
+   "address": "Jokalian road kot sttar sharqi Pahrianwli tahsil Phalia Distric MBD",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.08,
+   "pmg": 254.87
+  },
+  {
+   "sno": 97,
+   "name": "AL-SAYYED PETROLEUM SERVICE",
+   "address": "Mouza Jahadai on National Highway (N-5) RoadTehsil Takht Bhai",
+   "city": "Mardan",
+   "hsd": 270.04,
+   "pmg": 254.83
+  },
+  {
+   "sno": 98,
+   "name": "AL-SHAHBAZ FILLING & CNG STATION",
+   "address": "Marhkpur, Ward# 1, Indus Highway N-55-183 KM",
+   "city": "Dadu",
+   "hsd": 269.76,
+   "pmg": 254.55
+  },
+  {
+   "sno": 99,
+   "name": "AL - SHAFI PETROLEUM SERVICE",
+   "address": "Khasra No. 39/1, Khatooni No. 77-78, Khewat No. 19/17, Chak No. 191/EB",
+   "city": "Vehari",
+   "hsd": 269.94,
+   "pmg": 254.73
+  },
+  {
+   "sno": 100,
+   "name": "ALTAF FILLING STATION",
+   "address": "Mouza Kot Yaqoob B/W 4-5 Km from Muridkey on MuridMuridkey / Narowal Road, Tehsil Muridkey",
+   "city": "Muridkey",
+   "hsd": 269.74,
+   "pmg": 254.53
+  },
+  {
+   "sno": 101,
+   "name": "AL-UROOJ FILLING STATION",
+   "address": "Shah Jamal Road Jatoi Dist Muzaffar garh",
+   "city": "Gagrah",
+   "hsd": 270.37,
+   "pmg": 255.16
+  },
+  {
+   "sno": 102,
+   "name": "AL-WAQAR PETROLEUM SERVICE",
+   "address": "Mouza Baqa Pur, Machana-Bhagiwal-Ellah Abad Road, b/w 2-3 Km from Bhagiwal",
+   "city": "Kasur",
+   "hsd": 269.73,
+   "pmg": 254.52
+  },
+  {
+   "sno": 103,
+   "name": "AMAN ULLAH KHAN FILLING STATION - KASHMORE",
+   "address": "Survey No. 177, Mian Indus Highway, Opposite Railway St.Bakhshapur, Deh.Samo, Tapo Noorpur,Taluka Kashmore, Dist.Kashmore",
+   "city": "Kashmore",
+   "hsd": 270.56,
+   "pmg": 255.35
+  },
+  {
+   "sno": 104,
+   "name": "AMARAAT PETROLEUM SERVICES",
+   "address": "Mouza Khan Pur (Chak No 393 JB) Tehsil & Distt Toba Tek Singh",
+   "city": "Toba Tek Singh",
+   "hsd": 270.93,
+   "pmg": 255.72
+  },
+  {
+   "sno": 105,
+   "name": "AMBELA PETROLEUM SERVICE",
+   "address": "Mouza Ambela, B/W 52-53Km from Mardanon Mardan-Pir Baba Road, Tehsil Daggar",
+   "city": "Daggar",
+   "hsd": 271.1,
+   "pmg": 255.89
+  },
+  {
+   "sno": 106,
+   "name": "AMIR PETROLEUM SERVICE",
+   "address": "Multan National Highway Road, Near Masjid Muslim TownTehsil Chunian, Pattoki",
+   "city": "Bhai Pharoo",
+   "hsd": 269.63,
+   "pmg": 254.42
+  },
+  {
+   "sno": 107,
+   "name": "AMJAD FILLING STATION",
+   "address": "Plot khasra No. 1-1180 Khata No. 560 Khatooni No. 704 at Mouza Kotla Syda B-W- Km No. 516-517 Daraban Road Tehsil and district D.I Khan",
+   "city": "Dera Ismail Khan",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 108,
+   "name": "ANAS PETROLEUM SERVICE",
+   "address": "Mouza Nawagai on Nawagai Amazai Road, Tehsil Dagga",
+   "city": "Daggar",
+   "hsd": 271.23,
+   "pmg": 256.02
+  },
+  {
+   "sno": 109,
+   "name": "ANWAR FILLING STATION",
+   "address": "chak chochak Renala khurd Distt Okara",
+   "city": "Okara",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 110,
+   "name": "ARADIN FILLING STATION",
+   "address": "Survey No. 276, Deh Choundiko, Tapoo Sar Taluka Nara",
+   "city": "Khairpur",
+   "hsd": 270.93,
+   "pmg": 255.72
+  },
+  {
+   "sno": 111,
+   "name": "Arain Petroleum Service",
+   "address": "Plot Khewat No.587, Khatooni No.1007, Khasra No.11/16, 396/1386, at Mouza Burj Attari in KM No.16/17, From Lahore on Jaranwala Road, Tehsil Ferozwala District",
+   "city": "Sheikhupura",
+   "hsd": 269.84,
+   "pmg": 254.63
+  },
+  {
+   "sno": 112,
+   "name": "ARG PETROLEUM SERVICE",
+   "address": "Mouza Sirbland Pura, B/W 167-168Km from Islamabad on National Highway Road",
+   "city": "Peshawar",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 113,
+   "name": "ASAD PETROLEUM & CNG STATION",
+   "address": "South-Bound Carriageway Super Highway Karachi",
+   "city": "Karachi",
+   "hsd": 269.55,
+   "pmg": 254.34
+  },
+  {
+   "sno": 114,
+   "name": "ASAD PETROLEUM JARANWALA",
+   "address": "Mouza Chak # 65/GB Adda Awagat Jaranwala RdTehsil Jaranwala",
+   "city": "Faisalabad",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 115,
+   "name": "ASGHAR PETROLEUM SERVICES",
+   "address": "Mouza Mano Chak, Gujrat Phalia Road",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.15,
+   "pmg": 254.94
+  },
+  {
+   "sno": 116,
+   "name": "ASHFAQUE PETROLEUM SERVICE",
+   "address": "Survey No.181, Deh Dehi, Tapoo Bagh Shahmir,Taluka Tando Bagho",
+   "city": "Tando Bagho",
+   "hsd": 273.19,
+   "pmg": 257.98
+  },
+  {
+   "sno": 117,
+   "name": "ASIF PETROLEUM SERVICE",
+   "address": "Mouza Bakapur, Mandi Ahmedabad-Kanganpur Road Tehsil Chunian",
+   "city": "Chunian",
+   "hsd": 269.95,
+   "pmg": 254.74
+  },
+  {
+   "sno": 118,
+   "name": "ASIM FILLING STATION",
+   "address": "Mouza Noyeke, B/W Km 39-40 from Sialkot on Amenabad-Sialkot Road,",
+   "city": "Gujranwala",
+   "hsd": 270.47,
+   "pmg": 255.26
+  },
+  {
+   "sno": 119,
+   "name": "SHADAB FILLING STATION",
+   "address": "Plot Khasra No.62 Khatooni No.220 Khewat No.36 Mouza Kot Choghata B_W KM No.95_96 from Jhang on Sargodha_Jhang Road",
+   "city": "Sargodha",
+   "hsd": 271.52,
+   "pmg": 256.31
+  },
+  {
+   "sno": 120,
+   "name": "ATIF FILLING STATION",
+   "address": "Mouza Kamalpur,B/W 10-11 Km from Sialkoton Sialkot Aimnabad Road,",
+   "city": "Sialkot",
+   "hsd": 270.78,
+   "pmg": 255.57
+  },
+  {
+   "sno": 121,
+   "name": "ATTAH PETROLEUM SERVICE",
+   "address": "Mouza Chak 13/RB, (Near Nawaz Sharif Chowk) B/W KM 12/13 From Khanqa Dogran, Tehsil Safdrabad",
+   "city": "Safdrabad",
+   "hsd": 269.55,
+   "pmg": 254.34
+  },
+  {
+   "sno": 122,
+   "name": "ATTIQUE PETROLEUM SERVICE",
+   "address": "MPCW+6M4, Hasilpur Link Rd, Pakistan",
+   "city": "Bahwalnagar",
+   "hsd": 270.29,
+   "pmg": 255.08
+  },
+  {
+   "sno": 123,
+   "name": "AWAIS PETROLEUM SERVICE",
+   "address": "Mouza Dinga, 3-4KM From Dingaon Kharian-Dinga Mandi Bahauddin Road",
+   "city": "Kharian",
+   "hsd": 269.56,
+   "pmg": 254.35
+  },
+  {
+   "sno": 124,
+   "name": "AWAIS PETROLEUM SERVICE",
+   "address": "Plot No. 44-3, Deh Dambalo, Tappo Gujo 1,Taluka Matli Distt Badin",
+   "city": "New Dumbalo",
+   "hsd": 269.56,
+   "pmg": 254.35
+  },
+  {
+   "sno": 125,
+   "name": "AWAMI CNG 1 STATION",
+   "address": "Survey No. 1335, Girayan 1, Deh Sendhal Kamal TownMain Highway Qazi Ahmed Daulatpur",
+   "city": "Qazi Ahmed",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 126,
+   "name": "AWAN FILLING STATION -NAUSHERO FEROZE",
+   "address": "Survery # 276, Bhiria Road, Taluka Bhiria Distt",
+   "city": "Naushero Feroze",
+   "hsd": 270.11,
+   "pmg": 254.9
+  },
+  {
+   "sno": 127,
+   "name": "AWAN PETROLEUM SERVICE",
+   "address": "Plot Khasra No.47_8 Khewat No.94 Khatooni No.504_538 at Mouza Karam pur KM No.10 From Kabirwala on Kabirwala Nawan Sheher Road",
+   "city": "Khanewal",
+   "hsd": 270.46,
+   "pmg": 255.25
+  },
+  {
+   "sno": 128,
+   "name": "AWWAL FILLING & CNG STATION",
+   "address": "Plot No 1, Street No 1, Sector 111/2, Orangi Town,",
+   "city": "Karachi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 129,
+   "name": "AZAM PETROLEUM SERVICE",
+   "address": "Mouza Zafarwal, B/W KM 1-2, From ZafarwalOn Narowal Road Tehsil",
+   "city": "Zafarwal",
+   "hsd": 271.91,
+   "pmg": 256.7
+  },
+  {
+   "sno": 130,
+   "name": "BABAR YOUSAF PETROLEUM",
+   "address": "Mouza Shah Jehani, 1402 Km on National Highway Road",
+   "city": "Kharian",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 131,
+   "name": "BAHAR-E-MADINA FILLING STATION",
+   "address": "Mouraba # 35, Chak # 191/RB, Gatti Dry Port Chack Jhumra-Singh Hill Road",
+   "city": "Faisalabad",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 132,
+   "name": "BALKASAR PETROLEUM",
+   "address": "Khsara 2812, khewat 1583, Khatoni 2812, Balkasar, Mianwali- Talagang Rd.",
+   "city": "Chakwal",
+   "hsd": 271.18,
+   "pmg": 255.97
+  },
+  {
+   "sno": 133,
+   "name": "BALOCH PETROLEUM SERVICE - KHUSHAB",
+   "address": "Mouza Shawala, B/W KM1/2 From KhushabOn Sargodha Khushab Road",
+   "city": "Khushab",
+   "hsd": 270.74,
+   "pmg": 255.53
+  },
+  {
+   "sno": 134,
+   "name": "BALOUCH FILLING STATION - HUB",
+   "address": "Lasbela Industrial State, Hub. Distt Lasbela",
+   "city": "Hub",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 135,
+   "name": "BARA DARI CNG",
+   "address": "Mouza Adowal Bye Pass Road, Tehsil & Distt Gujrat",
+   "city": "Gujrat",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 136,
+   "name": "BAZ GUL PETROLEUM",
+   "address": "Mouza Mashoo Gagar, B/W 1219-1220 Km on Super Indu on Super Indus Highway Road, (Peshawar-Kohat Sec)",
+   "city": "Peshawar",
+   "hsd": 269.55,
+   "pmg": 254.34
+  },
+  {
+   "sno": 137,
+   "name": "BEST MADINA PETROLEUM SERVICE",
+   "address": "Mouza Tarinda Swaya Khan Situated in KM No 180 Of Shahi Road",
+   "city": "Rahim Yar Khan",
+   "hsd": 272.82,
+   "pmg": 257.61
+  },
+  {
+   "sno": 138,
+   "name": "BEST WAY FILLING STATION",
+   "address": "cHAK nO 49/2-L Between No 6-7 From OkaraOn Okara Depalpr Road",
+   "city": "Okara",
+   "hsd": 269.72,
+   "pmg": 254.51
+  },
+  {
+   "sno": 139,
+   "name": "BHATTI PETROLEUM SERVICES-LODHRAN",
+   "address": "At Mouza Sanhi Wala Arban Tehsil & Distt Lodhran",
+   "city": "Lodhran",
+   "hsd": 270.51,
+   "pmg": 255.3
+  },
+  {
+   "sno": 140,
+   "name": "BHITTAI FILLING STATION",
+   "address": "Survey 3 174/1, Hala-Shahdadpur Road At Bhukkar KhAt Bhukkar Khan Nizamani. Tando Adam",
+   "city": "Shahdadpur",
+   "hsd": 270.74,
+   "pmg": 255.53
+  },
+  {
+   "sno": 141,
+   "name": "BHUTTA PETROLEUM SERVICE",
+   "address": "Plot Khasra No.31_13 Khewat No.119 on Dunyapur_qutab Pur _Mian Pur Road in KM No.9_10 at Mouza Qutabpur Tehsil Dunyapur District Lodhran",
+   "city": "Lodhran",
+   "hsd": 270.21,
+   "pmg": 255.0
+  },
+  {
+   "sno": 142,
+   "name": "BILAL FILLING STATION -D.G KHAN",
+   "address": "Vehova Rd, Mohallah Shumali Taunsa, Dera Ghazi Khan, Punjab, Pakistan",
+   "city": "Dera Ghazi Khan",
+   "hsd": 270.54,
+   "pmg": 255.33
+  },
+  {
+   "sno": 143,
+   "name": "BILAL FILLING STATION -SANGHAR",
+   "address": "Chak No. 3, Jamrao Road, Workshop, Sanghar",
+   "city": "Sanghar",
+   "hsd": 271.02,
+   "pmg": 255.81
+  },
+  {
+   "sno": 144,
+   "name": "BILAL PETROLEUM",
+   "address": "Mouza Darapur B/W 34-35 Km from Jehlumon Mandi Bahuddin / Pindad Khan - Jehlum Road",
+   "city": "Jhelum",
+   "hsd": 270.01,
+   "pmg": 254.8
+  },
+  {
+   "sno": 145,
+   "name": "BILAL PETROLEUM KASUR",
+   "address": "Plot Khasra No.1458_2 1459_1 1459_2 Khewat No.38_36 Khatooni No.92_87 at chak No.37 Pattoki Bye Pass Road B_W KM No.1178_1179 From Karachi",
+   "city": "Kasur",
+   "hsd": 270.46,
+   "pmg": 255.25
+  },
+  {
+   "sno": 146,
+   "name": "BILAL TAREEN FILLING Station",
+   "address": "Near Chowk quraishi Muzaffargarh /At Mouza Purana on National Highway",
+   "city": "Muzaffargarh",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 147,
+   "name": "BISMILLAH CNG STATION",
+   "address": "Mouza Panj Garh, 01 Km of Rawat-Kallar Syedan Road",
+   "city": "Rawalpindi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 148,
+   "name": "BISMILLAH FILLING STATION",
+   "address": "Dhulyana Chowk Hujra shah muqeem Depalpur Distt Okara",
+   "city": "Depalpur",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 149,
+   "name": "BISMILLAH PETROLEUM SERVICE",
+   "address": "Plot Khasra No.686689 Khewat No.7151739 at Mouza Jhang Chak Janoobi Purana Chiniot Road B_W Km No.1 tehsil and District Jhang",
+   "city": "Jhang",
+   "hsd": 270.85,
+   "pmg": 255.64
+  },
+  {
+   "sno": 150,
+   "name": "BUTT FILLING & CNG STATION",
+   "address": "Mouza Chawinda, B/W 7-8Km from Badianaon Badiana-Chawinda- Zafarwal Road, Pasroor",
+   "city": "Sialkot",
+   "hsd": 270.7,
+   "pmg": 255.49
+  },
+  {
+   "sno": 151,
+   "name": "CH. AMAN ULLAH PETROLEUM SERVICE",
+   "address": "B/w 20-21 Km from Jahanian on Chak No. 102/10 RSaleem Chowk Road, Teh. Jahanian",
+   "city": "Jahanian",
+   "hsd": 269.87,
+   "pmg": 254.66
+  },
+  {
+   "sno": 152,
+   "name": "Ch. Haad Abdullah P/s.",
+   "address": "Molla Usman Ghani, Tehsil Dist Layyah",
+   "city": "Layyah",
+   "hsd": 270.0,
+   "pmg": 254.79
+  },
+  {
+   "sno": 153,
+   "name": "CH. MUHAMMAD ASLAM FILLING STATION",
+   "address": "Rajan pur allahbad road/ At Mouza Rajan Pur Aqil Road",
+   "city": "Rajanpur",
+   "hsd": 271.57,
+   "pmg": 256.36
+  },
+  {
+   "sno": 154,
+   "name": "CH. MUSHTAQ & SONS FILLING STATION",
+   "address": "Mouza Jhai, Chappar Sialkot Road,",
+   "city": "Sialkot",
+   "hsd": 270.35,
+   "pmg": 255.14
+  },
+  {
+   "sno": 155,
+   "name": "Ch. Rafique Filling Station",
+   "address": "Khasra no 568, Khatooni No. 116,khewat no 68, Mouza Islampur tharoh on sialkot/shakargar road,tehsil pasroor ,Sialkot",
+   "city": "Sialkot",
+   "hsd": 271.3,
+   "pmg": 256.09
+  },
+  {
+   "sno": 156,
+   "name": "CH.ILAM DIN PETROLEUM",
+   "address": "At Chak No 88/15-L Tehsil Mianchaan Distt Khanewal",
+   "city": "Khanewal",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 157,
+   "name": "CH.NAJEEB & SONS",
+   "address": "Mouza Tawakalpur, on Civil Line RoadB/w 2-3 Km from Shandar Chowk",
+   "city": "Jhelum",
+   "hsd": 269.52,
+   "pmg": 254.31
+  },
+  {
+   "sno": 158,
+   "name": "CHAGARZAI FILLING STATION",
+   "address": "Mouza Awanay B/W 46-47 Km, From Sarwarion Buner - Chagarzai Road, Tehsil",
+   "city": "Buner",
+   "hsd": 272.39,
+   "pmg": 257.18
+  },
+  {
+   "sno": 159,
+   "name": "CHAIRMAN FILLING STATION",
+   "address": "Mouza Kakeywali, B/W 5-6 KM From SialkotOn Khawaja Safdar Road",
+   "city": "Sialkot",
+   "hsd": 270.61,
+   "pmg": 255.4
+  },
+  {
+   "sno": 160,
+   "name": "Chatta Filling Station",
+   "address": "MOUZA SAMDANI (NEAR SADIQABAD CITY)ON KLP Rd.TEHSIAL SADIQABAD",
+   "city": "Sadiqabad",
+   "hsd": 272.46,
+   "pmg": 257.25
+  },
+  {
+   "sno": 161,
+   "name": "SHAJAR LYLALLAPUR",
+   "address": "Mouza 248/RB, Sumandri-Faisalabad",
+   "city": "Faisalabad",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 162,
+   "name": "CHAUDRY M. ASLAM FUEL & GAS",
+   "address": "Mouza Lahri, Dinga-Mangla-Mirpur Rd.",
+   "city": "Mirpur",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 163,
+   "name": "CHEEMA PETROLEUM SERVICE",
+   "address": "Mouza Nihalo Chak B/W KM 8/9 Wazirabad Daska Rd.",
+   "city": "Gujranwala",
+   "hsd": 269.96,
+   "pmg": 254.75
+  },
+  {
+   "sno": 164,
+   "name": "CHENAB PETROLEUM SERVICE",
+   "address": "Mouza Chund Bherwana b_w km 19_20 from Jhang to Sargoha Road",
+   "city": "Jhang",
+   "hsd": 270.98,
+   "pmg": 255.77
+  },
+  {
+   "sno": 165,
+   "name": "CHESHMA PETROLEUM SERVICE",
+   "address": "Mouza Qayuam Nagar, B/W KM 918-19From Khi Indus Highway, Near Gomal Versity",
+   "city": "Dera Ismail Khan",
+   "hsd": 270.77,
+   "pmg": 255.56
+  },
+  {
+   "sno": 166,
+   "name": "CHINAR PETROLEUM SERVICE",
+   "address": "Mouza Chatra Wasti, Tehsil Abbas Pur Poonch Distt",
+   "city": "Abbasspur - Basti Phool Bun",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 167,
+   "name": "CHINGLAI FILLING STATION (BUNER)",
+   "address": "Mouza Changlai,16 KM from Ambela on Swabi, Amebla RdTehsil Totalai",
+   "city": "Totalai",
+   "hsd": 271.23,
+   "pmg": 256.02
+  },
+  {
+   "sno": 168,
+   "name": "CHISHTIA KLASRA PETROLEUM",
+   "address": "Mouza Jasial Thal, B/W 14-15Km from Layyah on Kot Addu-Layyah Road, Tehsi",
+   "city": "Layyah",
+   "hsd": 270.54,
+   "pmg": 255.33
+  },
+  {
+   "sno": 169,
+   "name": "CITIZEN FILLING STATION",
+   "address": "SR. No. 589, Plot # 74/4 & 7A/5, Al- Meeran Town, Deh. Jamshoro",
+   "city": "Jamshoro",
+   "hsd": 271.44,
+   "pmg": 256.23
+  },
+  {
+   "sno": 170,
+   "name": "CITY FILLING STATION-KARACHI",
+   "address": "House No.111-B 16-9, Nazimabad, Karachi",
+   "city": "Karachi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 171,
+   "name": "CITY FILLING STATION-SHAHDADKOT",
+   "address": "Survey No.318,319,320, Taluka Shahdadkot Qambat",
+   "city": "Shahdadkot",
+   "hsd": 270.44,
+   "pmg": 255.23
+  },
+  {
+   "sno": 172,
+   "name": "CITY PETROLEUM SERVICE- FAISALABAD",
+   "address": "Chak # 420-GB, Tehsil Tandinwala Distt Faisalabad",
+   "city": "Faisalabad",
+   "hsd": 269.93,
+   "pmg": 254.72
+  },
+  {
+   "sno": 173,
+   "name": "DAHRI FILLING STATION",
+   "address": "Survey No. 283/289 & 299 Located On 341/342 KM NaNaushero Feroze Bypass",
+   "city": "Naushero Feroze",
+   "hsd": 269.61,
+   "pmg": 254.4
+  },
+  {
+   "sno": 174,
+   "name": "DANIYAL MUSHTARKA BALOUCHISTAN PETROLEUM SERVICE",
+   "address": "Mouza Sammo Rana, 8 Km from Multan, Multan-Muzaffar Garh Raod, Tehsil Multan Saddar",
+   "city": "Multan",
+   "hsd": 270.11,
+   "pmg": 254.9
+  },
+  {
+   "sno": 175,
+   "name": "DAR FILLING STATION",
+   "address": "Mouza Kullaywal Syedian, N-5 G.T. Road, Tehsil Kharian",
+   "city": "Kharian",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 176,
+   "name": "DARBAR FILLING STATION",
+   "address": "Plot No.4, Main Eidgah Road, Distt Rawal Pindi",
+   "city": "Rawalpindi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 177,
+   "name": "DAROGHA PETROLEUM SERVICE",
+   "address": "Mouza Khiali Shahpur, B/W KM 1324-25, On Lahore Bypass Rd.",
+   "city": "Gujranwala",
+   "hsd": 270.39,
+   "pmg": 255.18
+  },
+  {
+   "sno": 178,
+   "name": "DATA PETROLEUM SERVICE",
+   "address": "Mouza Qadir Baskhsh Channer Tehsil & Distt. Bahawa",
+   "city": "Bahawalpur",
+   "hsd": 270.82,
+   "pmg": 255.61
+  },
+  {
+   "sno": 179,
+   "name": "DATAR FILLING STATION",
+   "address": "Deh Khan, Tapo Khan, Near var Town, Taluka Ghoraba",
+   "city": "Thatta",
+   "hsd": 270.83,
+   "pmg": 255.62
+  },
+  {
+   "sno": 180,
+   "name": "DEWAN PETROLEUM SERVICE",
+   "address": "Mclod ganj minchanabad Distt Bahawal nagar",
+   "city": "Bahawalnagar",
+   "hsd": 270.55,
+   "pmg": 255.34
+  },
+  {
+   "sno": 181,
+   "name": "DHILOON FILLING STATION",
+   "address": "Mouza Chak 19/SP (Deh) 1Km from Pakpattan Sharif Okara Cantt. Road",
+   "city": "Pakpattan",
+   "hsd": 269.76,
+   "pmg": 254.55
+  },
+  {
+   "sno": 182,
+   "name": "DHUMAN FILLING STATION",
+   "address": "Mouza Khan Pur B/W KM 47/48, From SohawaSohawa-Chakwal Road",
+   "city": "Chakwal",
+   "hsd": 270.77,
+   "pmg": 255.56
+  },
+  {
+   "sno": 183,
+   "name": "DLG FILLING STATION - LORALAI",
+   "address": "Shoomar No. 1, Coal Mines Lease Road, Duki Town,Tehsil Duki",
+   "city": "Loralai",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 184,
+   "name": "DUA PETROLEUM SERVICES",
+   "address": "Plot Khatooni 484 Khewat 175_172 at Mouza Bosan Tehsil and District Multan",
+   "city": "Multan",
+   "hsd": 270.59,
+   "pmg": 255.38
+  },
+  {
+   "sno": 185,
+   "name": "ELAHI FILLING STATION",
+   "address": "Khsara # 947,949,946/1,Mouza Jandanwala, B/W 1407B/W 1407-08 Km, National Highway Road",
+   "city": "Gujrat",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 186,
+   "name": "ERUM PETROLEUM & CNG STATION",
+   "address": "Plot No.15/1, Sector 12-C, Industrial Area, North",
+   "city": "Karachi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 187,
+   "name": "ES - BE FILLING STATION",
+   "address": "Chak # 200/RB Lathianwala, Tehsil Jaranwala,",
+   "city": "Faisalabad",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 188,
+   "name": "FAHAD FILLING STATION - GUJRAT",
+   "address": "Mouza Dinga On Kharian-Dinga Maindibauddin Road B/W KM 12 From Dinga City, Tehsil Kharian",
+   "city": "Gujrat",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 189,
+   "name": "FAISAL PARACHA PETROLEUM",
+   "address": "Mouza Mansehra, B/W 29-30Km from Abbot Abad - GillGillat (KK) Road",
+   "city": "Mansehra",
+   "hsd": 272.05,
+   "pmg": 256.84
+  },
+  {
+   "sno": 190,
+   "name": "FAISAL PETROLEUM SERVICE",
+   "address": "Chak # 155, Multan-Vehari Road, Distt Vehari",
+   "city": "Vehari",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 191,
+   "name": "FAISAL PETROLEUM SERVICE - PESHAWAR",
+   "address": "(Near Khazana Sugar Mill) Ishaq Abad Charsada Road",
+   "city": "Peshawar",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 192,
+   "name": "FAIZ PETROLEUM SERVICE",
+   "address": "Basirpur 26-27 Km from Depalpur on Rohela Road, Te",
+   "city": "Depalpur",
+   "hsd": 270.18,
+   "pmg": 254.97
+  },
+  {
+   "sno": 193,
+   "name": "FAQEER AYAZ FILLING STATION - KANDIARO",
+   "address": "Survey No. 51, Deh Jagir, Taluka Kandiaro",
+   "city": "Naushero Feroze",
+   "hsd": 270.47,
+   "pmg": 255.26
+  },
+  {
+   "sno": 194,
+   "name": "FARID FILLING STATION",
+   "address": "Mouza Sattarwal (Chak # 608/G.B) 71KM from Faisalabad, Okara-Faisalabad Rd.",
+   "city": "Faisalabad",
+   "hsd": 270.2,
+   "pmg": 254.99
+  },
+  {
+   "sno": 195,
+   "name": "FAROOQ PETROLEUM",
+   "address": "Plot Khasra # 52 at Mouza Choon in b/w km # 19/20 from Ath Muqam/Muzaffarabad road,Loyer Plait Neelum Road, Tehsil & distt Muzaffarabad.",
+   "city": "Muzaffarabad",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 196,
+   "name": "FAROOQ-E- HAIDER PETROLEUM SERVICES",
+   "address": "Plot F-35/F-36 Sachal Goth,Gulshan-e-Iqbal Town Scheme 33",
+   "city": "Karachi",
+   "hsd": 269.51,
+   "pmg": 254.3
+  },
+  {
+   "sno": 197,
+   "name": "GONDAL FILLING STATION",
+   "address": "Chak # 114 /WB, 65-66 Km on Multan to Pakpattan Vehari Rd.Mailsi",
+   "city": "Mailsi - Vehari",
+   "hsd": 269.51,
+   "pmg": 254.3
+  },
+  {
+   "sno": 198,
+   "name": "Fast Filling Station",
+   "address": "Mandra-Chakwal Rd, near Pir Phulai bus stop, Sohawa, Chakwal, Punjab, Pakistan",
+   "city": "Jhelum",
+   "hsd": 270.43,
+   "pmg": 255.22
+  },
+  {
+   "sno": 199,
+   "name": "FATIMA PETROLEUM SERVICES",
+   "address": "Mouza Bhobhar on Kot Addu By pass Road in KM 6-7 from start point Kot Addu side Tehsil Kot Addu, Muzaffargarh",
+   "city": "Muzaffargarh",
+   "hsd": 269.55,
+   "pmg": 254.34
+  },
+  {
+   "sno": 200,
+   "name": "FAYAZ FILLING STATION",
+   "address": "Mouza Dhamathel (Kharriwala) B/w 29-30Km from Head Maralaon Karianwala / tanda Road",
+   "city": "Gujrat",
+   "hsd": 269.88,
+   "pmg": 254.67
+  },
+  {
+   "sno": 201,
+   "name": "FAZIL PUR FILLING STATION",
+   "address": "Mouza Fazil Pur on D.G. Khan - Rajanpur (N-5) Road",
+   "city": "Fazil Pur",
+   "hsd": 271.09,
+   "pmg": 255.88
+  },
+  {
+   "sno": 202,
+   "name": "FIDA PETROLEUM SERVICE",
+   "address": "Mouza Qamber, on Mardan - Mangora Swat (N-45) Road",
+   "city": "Swat",
+   "hsd": 271.31,
+   "pmg": 256.1
+  },
+  {
+   "sno": 203,
+   "name": "FIVE STAR FILLING STATION",
+   "address": "Mouza Thodana b/w 45-46 Km, From Lahoreon Ferozpur Road",
+   "city": "Kasur",
+   "hsd": 270.9,
+   "pmg": 255.69
+  },
+  {
+   "sno": 204,
+   "name": "FREINDS PETROLEUM SERVICES",
+   "address": "Havely road Depalpur Distt Okara",
+   "city": "Depalpur",
+   "hsd": 270.15,
+   "pmg": 254.94
+  },
+  {
+   "sno": 205,
+   "name": "FUEL MASTER",
+   "address": "Mouza Niaz Baig On Multan Road, Tehsil & Dist. Lah",
+   "city": "Lahore",
+   "hsd": 270.11,
+   "pmg": 254.9
+  },
+  {
+   "sno": 206,
+   "name": "GAMBAT FILLING STATION",
+   "address": "Survey # 79, Tappo & Taluka Gambat, Khairpur",
+   "city": "Gambat",
+   "hsd": 270.67,
+   "pmg": 255.46
+  },
+  {
+   "sno": 207,
+   "name": "GAS MASTER FILLING STATION",
+   "address": "Mouza Kohluwat B/W 5-6KM From Gujranwala On FaisalabadSheikhupura Gujranwala Road",
+   "city": "Gujranwala",
+   "hsd": 270.0,
+   "pmg": 254.79
+  },
+  {
+   "sno": 208,
+   "name": "GHAREEB NAWAZ FILLING STATION",
+   "address": "Mouza Sivia B/W 2-3 Km from Dinga, on Dinga Phalia Road Sivia",
+   "city": "Sivia - Mandi Bahauddin",
+   "hsd": 270.72,
+   "pmg": 255.51
+  },
+  {
+   "sno": 209,
+   "name": "GHOUSIA FILLING STATION",
+   "address": "Survey # 554/4-16, DEH Kathiar, Taluka Nasirabad,",
+   "city": "Nasirabad",
+   "hsd": 270.86,
+   "pmg": 255.65
+  },
+  {
+   "sno": 210,
+   "name": "GHOUSIA PETROLEUM SERVICE",
+   "address": "At Mouza Bhoia Hassan, B/W 22-23Km from Phaliaon Phalia - Bherowal Road Mandi Bahauddin",
+   "city": "Phalia",
+   "hsd": 270.69,
+   "pmg": 255.48
+  },
+  {
+   "sno": 211,
+   "name": "GHULAM MUHYIUDIN PETROLEUM",
+   "address": "Mouza Ali Wah Kahror Pacca Mailsi Road,Distt Vehar",
+   "city": "Vehari",
+   "hsd": 269.69,
+   "pmg": 254.48
+  },
+  {
+   "sno": 212,
+   "name": "HUSSAIN PETROLEUM SERVICE",
+   "address": "Survey No.237, Deh Allah Wasayo Taluka Mirwah,",
+   "city": "Peer Wasan",
+   "hsd": 270.61,
+   "pmg": 255.4
+  },
+  {
+   "sno": 213,
+   "name": "GILANI FILLING STATION",
+   "address": "Plot Khata No.24, Khehwat No.13/13, Khatooni No.59-69, Khasra No.48-1/2-2/2- Min Chak No.7/14-L, Tehsil Chichawatni District Sahiwal",
+   "city": "Sahiwal",
+   "hsd": 270.3,
+   "pmg": 255.09
+  },
+  {
+   "sno": 214,
+   "name": "Gilani Petroleum",
+   "address": "Mouza kot Chandha in KM No.54_55 on Mianwali to Bannu Esa Kheil Road Tehsil Esa Kheil Mianwali",
+   "city": "Mianwali",
+   "hsd": 270.18,
+   "pmg": 254.97
+  },
+  {
+   "sno": 215,
+   "name": "GLOBAL FILLING STATION",
+   "address": "Plot Khasra # 2042/2040/1850/365, Khata # 162/281,8Km Skardu-Rawalpindi Rd, Naya Bazar",
+   "city": "Skardu",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 216,
+   "name": "GOHAEER PETROLEUM SERVICE",
+   "address": "Chak # 84/R,B, KM 82-83, Lahore Sheikhupura-ShahkotFaisalabad Road Teh.",
+   "city": "Shah Kot",
+   "hsd": 270.01,
+   "pmg": 254.8
+  },
+  {
+   "sno": 217,
+   "name": "GOHAR PETROLEUM SERVICE",
+   "address": "Chak # 149-B TDA, Kot Addu - D.G. Khan Road, Tehsil",
+   "city": "Layyah",
+   "hsd": 269.61,
+   "pmg": 254.4
+  },
+  {
+   "sno": 218,
+   "name": "GOJRA PETROLEUM SERVICE",
+   "address": "plot Khewat No.9_108 Khatooni No.46 to 55 Murabba no.32 Killa No 11 at Chak No.144 Murad b_W kM No.23_24 From Hasilpur on Hasil pur_",
+   "city": "Bahawalpur",
+   "hsd": 270.29,
+   "pmg": 255.08
+  },
+  {
+   "sno": 219,
+   "name": "GONDAL PETROLEUM",
+   "address": "Mouza Usman (Haranpur) 8 Km from Pind Dadan Khan Pind Dadan Khan/Malakwal Rd,",
+   "city": "Pind Dadan Khan",
+   "hsd": 270.6,
+   "pmg": 255.39
+  },
+  {
+   "sno": 220,
+   "name": "GORCHANI FILLING STATION",
+   "address": "Mouza Meranpur, Rajan Pur City On Indus Highway Road",
+   "city": "Rajanpur",
+   "hsd": 271.66,
+   "pmg": 256.45
+  },
+  {
+   "sno": 221,
+   "name": "GORCHANI PETROLEUM SERVICES",
+   "address": "S. No. 129/1 Deh 52, Nusrat 60 Mile Road,Daur Town Taluka",
+   "city": "Nawabshah",
+   "hsd": 269.98,
+   "pmg": 254.77
+  },
+  {
+   "sno": 222,
+   "name": "GORCHANI-2 FILLING STATION",
+   "address": "Survey # 579, Tappo Pacca Chang, Taluka Faiz Ganj.",
+   "city": "Khairpur",
+   "hsd": 270.27,
+   "pmg": 255.06
+  },
+  {
+   "sno": 223,
+   "name": "GORMANI PETROLEUM SERVICE",
+   "address": "Shah Jamal mgarh",
+   "city": "Muzaffargarh",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 224,
+   "name": "GUJJAR FILLING & CNG STATION",
+   "address": "Chak # 8 N.B, B/W 54-55 Km From Sargodha On LiaqatOn Liaqat Shaheed Road, Tehsil",
+   "city": "Bhalwal",
+   "hsd": 271.23,
+   "pmg": 256.02
+  },
+  {
+   "sno": 225,
+   "name": "GUJJAR PETROLEUM SERVICES",
+   "address": "G. T. Road Near Renala Khurd Distt Okara",
+   "city": "Renala Khurd",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 226,
+   "name": "GUJRANWALA FILLING STATION",
+   "address": "AT GENERAL BUS STAND , GUJRANWALA",
+   "city": "Gujranwala",
+   "hsd": 269.99,
+   "pmg": 254.78
+  },
+  {
+   "sno": 227,
+   "name": "GUL PETROLEUM SERVICE",
+   "address": "Shah Wazir & Rizi Khan Shergarh, Tehsil Takhbhai",
+   "city": "Mardan",
+   "hsd": 270.37,
+   "pmg": 255.16
+  },
+  {
+   "sno": 228,
+   "name": "GUNJIRA PETROLEUM SERVICE",
+   "address": "Mouza Wan Bachran Shamalia, B/W Km 1-2 From Wan Bachran, Mianwali",
+   "city": "Mianwali",
+   "hsd": 269.61,
+   "pmg": 254.4
+  },
+  {
+   "sno": 229,
+   "name": "GURMANI BROTHERS",
+   "address": "Mehmood Kot City Muzaffar garh",
+   "city": "Muzaffargarh",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 230,
+   "name": "H. A. FILLING STATION",
+   "address": "Mouza Karla Kallan, B/W KM 2-3From Gujrt Gujrat-Shawdiwal Road",
+   "city": "Gujrat",
+   "hsd": 269.52,
+   "pmg": 254.31
+  },
+  {
+   "sno": 231,
+   "name": "HABIB FILLING STATION",
+   "address": "Giryan No. 42, Survey No. 423, Deh & Tapoo NauderoTaluka Ratodero",
+   "city": "Larkana",
+   "hsd": 269.96,
+   "pmg": 254.75
+  },
+  {
+   "sno": 232,
+   "name": "HABIB RASOOL PETROLEUM",
+   "address": "Mouza sheikh jaleel (Near Thana Tarkhanwala)`,Tehsil Sahiwal Dist Sargodha",
+   "city": "Sargodha",
+   "hsd": 271.68,
+   "pmg": 256.47
+  },
+  {
+   "sno": 233,
+   "name": "HAFIZ FILLING STATION",
+   "address": "Mouza Mandayala Waraich, KM 1337, National HighwayN-5 Rd Tehsi",
+   "city": "Gujranwala",
+   "hsd": 270.45,
+   "pmg": 255.24
+  },
+  {
+   "sno": 234,
+   "name": "HAIDER PETROLEUM SERVICE",
+   "address": "Chak 7 & 8/JB (Small Industrial Estate) Nalka-KohalaSargodha Rd",
+   "city": "Faisalabad",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 235,
+   "name": "HAJI AFRIDI PETROLEUM SERVICE",
+   "address": "Mouza Sarband, 2Km away from Kohat RoadOn Peshawar-Bara Road",
+   "city": "Peshawar",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 236,
+   "name": "HAJI AND SONS PETROLEUM SERVICE",
+   "address": "Khasra No.25_4_2 Khewat No.26 Khatoni No.107 In B_W Km No.90_91 On Multan To Vehari_Pakpattan _Dehli Road 1.6 From Adda Chakrala",
+   "city": "Vehari",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 237,
+   "name": "HAJI FAQEER PETROLEUM SERVICE",
+   "address": "Chak 441/EB, Multan Vehari Arifwala Road Teh. Burewala",
+   "city": "Burewala",
+   "hsd": 269.6,
+   "pmg": 254.39
+  },
+  {
+   "sno": 238,
+   "name": "HAJI GHULAM FARID FILLING STATION",
+   "address": "Mouza Garjakh, Ali Pur Chowk, BW 1332/1333Pindi Bye Pass (N-5) Rd.",
+   "city": "Gujranwala",
+   "hsd": 270.42,
+   "pmg": 255.21
+  },
+  {
+   "sno": 239,
+   "name": "HAJVIRY FILLING STATION",
+   "address": "Mouza Farooqabad, B/W KM 54/55 From LahoreOn Lahore Sargodha Rd.",
+   "city": "Sheikhupura",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 240,
+   "name": "HAMID PETROLEUM SERVICES",
+   "address": "Opposit Income Tax Office, Civil Lines",
+   "city": "Jhelum",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 241,
+   "name": "HAMZA PETROLEUM SERVICE",
+   "address": "Mouza Kadhi Area, B/W 29 & 30, From Sargodha,Sargodha-Jhang Road",
+   "city": "Sargodha",
+   "hsd": 271.01,
+   "pmg": 255.8
+  },
+  {
+   "sno": 242,
+   "name": "HANIFIA FILLING STATION",
+   "address": "At Mouza village Hafia Thana Mayar in B -W-K 8 on left side from Munda on samar Bagh -munda Road Tehsil Samar Bag Distt. Temergara",
+   "city": "Lower Dir",
+   "hsd": 272.35,
+   "pmg": 257.14
+  },
+  {
+   "sno": 243,
+   "name": "HARAPPA FILLING STATION",
+   "address": "1/10-L Harrapa station to city road Harrapa Distt",
+   "city": "Sahiwal",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 244,
+   "name": "HAROON ABAD PETROLEUM SERVICES",
+   "address": "Shell Petrol Pump, Bus Stand, Haroon Abad",
+   "city": "Haroon Abad",
+   "hsd": 271.06,
+   "pmg": 255.85
+  },
+  {
+   "sno": 245,
+   "name": "HASHAAM FILLING STATION",
+   "address": "Mouza Doburji Kake Zaian, B/W 4-5KM from Pasruron Pasrur / Narowal Road Tehsil Pasrur",
+   "city": "Pasroor",
+   "hsd": 270.7,
+   "pmg": 255.49
+  },
+  {
+   "sno": 246,
+   "name": "HASSAN RAZA FILLING STATION",
+   "address": "Pull 50/12-L Okan wala bangla road",
+   "city": "Chichawatni",
+   "hsd": 270.0,
+   "pmg": 254.79
+  },
+  {
+   "sno": 247,
+   "name": "HIGH FUELS FILLING STATION",
+   "address": "Plot Khasra no.37/6/2,7/2,8/2,Khatooni No.106, Khewat No.16, At Mouza Gatwala(Chak No.199), B/W K.M 25/26,From Faisalabad -sheikhupura-Lahore",
+   "city": "Faisalabad",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 248,
+   "name": "HASSAN FAREED PETROLEUM SERVICE",
+   "address": "Plot Khasra No.197_11 63_2 8_1. 9_1 Khewat No.30_30 46_46 Khatooni No.206_210 Chak No.46_DNB B_W KM No.49_50 From Yazman on Yazman Road",
+   "city": "Sahiwal",
+   "hsd": 271.66,
+   "pmg": 256.45
+  },
+  {
+   "sno": 249,
+   "name": "HUSSAIN FILLING STATION",
+   "address": "Mouza Thatta Karim Dad on Pindi Bhatian / Chiniot Tehsil Pindi Bhattian",
+   "city": "Hafizabad",
+   "hsd": 270.47,
+   "pmg": 255.26
+  },
+  {
+   "sno": 250,
+   "name": "HUSSAIN PETROLEUM SERVICE",
+   "address": "Murala Adda Permanent, Bus Stand Exits",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.99,
+   "pmg": 255.78
+  },
+  {
+   "sno": 251,
+   "name": "HUZURI FILLING STATION - DHABY JEE",
+   "address": "Survey # 109, Deh Tapo Gharo, Taluka Mipur Sakro,",
+   "city": "Thatta",
+   "hsd": 269.68,
+   "pmg": 254.47
+  },
+  {
+   "sno": 252,
+   "name": "HYDERABAD FILLING STATION & CNG",
+   "address": "Survey No. 189, DEH Sari Tappa JamshoroMain Highway, Taluka Qasimabad",
+   "city": "Hyderabad",
+   "hsd": 271.47,
+   "pmg": 256.26
+  },
+  {
+   "sno": 253,
+   "name": "I.S. BROTHERS FILLING SATATION",
+   "address": "Mouza Olakar, Tehsil & Dist. Kotli - Azad Kashmir",
+   "city": "Olakar - Kotli",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 254,
+   "name": "IBRAHIM PETROLEUM SERVICE",
+   "address": "Chowk Azam Fatih Pur Road Layyah Distt Layyah",
+   "city": "Layyah",
+   "hsd": 270.55,
+   "pmg": 255.34
+  },
+  {
+   "sno": 255,
+   "name": "IBRAHIM PETROLEUM SERVICE",
+   "address": "Plot Khewat No.131_123 Khatooni No.225 Khasra No.12_6 Mouza qasim Bela on Qasim Bella road Tehsil and District Multan City",
+   "city": "Multan",
+   "hsd": 270.55,
+   "pmg": 255.34
+  },
+  {
+   "sno": 256,
+   "name": "IBRAR & BROTHER FILLING STATION",
+   "address": "Naudhia Jehangira, Manki Sharif, Distt Nowshera",
+   "city": "Nowshera",
+   "hsd": 269.83,
+   "pmg": 254.62
+  },
+  {
+   "sno": 257,
+   "name": "IFTIKHAR PETROLEUM SERVICE",
+   "address": "Mouza Thaidda Thaheem B/w 74-75 Km from Multanon Bahawalpur / Multan Road",
+   "city": "Lodhran",
+   "hsd": 270.4,
+   "pmg": 255.19
+  },
+  {
+   "sno": 258,
+   "name": "ILYAS GHUMAN FILLING STATION",
+   "address": "Mouza Mundair Khurd, B/W 11-12 KM from SialkotSialkot Sambrial Road,",
+   "city": "Sialkot",
+   "hsd": 270.27,
+   "pmg": 255.06
+  },
+  {
+   "sno": 259,
+   "name": "ILYAS PETROLEUM SERVICE",
+   "address": "Mouza Bangdai, B/W 72-73 KM from Kalam on Mangora-Kalam Road, Tehsil Khawazkhela",
+   "city": "Mingora-swat",
+   "hsd": 271.38,
+   "pmg": 256.17
+  },
+  {
+   "sno": 260,
+   "name": "IMRAN PETROLEUM SERVICES",
+   "address": "Kechahry chowk Depalpur Distt Okara",
+   "city": "Okara",
+   "hsd": 270.07,
+   "pmg": 254.86
+  },
+  {
+   "sno": 261,
+   "name": "INDUS PETROLEUM SERVICE",
+   "address": "Plot Khasra No.17_1 18_124 Khata No.335 Mouza Kotla Sukhani Gharbi B_W Km 886_867 from Karachi On Indus highway N_55 Road D.G khan",
+   "city": "Dera Ghazi Khan",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 262,
+   "name": "INTERNATIONAL PETROLEUM",
+   "address": "Mouza Dhalwal, 18-19Km from Kalar Kahar-Choa Sadan Shah Rd.",
+   "city": "Kalar Kahar",
+   "hsd": 271.79,
+   "pmg": 256.58
+  },
+  {
+   "sno": 263,
+   "name": "IQBAL PETROLEUM - SARGODHA",
+   "address": "Mouza Chak # 110 South, At Sargodha On Sargodha-Faisalabad Rd.",
+   "city": "Sargodha",
+   "hsd": 270.22,
+   "pmg": 255.01
+  },
+  {
+   "sno": 264,
+   "name": "IQBAL PETROLEUM SERVICE - GILGIT",
+   "address": "Mouza Hazal B/W 13-15 Km from Gilgit on Ghizer Rd",
+   "city": "Gilgit",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 265,
+   "name": "IQBAL PETROLEUM SERVICE - SOBHODERO",
+   "address": "Survey # 1027, Deh Sobhodero, Taluka Khairpur",
+   "city": "Khairpur",
+   "hsd": 270.75,
+   "pmg": 255.54
+  },
+  {
+   "sno": 266,
+   "name": "IRFAN KHAN PETROLEUM",
+   "address": "Mouza Bhai Kalay, Tehsil Daggar District Buner",
+   "city": "Daggar",
+   "hsd": 271.18,
+   "pmg": 255.97
+  },
+  {
+   "sno": 267,
+   "name": "IRFAN PETROLEUM SERVICE",
+   "address": "Khsara 537-538, Kehwat 177, Khatooni 329, Mouza Antuwali, Tehsil Shakargarh",
+   "city": "Shakargarh",
+   "hsd": 271.81,
+   "pmg": 256.6
+  },
+  {
+   "sno": 268,
+   "name": "ISMAIL PETROLEUM SERVICE",
+   "address": "Plot Khewat 274 Khatooni No. 645 Khasra No. 38_1_2_1 At Chak No.129_15L in Mian Channu Bypass Tulamba Road Tehsil Mian Channu District Khanewal.",
+   "city": "Khanewal",
+   "hsd": 269.92,
+   "pmg": 254.71
+  },
+  {
+   "sno": 269,
+   "name": "ITTEFAQ PETROLEUM SERVICE",
+   "address": "Chak # 21 / RB, Marh BalochanB/W 18-19 Km Khanqah Dogran,",
+   "city": "Nankana Sahib",
+   "hsd": 269.77,
+   "pmg": 254.56
+  },
+  {
+   "sno": 270,
+   "name": "J- H FILLING STATION",
+   "address": "Mouza Dandi Maliar, 10-11 KM From Sara-E-Alamgir, Kot Arab Ali Road",
+   "city": "Gujrat",
+   "hsd": 269.53,
+   "pmg": 254.32
+  },
+  {
+   "sno": 271,
+   "name": "Jalal (Old Arain) Filling Station",
+   "address": "Plot Khewat No.12 Khasra No.21_1_2 at Mouza Kot rabnawaz Khan on Southern Bye Pass Road Road in Km No.6_7 Tehsil and District Multan",
+   "city": "Multan",
+   "hsd": 270.31,
+   "pmg": 255.1
+  },
+  {
+   "sno": 272,
+   "name": "JALAL PETROLEUM",
+   "address": "Mouza Jar, Distt Bajaur Agency, KPK",
+   "city": "Bajour",
+   "hsd": 271.66,
+   "pmg": 256.45
+  },
+  {
+   "sno": 273,
+   "name": "JAMAL PUR FILLING STATION",
+   "address": "Moza Bucha B/W KM 1508-1509From Karachi Tehsil Gujjar Khan",
+   "city": "Rawalpindi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 274,
+   "name": "JAMDATAR FILLING STATION",
+   "address": "Plot No. 119, Deh 109, Nasrat Ghupchani Road JamsahibTaluka Duar, Jam Sahab",
+   "city": "Nawabshah",
+   "hsd": 270.08,
+   "pmg": 254.87
+  },
+  {
+   "sno": 275,
+   "name": "JAMIL SONS PETROLEUM",
+   "address": "Murumzai Mathani, Indus Highway, Kohat Road",
+   "city": "Peshawar",
+   "hsd": 269.53,
+   "pmg": 254.32
+  },
+  {
+   "sno": 276,
+   "name": "JAVED PETROLEUM SERVICE",
+   "address": "Mouza Kacha Pacca BW 29-30KM from Kasur on Kasur / Depalpur Road",
+   "city": "Kasur",
+   "hsd": 269.99,
+   "pmg": 254.78
+  },
+  {
+   "sno": 277,
+   "name": "JEEWA GAS LINK FILLING & CNG STATION",
+   "address": "PP-1, Khyaban-e-Sharif Society, Sector No.51-A,Scheme 33",
+   "city": "Karachi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 278,
+   "name": "JEHANGIR PETROLEUM SERVICE",
+   "address": "Mouza Chirawala, 10 KM From Bhimber Road KotlaArab Ali Khan Chirawala Road",
+   "city": "Kharian",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 279,
+   "name": "JHOLAY LAL FILLING STATION",
+   "address": "Survey # 101, Deh 117, Near Khipro Chowk,",
+   "city": "Mirpurkhas",
+   "hsd": 271.86,
+   "pmg": 256.65
+  },
+  {
+   "sno": 280,
+   "name": "KAHKASHAN PETROLEUM SERVICE",
+   "address": "Head Sulemanki road Minchanabad Distt Bahawalnagar",
+   "city": "Minchanabad",
+   "hsd": 270.68,
+   "pmg": 255.47
+  },
+  {
+   "sno": 281,
+   "name": "KAHLOON PETROLEUM",
+   "address": "Multan Road NHA sahiwal Distt Sahiwal",
+   "city": "Sahiwal",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 282,
+   "name": "KAKA KHEL PETROLEUM SERVICES",
+   "address": "Mouza Burhan B/w KM 1864/ 1595 From KarachiOn National Highway (N-5) Road Tehsil Hassanabal",
+   "city": "Nowshera",
+   "hsd": 270.63,
+   "pmg": 255.42
+  },
+  {
+   "sno": 283,
+   "name": "KALS NAOUL PETROLEUM SERVICE",
+   "address": "Mouza Kangan Pur,B/W 2-3 Km from Chunnian Kanganpur Rd",
+   "city": "Chunian",
+   "hsd": 270.04,
+   "pmg": 254.83
+  },
+  {
+   "sno": 284,
+   "name": "KAMBOH PETROLEUM SERVICE",
+   "address": "Papattan Bypass, Pakpattan, Pakistan",
+   "city": "Pakpattan",
+   "hsd": 269.79,
+   "pmg": 254.58
+  },
+  {
+   "sno": 285,
+   "name": "KARMAL FILLING STATION",
+   "address": "Mouza Bhera (Lilla Town),(Near Motorway InterchargB/W 9-10Km from Lilla on Khusahb-Pindi Dad Khan Rd",
+   "city": "Jhelum",
+   "hsd": 271.94,
+   "pmg": 256.73
+  },
+  {
+   "sno": 286,
+   "name": "KARMANAWALA FILLING STATION",
+   "address": "karmanwala Bye pass lahore road okara Distt Okara",
+   "city": "Okara",
+   "hsd": 269.77,
+   "pmg": 254.56
+  },
+  {
+   "sno": 287,
+   "name": "KASHIF ENTERPRISES",
+   "address": "Mouza Dinanath B/w 1210-1211Km from Karachi on Naton National Highway (N-5) Road, Tehsil. Pattoki",
+   "city": "Bhai Pharoo",
+   "hsd": 269.72,
+   "pmg": 254.51
+  },
+  {
+   "sno": 288,
+   "name": "KASHMIR FILLING STATION",
+   "address": "Mouza Islamgarh, B/W 30-31Km from MirpurMirpur / Kotli Road",
+   "city": "Mirpur",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 289,
+   "name": "KHALID GUJJAR P/S",
+   "address": "Plot Khasra No.589_5 Killa No.2 Khewat No.1602 Khatooni no.1647 B_w km No.2_3 from Bahawalnagar on chishtian Rioad",
+   "city": "Bahawalnagar",
+   "hsd": 271.12,
+   "pmg": 255.91
+  },
+  {
+   "sno": 290,
+   "name": "KHALID PETROLEUM SERVICE - NANKANA SAHIB",
+   "address": "Mouza Malijeve, Mangatwala-Nankana Road",
+   "city": "Nankana Sahib",
+   "hsd": 269.9,
+   "pmg": 254.69
+  },
+  {
+   "sno": 291,
+   "name": "KHALID PETROLEUM SERVICES - PATTOKI",
+   "address": "Multan National Highway Road, Near Masjid Muslim TownTehsil Chunian",
+   "city": "Pattoki",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 292,
+   "name": "KHAN BROTHER'S PETROLEUM",
+   "address": "Mouza Larmah, on Peshawar / Charsada Road, Tehsil",
+   "city": "Peshawar",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 293,
+   "name": "KHAN FILLING STATION",
+   "address": "Mitha Tiwana, Km 230-231, On LHr-Sargodha-MianwaliBannu ART Road # 2",
+   "city": "Khushab",
+   "hsd": 270.25,
+   "pmg": 255.04
+  },
+  {
+   "sno": 294,
+   "name": "KHAN PETROLEUM SERVICE",
+   "address": "Mouza Khairi on Fazilpur Mehrywala_Kotla Shair Muhammad Road Tehsil and Distt Rajanpur",
+   "city": "Rajanpur",
+   "hsd": 271.17,
+   "pmg": 255.96
+  },
+  {
+   "sno": 295,
+   "name": "KHARAL PETROLEUM SERVICE",
+   "address": "Mouza Roshanwala, Chak 243/RB, B/W 74-75Km from JhJoak Kharala",
+   "city": "Faisalabad",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 296,
+   "name": "KHAWAJA HASSAN FILLING STATION",
+   "address": "Indus Sugar Mills Chowk , Kot Mithan Road , Rajanpur",
+   "city": "Rajanpur",
+   "hsd": 271.71,
+   "pmg": 256.5
+  },
+  {
+   "sno": 297,
+   "name": "KHAWAR NAWAZ PETROLEUM SERVICE",
+   "address": "Mouza Badar Ali, Chiniot road, Tehsil Pindi Bhattian, District Hafizabad",
+   "city": "Pindi Bhattian",
+   "hsd": 270.41,
+   "pmg": 255.2
+  },
+  {
+   "sno": 298,
+   "name": "KHIZER PETROLEUM SERVICE",
+   "address": "renala road Hujra Shah Muqeem Depalpur Distt Okara",
+   "city": "Depalpur",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 299,
+   "name": "KHOKHAR FILLING STATION",
+   "address": "Mouza Baqa Pur, Machana-Bhagiwal-Ellah Abad RdB/W KM 2/3 From Bhagiwal",
+   "city": "Kasur",
+   "hsd": 269.79,
+   "pmg": 254.58
+  },
+  {
+   "sno": 300,
+   "name": "KHURRAM PETROLEUM SERVICE",
+   "address": "Mouza Chani Corara, KM 12 From Hafiz AbadHafiz Abad-Sukhei Road",
+   "city": "Hafizabad",
+   "hsd": 270.21,
+   "pmg": 255.0
+  },
+  {
+   "sno": 301,
+   "name": "KHURSHID AKBAR PETROLEUM & CNG",
+   "address": "Sambrial Wazirabad Main Road, Tehsil Sambrial Dist",
+   "city": "Sialkot",
+   "hsd": 270.21,
+   "pmg": 255.0
+  },
+  {
+   "sno": 302,
+   "name": "KHUSHAL FILLING STATION",
+   "address": "Mouza Mera Macho Gagar, B/W, 1220-1221KMon Super Indus Highway (N-55) Road, Peshawar Kohat",
+   "city": "Peshawar",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 303,
+   "name": "SHAJAR 2 FILLING STATION",
+   "address": "Mouza Chak No. 110-P, In KM 186 of Shahi Road Tehs",
+   "city": "Rahim Yar Khan",
+   "hsd": 272.71,
+   "pmg": 257.5
+  },
+  {
+   "sno": 304,
+   "name": "KHUSK PETROLEUM SERVICE",
+   "address": "Survey # 13, Deh Khan Wahan, Khan WahachyTaluka Kandyaro",
+   "city": "Naushero Feroze",
+   "hsd": 270.62,
+   "pmg": 255.41
+  },
+  {
+   "sno": 305,
+   "name": "KHYBER BOLAN FILLING STATION",
+   "address": "Survey # 134, (Rohri Duel Carriage Way Bypass) DehDeh Miani Baghat",
+   "city": "Sukkur",
+   "hsd": 269.86,
+   "pmg": 254.65
+  },
+  {
+   "sno": 306,
+   "name": "KHYBER MIRANSHAH PETROLEUM",
+   "address": "Mouza Umaid Ali, National Highway Sadiqabad",
+   "city": "Sadiqabad",
+   "hsd": 272.03,
+   "pmg": 256.82
+  },
+  {
+   "sno": 307,
+   "name": "KLAIR FILLING STATION",
+   "address": "At Plot Khasra # 144/12/2, 144/13/2,144/18, Khatooni #777-782Khewat # 224, At Mouza Tapiala Dost Muhammad",
+   "city": "Muridkey",
+   "hsd": 269.91,
+   "pmg": 254.7
+  },
+  {
+   "sno": 308,
+   "name": "KOHINOOR FILLING STATION",
+   "address": "Mouza Khar, at 38KM from TemergaraMehmond Agency Road, Bajour Agency",
+   "city": "Bajour",
+   "hsd": 271.26,
+   "pmg": 256.05
+  },
+  {
+   "sno": 309,
+   "name": "KOKARAI PETROLEUM SERVICE",
+   "address": "Mouza Kokarai b/w 26-27 Km from Mengora, on MengoBunair Road - Babuzai",
+   "city": "Babuzai - Swat",
+   "hsd": 271.46,
+   "pmg": 256.25
+  },
+  {
+   "sno": 310,
+   "name": "KOT CHUTTA FILLING STATION",
+   "address": "Tehsil Kot Chutta Jam Pur Road Dist Dg Khan",
+   "city": "Dera Ghazi Khan",
+   "hsd": 269.98,
+   "pmg": 254.77
+  },
+  {
+   "sno": 311,
+   "name": "KUMAIL RAZA FILLING STATION",
+   "address": "Pull 57/12L Okan Wala Rd, Chichawatni, Sahiwal District, Punjab 57200, Pakistan",
+   "city": "Sahiwal",
+   "hsd": 270.0,
+   "pmg": 254.79
+  },
+  {
+   "sno": 312,
+   "name": "KUNJAH PETROLEUM SERVICE",
+   "address": "Main GT Road. Link with Motorway and Phalia City",
+   "city": "Gujrat",
+   "hsd": 269.61,
+   "pmg": 254.4
+  },
+  {
+   "sno": 313,
+   "name": "LAARAIB FILLING STATION",
+   "address": "Mouza Chak # 8/GB, b/w 14/15 From Nankana SahibOn Nankana Sahib- Shah Kot Road",
+   "city": "Nankana Sahib",
+   "hsd": 269.93,
+   "pmg": 254.72
+  },
+  {
+   "sno": 314,
+   "name": "LABBAIK FILLING & CNG STATION",
+   "address": "Plot No.148, Block-A, Unit No.2, Taluka Latifabad,",
+   "city": "Hyderabad",
+   "hsd": 272.1,
+   "pmg": 256.89
+  },
+  {
+   "sno": 315,
+   "name": "LAHORIA PETROLEUM SERVICE",
+   "address": "Khatooni No. 930/931, Khewat No. 190/173, Khasra No. 114/4/5, In KM No 7/8, on Hasilpur to Adda Talhar Road, 7.4km from Hasilpur, at Mouza Talhar, Tehsil",
+   "city": "Hasilpur",
+   "hsd": 269.88,
+   "pmg": 254.67
+  },
+  {
+   "sno": 316,
+   "name": "LAHORE FILLING STATION",
+   "address": "Chitta Batta / Sandasay, B/W 11-12KM From MansheraNaran-Kaghan Road",
+   "city": "Mansehra",
+   "hsd": 272.15,
+   "pmg": 256.94
+  },
+  {
+   "sno": 317,
+   "name": "LAL SHAHBAZ FILLING & CNG STATION",
+   "address": "Plot No. 26, 27,28 & 29 Deh , 108 Taluka,Hussain Bux Mari, Main Hyderabad Rd",
+   "city": "Mirpurkhas",
+   "hsd": 272.71,
+   "pmg": 257.5
+  },
+  {
+   "sno": 318,
+   "name": "LANGHA FILLING STATION",
+   "address": "Mouza Thul Hamza Tehsil Liaqat Pur, Dist. Rahim Yar Khan",
+   "city": "Thul Hamza",
+   "hsd": 271.66,
+   "pmg": 256.45
+  },
+  {
+   "sno": 319,
+   "name": "Laraib Hazara Petroleum Service",
+   "address": "Chak No.626/T.D.A, Near Chowk Serwar ShaheedB/w74-75 Km from Muzaffargarh on M.M.Road",
+   "city": "Muzaffargarh",
+   "hsd": 270.56,
+   "pmg": 255.35
+  },
+  {
+   "sno": 320,
+   "name": "LASHARI CNG AND PET SERVICE",
+   "address": "CHOWK BAHDUROUR BY PASS RAHIM YAR KHAN",
+   "city": "Rahim Yar Khan",
+   "hsd": 272.21,
+   "pmg": 257.0
+  },
+  {
+   "sno": 321,
+   "name": "Lawa Malik Petroleum",
+   "address": "Jhang Road Muzaffar Garh",
+   "city": "Muzaffargarh",
+   "hsd": 269.64,
+   "pmg": 254.43
+  },
+  {
+   "sno": 322,
+   "name": "LIAQAT AND BROTHERS PETROLEUM SERVICE",
+   "address": "Layyah Road Near Adda Bhagal Dist Layyah",
+   "city": "Layyah",
+   "hsd": 270.78,
+   "pmg": 255.57
+  },
+  {
+   "sno": 323,
+   "name": "LILLAH FILLING STATION",
+   "address": "Chak 115/A8B, On Sillanwali, PAF LalianwaliLallian Rd. Teh. Sillianwali",
+   "city": "Sargodha",
+   "hsd": 270.22,
+   "pmg": 255.01
+  },
+  {
+   "sno": 324,
+   "name": "LODHI FILLING STATION",
+   "address": "Mouza Harrapa, B/W 0-1Km from Harappaon Harappa/ Kamalia Road",
+   "city": "Sahiwal",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 325,
+   "name": "LOGO FILING STATION",
+   "address": "Arazi Yaqoob B/W KM No 1/2 From Sialkot On Sialkot Eminabad road",
+   "city": "Sialkot",
+   "hsd": 270.55,
+   "pmg": 255.34
+  },
+  {
+   "sno": 326,
+   "name": "LUCKY WAZIRISTAN PETROLEUM SERVICE",
+   "address": "Mouza Miranshah North Wazrisitan Agency Distt Pesh",
+   "city": "Miranshah",
+   "hsd": 273.33,
+   "pmg": 258.12
+  },
+  {
+   "sno": 327,
+   "name": "M.K'S 1 CNG & PETROL STATION",
+   "address": "Tehsil kot addu district Mgarh",
+   "city": "Muzaffargarh",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 328,
+   "name": "M.S. PETROLEUM SERVICE",
+   "address": "Mouza Habowal, Chak # 320/G.B, B/W 2-3KMPir Mahal-Kamalia Road",
+   "city": "Toba Tek Singh",
+   "hsd": 271.09,
+   "pmg": 255.88
+  },
+  {
+   "sno": 329,
+   "name": "MAAN FILLING STATION",
+   "address": "Plot Khasra No.14 Khewat No.79 Khatooni No.209_210 at Mouza Chak No.674_GB B_W KM No.7_8 From Pirmahal on Pirmahal_Sandhilianwali Road",
+   "city": "Toba Tek Singh",
+   "hsd": 271.25,
+   "pmg": 256.04
+  },
+  {
+   "sno": 330,
+   "name": "MACCA PETROLEUM SERVICE",
+   "address": "Survey # 1448-49, 1449/A, 1450, 1452, 1453AStation Rd",
+   "city": "Larkana",
+   "hsd": 270.64,
+   "pmg": 255.43
+  },
+  {
+   "sno": 331,
+   "name": "MADINA FILLING STATION",
+   "address": "S. No.478-480, Deh Khaiseer Gharo Town, GharoDistt Thatta",
+   "city": "Gharo",
+   "hsd": 270.25,
+   "pmg": 255.04
+  },
+  {
+   "sno": 332,
+   "name": "MADINA FILLING STATION",
+   "address": "HAJI BABA ROAD, SHARIF ABAD MINGORA SWAT",
+   "city": "Mingora-swat",
+   "hsd": 270.25,
+   "pmg": 255.04
+  },
+  {
+   "sno": 333,
+   "name": "MADINA PETROLEUM SERVICE",
+   "address": "Mouza Suri Hattian Bala, Distt Azad KashmirMuzaffar Abad",
+   "city": "Muzaffarabad",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 334,
+   "name": "MADINA PETROLEUM SERVICE-VEHARI",
+   "address": "Mouza Sahib Ali B/W 53-54 Km from Vehari on MultanVehari Road, Tehsil Mailsi",
+   "city": "Mailsi - Vehari",
+   "hsd": 269.85,
+   "pmg": 254.64
+  },
+  {
+   "sno": 335,
+   "name": "MADNI FILLING & CNG STATION",
+   "address": "Survey # 211, Badin Sujawal Road, Badin",
+   "city": "Badin",
+   "hsd": 272.61,
+   "pmg": 257.4
+  },
+  {
+   "sno": 336,
+   "name": "MAFAZA FILLING STATION",
+   "address": "Mouza Jan Muhammad Tehsil Kot Momin, Dist. Sargodh",
+   "city": "Sargodha",
+   "hsd": 270.53,
+   "pmg": 255.32
+  },
+  {
+   "sno": 337,
+   "name": "MAGSI FILLING STATION",
+   "address": "Plot No C-1, To C-13, Gulshan-E-Kashif, Housing ScHousing Scheme Sarhari Shahdadpur",
+   "city": "Shahdadpur",
+   "hsd": 270.29,
+   "pmg": 255.08
+  },
+  {
+   "sno": 338,
+   "name": "MAHMMAND KHAN PETROLEUM SERVICE",
+   "address": "Mouza Hotti Tehsil & Distt Mardan",
+   "city": "Mardan",
+   "hsd": 270.06,
+   "pmg": 254.85
+  },
+  {
+   "sno": 339,
+   "name": "MAJEED FILLING STATION - QUETTA",
+   "address": "Sanjavi on Loralai / Ziarat / Quetta Road, K.M. StK.M. Stone Ziarat 39.5 Mile",
+   "city": "Sanjvi",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 340,
+   "name": "MAKKAH PETROLEUM SERVICE - (RAWALPINDI)",
+   "address": "Mouza Manga, B/W KM 35/36, From Pindi-Muree Kashmir Road",
+   "city": "Rawalpindi",
+   "hsd": 269.75,
+   "pmg": 254.54
+  },
+  {
+   "sno": 341,
+   "name": "MAKKEN PETROLEUM SERVICE",
+   "address": "Plot Khasra # 1161/15/1, Khewat # 560, Khatoni # 920Mouza Pahrianwali-Dinga Road",
+   "city": "Phalia",
+   "hsd": 270.15,
+   "pmg": 254.94
+  },
+  {
+   "sno": 342,
+   "name": "MALAKAND PETROLEUM SERVICES",
+   "address": "Mouza Gujjar Garghi Opposite Bye Pass B/W Km 25/26Noushera on Mardan- Malakand raod",
+   "city": "Mardan",
+   "hsd": 270.08,
+   "pmg": 254.87
+  },
+  {
+   "sno": 343,
+   "name": "Malik 85 Group Fuel Energy Point",
+   "address": "Jhang Road Muzaffar Garh",
+   "city": "Muzaffargarh",
+   "hsd": 269.67,
+   "pmg": 254.46
+  },
+  {
+   "sno": 344,
+   "name": "MALIK AKLEEM KHAN PETROLEUM",
+   "address": "Mouza Kala Khel, on Bannu-D.I Khan Road, Tehsil",
+   "city": "Bannu",
+   "hsd": 272.48,
+   "pmg": 257.27
+  },
+  {
+   "sno": 345,
+   "name": "MALIK PETROLEUM SERVICE",
+   "address": "Mouza Shadia (Janobi), 32-33 From MianwaliOn Sargodha-Mianwali Road, Mianwali",
+   "city": "Mianwali",
+   "hsd": 270.18,
+   "pmg": 254.97
+  },
+  {
+   "sno": 346,
+   "name": "MALIK TRADERS",
+   "address": "Mouza Chung Punjgraien B/W 1240-1241 from Karachion National Highway (N-5) Road, (SBC)",
+   "city": "Lahore",
+   "hsd": 270.17,
+   "pmg": 254.96
+  },
+  {
+   "sno": 347,
+   "name": "MAMOON PETROLEUM SERVICE",
+   "address": "Mouza Zarik Pir Bakhel, B/W KM 98-99 from KohatOpp. Bannu Link Road",
+   "city": "Bannu",
+   "hsd": 271.84,
+   "pmg": 256.63
+  },
+  {
+   "sno": 348,
+   "name": "MAMUND FILLING STATION",
+   "address": "Village Bar Khalozo, Mamund on Kher Mamund road, right side from Pattak More, Tehsil Mamund, District Bajaur",
+   "city": "Bajour",
+   "hsd": 271.18,
+   "pmg": 255.97
+  },
+  {
+   "sno": 349,
+   "name": "MANTHAR PETROLEUM SERVICE",
+   "address": "Chak No. 6/N.P, B/W 644-645KM from KarachiTehsil Sadiqabad",
+   "city": "Sadiqabad",
+   "hsd": 272.72,
+   "pmg": 257.51
+  },
+  {
+   "sno": 350,
+   "name": "MAQBOOL PETROLEUM SERVICE",
+   "address": "Plot Khasra No. 586/7, Khewat No. 72, Khatooni No. 385 to 388, B/W Km No. 1/2 from Bahawalnagar on Bahawalnagar/Arifwala Road, Mouza Qamar Din Hans,",
+   "city": "Arifwala",
+   "hsd": 270.6,
+   "pmg": 255.39
+  },
+  {
+   "sno": 351,
+   "name": "Hazara Khan Petroleum service",
+   "address": "Survey # 98. Deh Chanro, Taluka Moro, National HigNational Highway (N-5)",
+   "city": "Naushero Feroze",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 352,
+   "name": "MARRY PETROLEUM SERVICE",
+   "address": "Mouza Abbaspur, Near Fruit Mandi, B/W 155-156 KMon Sumandri Byass Road",
+   "city": "Sumandri",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 353,
+   "name": "MARWAT FILLING STATION",
+   "address": "Plot Khasara # 538-542, Mouza Rashida, B/W 1689-90KMNational Highway Road, South Band Distt",
+   "city": "Peshawar",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 354,
+   "name": "MASHA ALLAH FILLING STATION",
+   "address": "Mouza Ghanian, B/W 3-4Km from Phalia on Jokalia Rd",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.25,
+   "pmg": 255.04
+  },
+  {
+   "sno": 355,
+   "name": "MASHALLAH PETROLEUM AND CNG STATION",
+   "address": "Mouza Pharwal Saroo Khan, on National Highway (N-5, North bound Carriageway) B/W 1494-95Km",
+   "city": "Rawalpindi",
+   "hsd": 269.65,
+   "pmg": 254.44
+  },
+  {
+   "sno": 356,
+   "name": "MASHALLAH TRUCKING STATION",
+   "address": "Survey No. 315 & 572 Deh & Tapo Deha Sukkur",
+   "city": "Sukkur",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 357,
+   "name": "MASUD & BROTHERS",
+   "address": "Tehsil chobara district layyah",
+   "city": "Layyah",
+   "hsd": 271.1,
+   "pmg": 255.89
+  },
+  {
+   "sno": 358,
+   "name": "MAZARI FILLING STATION",
+   "address": "Mouza rajan pur (urben) b/w km # 02/03from rajanpur on indus highway road",
+   "city": "Rajanpur",
+   "hsd": 271.41,
+   "pmg": 256.2
+  },
+  {
+   "sno": 359,
+   "name": "MEHAR ALI FILLING STATION",
+   "address": "Suervey No.282 (2-45), Deh Mari, Taluka Rohri, DiMain National Highway, Near Mandodero",
+   "city": "Sukkur",
+   "hsd": 269.9,
+   "pmg": 254.69
+  },
+  {
+   "sno": 360,
+   "name": "MEHAR PETROLUEM SERVICE",
+   "address": "Mouza Tatly Aali on Gujranwala / OSP Road Nowshera Wirkan",
+   "city": "Gujranwala",
+   "hsd": 269.71,
+   "pmg": 254.5
+  },
+  {
+   "sno": 361,
+   "name": "MEHAR SHAHKOT FILLING STATION",
+   "address": "Mouza Shah Kot, Chak No.84/RB, Near Sabzi Mandi,B/W 3-4Km from Shahkot, on Nankana Road,",
+   "city": "Shah Kot",
+   "hsd": 270.01,
+   "pmg": 254.8
+  },
+  {
+   "sno": 362,
+   "name": "Mehboob FS",
+   "address": "Plot Khasra No.5/3, 6/2, 6/3, Khjewat No.4955, Khatooni No.4955, at chak no.44 b/W KM No.2/3, From Sargodha on Kot Fareed road, Tehsil and District Sargodha",
+   "city": "Sargodha",
+   "hsd": 271.17,
+   "pmg": 255.96
+  },
+  {
+   "sno": 363,
+   "name": "MEHR MANZOOR NOHANA FILLING STATION",
+   "address": "Plot Khewat No.13 Khatooni No.78 to 86 Khasra No.29_17 at Chak No.25_Gh on Jhang Shorkot_Kabirwala Road along with N_5 in KM 69 Tehsil Kabirwala",
+   "city": "Khanewal",
+   "hsd": 270.58,
+   "pmg": 255.37
+  },
+  {
+   "sno": 364,
+   "name": "MEHRAN FILLING STATION",
+   "address": "Mouza Baghiana, Khurd, Kasur Deepalpur Road Tehsil",
+   "city": "Chunian",
+   "hsd": 269.89,
+   "pmg": 254.68
+  },
+  {
+   "sno": 365,
+   "name": "MEHRAN PETROLEUM SERVICE",
+   "address": "Khanpur, Dist. RYK, Multan Region",
+   "city": "Khanpur",
+   "hsd": 272.59,
+   "pmg": 257.38
+  },
+  {
+   "sno": 366,
+   "name": "MIAN ISMAIL PETROLEUM",
+   "address": "Piply mehtab rai havely lakha depalpur Distt Okara",
+   "city": "Depalpur",
+   "hsd": 270.36,
+   "pmg": 255.15
+  },
+  {
+   "sno": 367,
+   "name": "MIAN DARAY KHAN PETROLEUM SERVICE",
+   "address": "Hotiana, Pakpattan, Punjab",
+   "city": "Pakpattan",
+   "hsd": 270.28,
+   "pmg": 255.07
+  },
+  {
+   "sno": 368,
+   "name": "MIRPURKHAS FILLING STATION",
+   "address": "Survey No.119/1, Mirpurkhas Mirwah Road, Main BazarRing Road, Jarwari chowk, (Teen Talwar)",
+   "city": "Mirpurkhas",
+   "hsd": 272.95,
+   "pmg": 257.74
+  },
+  {
+   "sno": 369,
+   "name": "MISALI PETROLEUM SERVICE - ZIARAT",
+   "address": "Kitta Khatooni No. 40/40/, Khasra No 187, Tehsil Sinjavi",
+   "city": "Sanjvi",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 370,
+   "name": "MISSRI CNG & PETROLEUM SERVICE",
+   "address": "Mouza Dera Izzat Ahmad Pur Road (Dubai Chowk)",
+   "city": "Bahawalpur",
+   "hsd": 270.86,
+   "pmg": 255.65
+  },
+  {
+   "sno": 371,
+   "name": "MOON GUJJAR FILLING STATION",
+   "address": "Chak No. 3 (Shumali) B/W 6-7 Km from Bhalwal on Bhera / Bhalwal Road, Tehsil",
+   "city": "Bhalwal",
+   "hsd": 271.55,
+   "pmg": 256.34
+  },
+  {
+   "sno": 372,
+   "name": "MOON PETROLEUM SERVICE",
+   "address": "Mouza Bhelowal Tehsil Pind Daadan Khan",
+   "city": "Jhelum",
+   "hsd": 270.94,
+   "pmg": 255.73
+  },
+  {
+   "sno": 373,
+   "name": "MOON PETROLEUM SERVICE",
+   "address": "CHANDRAMI ROAD, 145/P NEAR ADAM SAHABA RAILWAY STN",
+   "city": "Sadiqabad",
+   "hsd": 272.15,
+   "pmg": 256.94
+  },
+  {
+   "sno": 374,
+   "name": "MORE FILLING STATION",
+   "address": "Survey No. 16, Deh Jhangor, Tappo Khadehri, Taluka Rohri",
+   "city": "Sukkur",
+   "hsd": 269.97,
+   "pmg": 254.76
+  },
+  {
+   "sno": 375,
+   "name": "MOUGHAL PETROLEUM SERVICE",
+   "address": "Mouza Kandar, Naushera",
+   "city": "Nowshera",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 376,
+   "name": "MUHAMMAD ABBAS PETROLEUM",
+   "address": "Mouza Sukheki, on Lahore-Sargodha Road, Tehsil Pindi Bhattian",
+   "city": "Hafizabad",
+   "hsd": 270.11,
+   "pmg": 254.9
+  },
+  {
+   "sno": 377,
+   "name": "MUHAMMAD AHMAD FILLING STATION",
+   "address": "Plot Khasra No.51_951_12 Khewat No.06_06 at Mouza Lutufpur in B_W Km 7_8 From Gilly Wala on Gilly Wala Jalal pur Road, Dictrict Multan.",
+   "city": "Shujabad",
+   "hsd": 270.9,
+   "pmg": 255.69
+  },
+  {
+   "sno": 378,
+   "name": "MUHAMMAD HAMZA PETROLEUM SERVICE",
+   "address": "Mouza Qutba, On Rawal Pindi-Fateh JangKohat Rd. Teh. Fateh Jang",
+   "city": "Fateh Jang",
+   "hsd": 270.02,
+   "pmg": 254.81
+  },
+  {
+   "sno": 379,
+   "name": "MUHAMMAD RAJPUT PETROLEUM",
+   "address": "Ghazi Ghaat district district M.Garh",
+   "city": "Muzaffargarh",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 380,
+   "name": "MUHAMMAD SADIQUE FILLING STATION",
+   "address": "Madha Qadeem, Mouza Manawala Nar Singhon Lahore / Sheikhupura / Faisalabd Road",
+   "city": "Mana Wala",
+   "hsd": 269.74,
+   "pmg": 254.53
+  },
+  {
+   "sno": 381,
+   "name": "MUHAMMADI CNG & FILLING STATION",
+   "address": "Survey No. 466/2, Deh Tappo And Taluka Tando Adam,Main Bus Stand",
+   "city": "Tando Adam",
+   "hsd": 271.1,
+   "pmg": 255.89
+  },
+  {
+   "sno": 382,
+   "name": "MUJAHID FILLING STATION",
+   "address": "Pakpattan Chowk Sahiwal Distt Sahiwal",
+   "city": "Sahiwal",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 383,
+   "name": "MUMTAZ PETROLEUM SERVICE",
+   "address": "Mouza Khakhani (Karam Pur City) Tehsil MailsiMailsi",
+   "city": "Mailsi - Vehari",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 384,
+   "name": "Munawar Khan P/s.",
+   "address": "Plot Khasra # 947, 951, 2682,952,2691, 953, Khata 230/782, Mouza Dhara B/M KM 2/3 From Oghi, On mansehra/Oghi Road, Dist: Mansehra",
+   "city": "Abbotabad",
+   "hsd": 272.15,
+   "pmg": 256.94
+  },
+  {
+   "sno": 385,
+   "name": "Munawar Petroleum Service",
+   "address": "Ladhana Peer Jagi Rd, Layyah, Punjab, Pakistan",
+   "city": "Layyah",
+   "hsd": 270.6,
+   "pmg": 255.39
+  },
+  {
+   "sno": 386,
+   "name": "MUNEEB FILLING STATION",
+   "address": "Mouza Qila Sardar Maan Singh, On Kasur-Kot Radha Kasur",
+   "city": "Kasur",
+   "hsd": 269.77,
+   "pmg": 254.56
+  },
+  {
+   "sno": 387,
+   "name": "MURTAZA FILLING STATION",
+   "address": "S. No. 995/A No.16-18, Deh Sanghar, Taluka Sangharinfront of Faqeer Qabrastan",
+   "city": "Sanghar",
+   "hsd": 271.04,
+   "pmg": 255.83
+  },
+  {
+   "sno": 388,
+   "name": "MUSLIM KHAN PETROLEUM YOUSAFZAI",
+   "address": "Mouza Towarsak Tehsil Daggar Distt. Buner",
+   "city": "Daggar",
+   "hsd": 271.47,
+   "pmg": 256.26
+  },
+  {
+   "sno": 389,
+   "name": "MUSTAFA FILLING STATION",
+   "address": "Survey No.177/2, DEH Kinaro Kakool Tapo Al Ghai MehassarTaluka Mehar,District Dadu, Main Indus Highway",
+   "city": "Mehar",
+   "hsd": 270.75,
+   "pmg": 255.54
+  },
+  {
+   "sno": 390,
+   "name": "MUZAFFAR FILLING STATION",
+   "address": "Survey # 3/1 To 4. Deh 46, Nusrat Taluka & District60th Mile",
+   "city": "Nawabshah",
+   "hsd": 270.33,
+   "pmg": 255.12
+  },
+  {
+   "sno": 391,
+   "name": "NADEEM ASLAM TRUCKING STATION",
+   "address": "Mouza Phool Nagar, KM 1201-500M, On National Highway Bypass Road, Tehsil Pattoki",
+   "city": "Pattoki",
+   "hsd": 269.54,
+   "pmg": 254.33
+  },
+  {
+   "sno": 392,
+   "name": "Nain Ranjha Petroleum Service",
+   "address": "Plot Khasra No.109/12, 13, 19/1,19/2, Khewat No.320, Khatooni No.769-770, Mouza Nain Ranjh B/W KM No.7/8, From Gojra Tehsil and District Mandi Bahauddin",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.72,
+   "pmg": 255.51
+  },
+  {
+   "sno": 393,
+   "name": "NAJEEBULLAH FILLING STATION",
+   "address": "Survey # 224 & 79, Deh Kore Girho, Tapoo Vigan, TaTaluka",
+   "city": "Naushero Feroze",
+   "hsd": 269.6,
+   "pmg": 254.39
+  },
+  {
+   "sno": 394,
+   "name": "NANGIL PETROLEUM",
+   "address": "Chak 254/GB near Adda Sound), B/W 12-13 Km from Rajana-Samundri road",
+   "city": "Toba Tek Singh",
+   "hsd": 270.52,
+   "pmg": 255.31
+  },
+  {
+   "sno": 395,
+   "name": "NASARULLAH FILLING STATION",
+   "address": "Mouza Barkhudar, on Bucheki-Nankana Road",
+   "city": "Nankana Sahib",
+   "hsd": 270.13,
+   "pmg": 254.92
+  },
+  {
+   "sno": 396,
+   "name": "NASEEM FILLING STATION",
+   "address": "Mouza Wadhwan, Near Khand Peer Chowk, on GujranwalByepass Awn Chowk to Bagh Wala Chowk",
+   "city": "Noshera Virka",
+   "hsd": 269.93,
+   "pmg": 254.72
+  },
+  {
+   "sno": 397,
+   "name": "NAWAZ CHEEMA PETROLEUM",
+   "address": "Plot Khasra No.1, Murabba No.26, Khewat No.885, Khatooni No.2110-2111, at Mouza Kaghar B/W KM No.11/12, From Phalia on Sargodha-Gujrat Road, Tehsil and",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.66,
+   "pmg": 255.45
+  },
+  {
+   "sno": 398,
+   "name": "NEELUM FILLING STATION",
+   "address": "Kundal Shahi, Autmukam, Distt. Azad Kashmir",
+   "city": "Neelum - Athmuqam",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 399,
+   "name": "NEW AL FARID FILLING STATION",
+   "address": "Depalpur road Pakpattan Distt Pakpattan",
+   "city": "Pakpattan",
+   "hsd": 269.8,
+   "pmg": 254.59
+  },
+  {
+   "sno": 400,
+   "name": "NEW ALI FILLING STATION (AJK)",
+   "address": "Mouza NAR (Near Telephone Exchange) on Kotli Rd",
+   "city": "Mirpur - Kotli",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 401,
+   "name": "NEW ALI PETROLEUM 2",
+   "address": "Mouza Bhalwal at 4.3Km from Gojra-Malkwal Road",
+   "city": "Malakwal",
+   "hsd": 270.96,
+   "pmg": 255.75
+  },
+  {
+   "sno": 402,
+   "name": "NEW AMMAR FILLING STATION",
+   "address": "Plot Khata No.66 Khasra No.11_2 at Mouza Kotlah Hussain Awal on Kot Methan_Bangla Dhengan Road at Kot Methan City Tehsil and District Rajanpur",
+   "city": "Rajanpur",
+   "hsd": 271.92,
+   "pmg": 256.71
+  },
+  {
+   "sno": 403,
+   "name": "NEW ASHRAF PETROLEUM SERVICES",
+   "address": "Adda Pakhi more burewala road Veahri Distt Vehari",
+   "city": "Vehari",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 404,
+   "name": "NEW AWAN PETROLEUM",
+   "address": "On Plot Killa # 5, Khatooni # 197 to 202, Khewat #28, Murabba #52at Chak # 564/GB (Mouza Gulgara), Tehsil Jaranwala",
+   "city": "Faisalabad",
+   "hsd": 270.03,
+   "pmg": 254.82
+  },
+  {
+   "sno": 405,
+   "name": "NEW BISMILLAH FILLING STATION",
+   "address": "Indus Highway Road Near sugar Mil lDist RJP",
+   "city": "Rajanpur",
+   "hsd": 271.46,
+   "pmg": 256.25
+  },
+  {
+   "sno": 406,
+   "name": "NEW CHAUDHARY FILLING STATION",
+   "address": "Minchanabad city Distt Bahawalnagar",
+   "city": "Minchanabad",
+   "hsd": 270.34,
+   "pmg": 255.13
+  },
+  {
+   "sno": 407,
+   "name": "NEW CHAUDHARY FILLING STATION 2 - BAHAWALPUR",
+   "address": "Mouza Ghanwan Wali b/w 28-29 Km from Head Punjnadon Trindah Mohammad Pannah",
+   "city": "Ahmedpur",
+   "hsd": 271.3,
+   "pmg": 256.09
+  },
+  {
+   "sno": 408,
+   "name": "NEW CITY PETROLEUM",
+   "address": "Mouza Qadir Abad Road Phalia Tehsil Phalia",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.33,
+   "pmg": 255.12
+  },
+  {
+   "sno": 409,
+   "name": "NEW HUSSAIN PETROLEUM SERVICE",
+   "address": "Mouza Rakh Bhunike, National Highway, G. T. Multan Road",
+   "city": "Pattoki",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 410,
+   "name": "New Khan Garh Waziristan Petroleum",
+   "address": "Mouza Qasba Shumali Tehsil and District Muzaffargarh",
+   "city": "Muzaffargarh",
+   "hsd": 269.86,
+   "pmg": 254.65
+  },
+  {
+   "sno": 411,
+   "name": "NEW KHYBER MALAGHORI PETROLEUM SERV",
+   "address": "Khata No 183/183, Khatooni No 327-Min Khasra No 14(2-9) 15(5-16), Commercial Plot, Situated on KLP Road, Hussainabad, Sardargarh Mouza Mianwali Sheikhan,",
+   "city": "Rahim Yar Khan",
+   "hsd": 272.63,
+   "pmg": 257.42
+  },
+  {
+   "sno": 412,
+   "name": "New Madina Petroleum",
+   "address": "Chak # 491 / JB, b/w 54-55 Km From Jhang on WaryamToba Tek singh Road,Tehsil Shorkot, Jhang",
+   "city": "Jhang",
+   "hsd": 271.02,
+   "pmg": 255.81
+  },
+  {
+   "sno": 413,
+   "name": "NEW MADNI FILLING STATION",
+   "address": "Mouza Sethi Chakwal, Khushab Road, Tehsil Kallar Kahar",
+   "city": "Kalar Kahar",
+   "hsd": 271.92,
+   "pmg": 256.71
+  },
+  {
+   "sno": 414,
+   "name": "NEW MUHAMMADI FILLING STATION",
+   "address": "Survey No. 942 & 945 / 1 to 9, Tando Adam CityMain Bazar",
+   "city": "Tando Adam",
+   "hsd": 271.15,
+   "pmg": 255.94
+  },
+  {
+   "sno": 415,
+   "name": "NEW MUSHTARKA",
+   "address": "Plot Khewat No.9 Khatooni No.19_25 Khasra No.15_1 16_1 at Mouza Chak No.57_sB B_W KM No.28_29 From Sargodha on Faisalabad_Sargodha Road",
+   "city": "Sargodha",
+   "hsd": 270.06,
+   "pmg": 254.85
+  },
+  {
+   "sno": 416,
+   "name": "NEW NATIONAL FILLING STATION",
+   "address": "Mouza Sirianwali National Rice Mills, Tehsil Daska",
+   "city": "Sialkot",
+   "hsd": 270.36,
+   "pmg": 255.15
+  },
+  {
+   "sno": 417,
+   "name": "NEW PUNJAB FILLING STATION",
+   "address": "NOWSHERA VIRKAN B/W KM 32/33 FROM SHIEKHUPURA",
+   "city": "Gujranwala",
+   "hsd": 269.86,
+   "pmg": 254.65
+  },
+  {
+   "sno": 418,
+   "name": "NEW RAZMAK TANGA GURBAZ FILLING STATION",
+   "address": "Plot At Shinkai Tang Gurbaz FR Bannu, 27-28 KmBannu to Meranshah (16.9Km from Custom Post Bakka)",
+   "city": "Bannu",
+   "hsd": 272.82,
+   "pmg": 257.61
+  },
+  {
+   "sno": 419,
+   "name": "NEW SAADAT FILLING STATION",
+   "address": "Survey No.961/1,2 Deh & Tapoo Tando Bagho",
+   "city": "Badin",
+   "hsd": 272.88,
+   "pmg": 257.67
+  },
+  {
+   "sno": 420,
+   "name": "NEW SARFRAZ HUSSAIN PETROL PUMP",
+   "address": "Mouza Shah Pur (Sandhilanwali Town) on Sandhilanwali-Kamalia Road, Tehsil Kamalia,",
+   "city": "Kamalia",
+   "hsd": 271.41,
+   "pmg": 256.2
+  },
+  {
+   "sno": 421,
+   "name": "NG PETRROLEUM SERVICE & CNG",
+   "address": "At Khasra No. 1063/925/1065/926 Bearing Khewat No.48Khatooni No.68, Mahal Vehala Kateer, Teshsil Saddar",
+   "city": "Quetta",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 422,
+   "name": "NINE STAR FILLING STATION",
+   "address": "Mouza Matta, KM 21, Kasur",
+   "city": "Kasur",
+   "hsd": 270.02,
+   "pmg": 254.81
+  },
+  {
+   "sno": 423,
+   "name": "NISAR FILLING STATION",
+   "address": "Khsara # 536, Khewat # 4008, Khatoni # 1851",
+   "city": "Gujranwala",
+   "hsd": 270.1,
+   "pmg": 254.89
+  },
+  {
+   "sno": 424,
+   "name": "NIZAMIA PETROLEUM SERVICES",
+   "address": "Mouza Choulani, KM 776 & 300 on D.G.Khan D.I.Khan Road, Tehsil Taunsa",
+   "city": "Dera Ghazi Khan",
+   "hsd": 270.17,
+   "pmg": 254.96
+  },
+  {
+   "sno": 425,
+   "name": "NOMAN FILLING STATION-KHAIRPUR",
+   "address": "Survey # 1489 & 1490, Deh Visro Wahan",
+   "city": "Khairpur",
+   "hsd": 269.85,
+   "pmg": 254.64
+  },
+  {
+   "sno": 426,
+   "name": "NOMAN USMAN PETROLEUM",
+   "address": "Hafizabad To Alipur Road Mouza Kot Hashmat Distt",
+   "city": "Hafizabad",
+   "hsd": 270.17,
+   "pmg": 254.96
+  },
+  {
+   "sno": 427,
+   "name": "NOOR FILLING STATION",
+   "address": "SUrvey # 83, 84 Part Of 333, 334 Deh Joreji Bin Qasim Town",
+   "city": "Karachi",
+   "hsd": 269.68,
+   "pmg": 254.47
+  },
+  {
+   "sno": 428,
+   "name": "NOOR SULTAN FILLING STATION",
+   "address": "Chak No 76/RB Tehsil Jaranwala Distt Faisalabad",
+   "city": "Faisalabad",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 429,
+   "name": "NOOR TRUCKING STATION",
+   "address": "At Khusbab Muzaffar Garh Road Kassuan Tehsil Ahmed Pur Sial, Dist Jhang",
+   "city": "Jhang",
+   "hsd": 271.01,
+   "pmg": 255.8
+  },
+  {
+   "sno": 430,
+   "name": "NOORANI FILLING STATION",
+   "address": "Survey # 32, Deh Manghopir, Tapoo Manghopir, Gadap",
+   "city": "Karachi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 431,
+   "name": "NOUL BROTHERS PETROLEUM SERVICE",
+   "address": "Havely city Depapalpur Distt Okara",
+   "city": "Okara",
+   "hsd": 270.3,
+   "pmg": 255.09
+  },
+  {
+   "sno": 432,
+   "name": "NUSRAT FILLING STATION",
+   "address": "Mouza Chak No. 515/E.B, B/W 6-7 KM from Burewala on Multan Road Tehsil Burewala",
+   "city": "Burewala",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 433,
+   "name": "PAHOOR PETROLEUM SERVICE",
+   "address": "Plot Khewat No.109_7 110_6 min Khasra No.2823_224_1 at Chak No.233_WB in B_W KM 13_14 on Dunyapur to Dokoto Road Tehsil Duniyapur",
+   "city": "Lodhran",
+   "hsd": 270.37,
+   "pmg": 255.16
+  },
+  {
+   "sno": 434,
+   "name": "PAIDAR FILLING STATION",
+   "address": "Mujahid-Gharibwal Cement Factory Road, Teh.:P.D.Kh",
+   "city": "Pind Dadan Khan",
+   "hsd": 270.55,
+   "pmg": 255.34
+  },
+  {
+   "sno": 435,
+   "name": "PAK AFGHAN PETROLEUM",
+   "address": "Mouza Chughal Pura, on Ring Road, Tehsil",
+   "city": "Peshawar",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 436,
+   "name": "PAK ARAB FILLING STATION - KARYO",
+   "address": "Plot No. 402/1-2, Karyo Ganwar Taluka ShaheedFazil Raho",
+   "city": "Badin",
+   "hsd": 272.32,
+   "pmg": 257.11
+  },
+  {
+   "sno": 437,
+   "name": "PAKISTAN PETROLEUM",
+   "address": "Mouza Nousheran Virkan, Gujranwala-Karyal Kalan-SKP RoadNear Shamoon Chowk Tehsil Naushehra Virkaan",
+   "city": "Gujranwala",
+   "hsd": 269.86,
+   "pmg": 254.65
+  },
+  {
+   "sno": 438,
+   "name": "PAKISTAN PETROLEUM SERVICE",
+   "address": "Mouza Civil Station, At Km # 1, From JhangOn Jhang Gojra Road Dist Jhang",
+   "city": "Jhang",
+   "hsd": 270.85,
+   "pmg": 255.64
+  },
+  {
+   "sno": 439,
+   "name": "PAKPATTAN PETROLEUM SERVICE",
+   "address": "Al-Hamra Phattak Pakpattan Distt Pak Pattan",
+   "city": "Pakpattan",
+   "hsd": 269.79,
+   "pmg": 254.58
+  },
+  {
+   "sno": 440,
+   "name": "PARADISE FILLING STATION",
+   "address": "Plot No. 2, Sector 15 &16, Gulistan-E-Mazdoor, Baldia Town",
+   "city": "Karachi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 441,
+   "name": "PARIS FILLING STATION",
+   "address": "Survey # 462/2, Deh Tapoo, Taluka",
+   "city": "Larkana",
+   "hsd": 270.23,
+   "pmg": 255.02
+  },
+  {
+   "sno": 442,
+   "name": "PETARIANS FILLING STATION",
+   "address": "Survey No.210/3,Jamrao Road, Deh Juckrao,Taluka & Workshop Road",
+   "city": "Sanghar",
+   "hsd": 271.42,
+   "pmg": 256.21
+  },
+  {
+   "sno": 443,
+   "name": "PIR,S FILLING STATION",
+   "address": "Mouza Kot Jongrah, on Mardan - Malakand RoadTehsil Takht Bhai",
+   "city": "Mardan",
+   "hsd": 270.07,
+   "pmg": 254.86
+  },
+  {
+   "sno": 444,
+   "name": "QADRI FILLING STATION- MUSTANG",
+   "address": "Khewat No. 97, Khatoni No. 235, Khuzdar RoadMouza Mathora, Tehsil Dasht Mustang",
+   "city": "Mustang - Balochistan",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 445,
+   "name": "QATLANG PETROLEUM SERVICE",
+   "address": "kahsara 227/1,216/3, Khatoni 185,345-348Mouza Chak Mardan, Mardan Katlan- Bunir Road",
+   "city": "Mardan",
+   "hsd": 270.11,
+   "pmg": 254.9
+  },
+  {
+   "sno": 446,
+   "name": "RAJA CNG & PETROLEUM",
+   "address": "Mouza Shah Wali Shah Tazila Cantt Distt Rawalpindi",
+   "city": "Taxila",
+   "hsd": 269.91,
+   "pmg": 254.7
+  },
+  {
+   "sno": 447,
+   "name": "RAJA PETROLEUM SERVICE",
+   "address": "Survey # 462/2-1, Deh Wakro, Taluka Kandh Kot Dist",
+   "city": "Kashmore",
+   "hsd": 270.13,
+   "pmg": 254.92
+  },
+  {
+   "sno": 448,
+   "name": "RAJCO PETROLEUM",
+   "address": "Khasra No.379, at Mouza Ghahi at KM 0/1, From Samahni on Bhimber/Samahni Road Tehsil Samahni Districyt Bhimber",
+   "city": "Samahni",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 449,
+   "name": "RAJPUT FILLING STATION",
+   "address": "1 KM of Chishtian Jhaddu Road, Chistian",
+   "city": "Chishtian",
+   "hsd": 270.45,
+   "pmg": 255.24
+  },
+  {
+   "sno": 450,
+   "name": "RAJPUT FILLING STATION - ATTOCK",
+   "address": "Mouza Dhok Darsaki B/W 21-22KM from Fateh Jhangon Jhang Kohat Road,",
+   "city": "Attock",
+   "hsd": 270.56,
+   "pmg": 255.35
+  },
+  {
+   "sno": 451,
+   "name": "RAMA PETROLEUM SERVICES",
+   "address": "Mouza Eidghah B/W 59-60 Km from Jiglot on Eidghah Road",
+   "city": "Astore",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 452,
+   "name": "RAMZAN PETROLEUM SERVICES",
+   "address": "Mouza Kandu Khara, Chunian-Hujra Road Tehsil Chunian",
+   "city": "Chunian",
+   "hsd": 269.54,
+   "pmg": 254.33
+  },
+  {
+   "sno": 453,
+   "name": "RANA TRUCKING STATION -MUZAFFARGARH",
+   "address": "Plot Khsara # 25/22, 25/23, 25/18, 25/19, Khata # 289Basti Jalal, Ali-pur Road,Muzaffargarh Basti Jalal",
+   "city": "Muzaffargarh",
+   "hsd": 270.67,
+   "pmg": 255.46
+  },
+  {
+   "sno": 454,
+   "name": "RANIPUR FILLING STATION",
+   "address": "Survey No 167/2-8, Main National HigwayNear Ranipur Tol Palaza Taluka Sobhodero",
+   "city": "Rani Pur",
+   "hsd": 270.86,
+   "pmg": 255.65
+  },
+  {
+   "sno": 455,
+   "name": "RANIPUR II FILLING & CNG STATION",
+   "address": "Survey No .167/2-8, Main National HighwayNear Rainpur Toll Palaza, Taltuka Sobhodero",
+   "city": "Rani Pur",
+   "hsd": 270.68,
+   "pmg": 255.47
+  },
+  {
+   "sno": 456,
+   "name": "CHAUDHARY PETROLEUM SERVICE",
+   "address": "Plot Khasra 21_12_13 Khatooni No.18 Khewat No.7 at Chak No.97_9_L On Sahiwal Pakpattan Road in B_w 9_10 Tehsil and District Sahiwal",
+   "city": "Sahiwal",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 457,
+   "name": "RAZA PETROLEUM",
+   "address": "ADDA 95/15-L JANDIALI ROAD MIAN CHANNU KHANEWAL",
+   "city": "Khanewal",
+   "hsd": 269.64,
+   "pmg": 254.43
+  },
+  {
+   "sno": 458,
+   "name": "RAZMAK FILLING STATION",
+   "address": "Mouza Paiga chak # 3, B/W 707-708Km, L/S from Karafrom Karachi Indus Highway",
+   "city": "Dera Ghazi Khan",
+   "hsd": 269.98,
+   "pmg": 254.77
+  },
+  {
+   "sno": 459,
+   "name": "REALLY FILLING & CNG STATION",
+   "address": "Plot No. D-171, Block No.4, Federal B Area Karachi",
+   "city": "Karachi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 460,
+   "name": "REHAN PETROLEUM SERVICE",
+   "address": "19/1-R satghara road okara Distt Okara",
+   "city": "Okara",
+   "hsd": 269.97,
+   "pmg": 254.76
+  },
+  {
+   "sno": 461,
+   "name": "REHMAN PETROLEUM SERVICE",
+   "address": "Adda Bangla gogera faisal abad road okara",
+   "city": "Okara",
+   "hsd": 270.03,
+   "pmg": 254.82
+  },
+  {
+   "sno": 462,
+   "name": "RIAZ FILLING STATION",
+   "address": "Survey # 457/35 500/16, Kot Buglow, Taluka Kotdiji",
+   "city": "Khairpur",
+   "hsd": 270.38,
+   "pmg": 255.17
+  },
+  {
+   "sno": 463,
+   "name": "RIZWAN PETROLEUM II",
+   "address": "Mouza Nikkah Pah, National Highway Carriage Way,",
+   "city": "Haripur",
+   "hsd": 271.2,
+   "pmg": 255.99
+  },
+  {
+   "sno": 464,
+   "name": "RIZWAN PETROLEUM SERVICE-OKARA",
+   "address": "Mouza Jhandraka, Okara Road, Dist. Okara",
+   "city": "Okara",
+   "hsd": 269.74,
+   "pmg": 254.53
+  },
+  {
+   "sno": 465,
+   "name": "ROHI CNG FILLING STATION",
+   "address": "Mouza Kachi Jamal, Byepass Road, Khanpur",
+   "city": "Rahim Yar Khan",
+   "hsd": 272.66,
+   "pmg": 257.45
+  },
+  {
+   "sno": 466,
+   "name": "ROHI PETROLEUM SERVICE -RAHIM YAR KHAN",
+   "address": "Plot No.82/16/24, Chak 75/A, (Feroza City)2-3KM on NoorAfshan Road, Liaquat Pur",
+   "city": "Rahim Yar Khan",
+   "hsd": 272.18,
+   "pmg": 256.97
+  },
+  {
+   "sno": 467,
+   "name": "ROJHAN PETROLEUM SERVICE",
+   "address": "Rujhan Dist Rajan Pur",
+   "city": "Rojhan",
+   "hsd": 271.73,
+   "pmg": 256.52
+  },
+  {
+   "sno": 468,
+   "name": "RON (PRIVATE) LIMITED",
+   "address": "Super Highway 27Km, North Bound carriagewayOpposite Baqai Universitynear Toll Plaza",
+   "city": "Karachi",
+   "hsd": 269.65,
+   "pmg": 254.44
+  },
+  {
+   "sno": 469,
+   "name": "ROYAL PETROLEUM SERVICE",
+   "address": "Chak # 108/DB on Ahmed Pur East, Telawala to Yazma Rd. b/w 51-52Km (0.5 Km from Chandni chowk)",
+   "city": "Yazman",
+   "hsd": 272.37,
+   "pmg": 257.16
+  },
+  {
+   "sno": 470,
+   "name": "S. S. PETROLEUM T. T. SINGH",
+   "address": "Khsara # 57/4, Khewat 15/15, Khatooni # 51Chak # 319 G. B., Pir Mahal- Ranjana Road",
+   "city": "Toba Tek Singh",
+   "hsd": 270.88,
+   "pmg": 255.67
+  },
+  {
+   "sno": 471,
+   "name": "SAAD SULTAN PETROLEUM SERVICE",
+   "address": "Mouza Kartarpur Chak # 372/GB, B/W 11 KM from Samufrom Samundri Road, Teh.: Samundri",
+   "city": "Faisalabad",
+   "hsd": 269.8,
+   "pmg": 254.59
+  },
+  {
+   "sno": 472,
+   "name": "SADDAT PETROLEUM SERVICE",
+   "address": "Mouza Chak Patri on Shahpur Saddar-Jhang Road, TeTehsil Shahpur",
+   "city": "Shahpur",
+   "hsd": 271.76,
+   "pmg": 256.55
+  },
+  {
+   "sno": 473,
+   "name": "SAEED PETROLEUM SERVICE",
+   "address": "Mouza Hamidabad, chak Bawar, Dist. Mir Pur Azad Ka",
+   "city": "Mirpur",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 474,
+   "name": "SAHI FILLING STATION",
+   "address": "Chak # 51RB, B/W 44-45Km from Faisalabad on Sheikhupura - Faisalabad Road, Shah Kot",
+   "city": "Shah Kot",
+   "hsd": 270.05,
+   "pmg": 254.84
+  },
+  {
+   "sno": 475,
+   "name": "SAIF MUSA KHEL PETROLEUM",
+   "address": "Zhob Road, Musa Khel, Baluchistan",
+   "city": "Musakhail",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 476,
+   "name": "SAJID FILLING STATION",
+   "address": "Mouza Chunga Bania, Near Habib ChowkB/W 9-10 Km Gujjar Khan Bewal Road",
+   "city": "Rawalpindi",
+   "hsd": 269.79,
+   "pmg": 254.58
+  },
+  {
+   "sno": 477,
+   "name": "SAKHI PETROLEUM SERVICES",
+   "address": "Survey No 234, Deh & Tappo Bhan Saeedabad, Taluka Sehwan",
+   "city": "Dadu",
+   "hsd": 270.1,
+   "pmg": 254.89
+  },
+  {
+   "sno": 478,
+   "name": "SALEH FILLING STATION",
+   "address": "Chak No.232 G.B. Faisalabad Station, Jaranwala RoadTehsil Jaranwala",
+   "city": "Faisalabad",
+   "hsd": 269.64,
+   "pmg": 254.43
+  },
+  {
+   "sno": 479,
+   "name": "SANGHAR CITY FILLING & CNG STATION",
+   "address": "Survey No. 129/2, At Nawabshah Sanghar RoadMain Sanghar Bazar",
+   "city": "Sanghar",
+   "hsd": 271.01,
+   "pmg": 255.8
+  },
+  {
+   "sno": 480,
+   "name": "SAQIB PETROLEUM SERVICE - DAULATPUR",
+   "address": "S. No.20, Deh Bogri Taluka Daulatpur, NawabshahMain Highway",
+   "city": "Nawabshah",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 481,
+   "name": "SARDAR PETROLEUM SERVICE",
+   "address": "Mouza Narowal, 1/2 Km From NarowalOn Shakargarh-Narowal Rd. Opp. Ranger Hd. QTR",
+   "city": "Narowal",
+   "hsd": 271.25,
+   "pmg": 256.04
+  },
+  {
+   "sno": 482,
+   "name": "SARFRAZ PETROLEUM SERVICE",
+   "address": "Plot Khasara 31/16/1,17, Khewat 223, Khatooni 332,Chak 339/GB, Khekha Road",
+   "city": "Toba Tek Singh",
+   "hsd": 271.2,
+   "pmg": 255.99
+  },
+  {
+   "sno": 483,
+   "name": "SARHAD MULLAGORI PETROLEUM",
+   "address": "Plot # 14, Deh Kathore Gadap Town Super Highway",
+   "city": "Karachi",
+   "hsd": 269.96,
+   "pmg": 254.75
+  },
+  {
+   "sno": 484,
+   "name": "SCHEME BEAUTY FILLING STATION",
+   "address": "Scheme III farid town sahiwal Distt Sahiwal",
+   "city": "Sahiwal",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 485,
+   "name": "SEHOLE FILLING STATION",
+   "address": "12 KM, G.T. Road, Rana Town, Shahdra, Distt. Sheik",
+   "city": "Shahdra",
+   "hsd": 269.78,
+   "pmg": 254.57
+  },
+  {
+   "sno": 486,
+   "name": "Muhammad Ali Filling station",
+   "address": "Survey No. G-18/1-50, Sakhi Pir Road, Liaquat Colony",
+   "city": "Hyderabad",
+   "hsd": 271.42,
+   "pmg": 256.21
+  },
+  {
+   "sno": 487,
+   "name": "SHAH FUELLING STATION",
+   "address": "X59X+J4V, Nowshera, Khyber Pakhtunkhwa, Pakistan",
+   "city": "Jehangira",
+   "hsd": 269.82,
+   "pmg": 254.61
+  },
+  {
+   "sno": 488,
+   "name": "SHAH NAWAZ FILLING STATION",
+   "address": "Survey # 250, Deh Mehrabpur Taluka Kandiaro",
+   "city": "Naushero Feroze",
+   "hsd": 271.1,
+   "pmg": 255.89
+  },
+  {
+   "sno": 489,
+   "name": "SHAH PETROLEUM & FILLING STATION-THATTA",
+   "address": "Land No.248. DEH DOMANI, EAST RATTI District Thatt",
+   "city": "Thatta",
+   "hsd": 270.83,
+   "pmg": 255.62
+  },
+  {
+   "sno": 490,
+   "name": "SHAH PETROLEUM STATION-HYDERABAD",
+   "address": "Plot No G916/1, Pakka Qilla Incline, Main Guru Nagar Chowk",
+   "city": "Hyderabad",
+   "hsd": 271.46,
+   "pmg": 256.25
+  },
+  {
+   "sno": 491,
+   "name": "SHAHANSHA PETROLEUM SERVICE -GAMBAT",
+   "address": "Survey No. 823/1-35 Agra Road, City Gambat, Dist.",
+   "city": "Gambat",
+   "hsd": 270.88,
+   "pmg": 255.67
+  },
+  {
+   "sno": 492,
+   "name": "SHAHANSHAH FILLING STATION",
+   "address": "Survey No. 444, Deh Odharwali, Tappo & Taluka GhotNational Highway",
+   "city": "Ghotki",
+   "hsd": 270.88,
+   "pmg": 255.67
+  },
+  {
+   "sno": 493,
+   "name": "SHAHBAZ QALANDER PETROLEUM",
+   "address": "Mor Mallouana, Faisalabad-Jhang-Bakkhar Rd",
+   "city": "Jhang",
+   "hsd": 271.09,
+   "pmg": 255.88
+  },
+  {
+   "sno": 494,
+   "name": "SHAHEEN CNG & FILLING STATION STATION.",
+   "address": "Chak # 88/9-1 Bye Pass Road Sahiwal, Tehsil & Dist",
+   "city": "Sahiwal",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 495,
+   "name": "SHAHID AKRAM FILING STATION",
+   "address": "Mouza Sakhi Sarwar, B/W KM NO 123/124, L/S _N-70) Tehsil",
+   "city": "Dera Ghazi Khan",
+   "hsd": 270.34,
+   "pmg": 255.13
+  },
+  {
+   "sno": 496,
+   "name": "SHAHZAD FILLING STATION",
+   "address": "Mauza Jandraka, Near Madina Chowk, Jandraka-Okara Road",
+   "city": "Okara",
+   "hsd": 270.03,
+   "pmg": 254.82
+  },
+  {
+   "sno": 497,
+   "name": "SHAIR HASSAN FILLING STATION - ZOHAB",
+   "address": "Kitta No. 28, Khatooni No. 28, Khasra No. 778/525,Zohab, D.I.Khan road, Mouza Hasanzai, Halqa Saddar",
+   "city": "Zhob",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 498,
+   "name": "SHALIMAR FILLING STATION",
+   "address": "Nai Wala bangla road harrapa Distt Sahiwsl",
+   "city": "Chichawatni",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 499,
+   "name": "SHAMS FILLING STATION",
+   "address": "Mouza Rasoolpur, Kurana Adda B/W KM 12/13 Sialkot-Zafarwal Rd.",
+   "city": "Sialkot",
+   "hsd": 270.47,
+   "pmg": 255.26
+  },
+  {
+   "sno": 500,
+   "name": "SHAN PETROLEUM SERVICE",
+   "address": "Chak # 7/9-R in B/w 15-16Km from Abdul Hakeem Kacha Khu Road Tehsil",
+   "city": "Khanewal",
+   "hsd": 269.88,
+   "pmg": 254.67
+  },
+  {
+   "sno": 501,
+   "name": "SHANI FILLING STATION",
+   "address": "Mouza Pandak Urban No. 174, Khanpur-Haripur Rd.",
+   "city": "Haripur",
+   "hsd": 271.01,
+   "pmg": 255.8
+  },
+  {
+   "sno": 502,
+   "name": "SHAUKAT ALI FILLING STATION",
+   "address": "Mouza Ellah Abad, 1 Km from Theeng More, Tehsil Ch",
+   "city": "Chunian",
+   "hsd": 269.66,
+   "pmg": 254.45
+  },
+  {
+   "sno": 503,
+   "name": "SHAUKAT HAYYAT FILLING STATION",
+   "address": "Mouza Multan Khurd, On Tamman Road, B/W KMS 8/9From Tamman . Tehsil Tallagang",
+   "city": "Chakwal",
+   "hsd": 272.27,
+   "pmg": 257.06
+  },
+  {
+   "sno": 504,
+   "name": "SHEIKH WAHEED PETROLEUM SERVICE",
+   "address": "Mouza Bhogiwal, Singh Pura-Bhogwal Road, Tehsil Cant",
+   "city": "Lahore",
+   "hsd": 270.03,
+   "pmg": 254.82
+  },
+  {
+   "sno": 505,
+   "name": "SHER PETROLEUM",
+   "address": "At Mouza Mid Paragna, on Malikwal Bhera Road Tehsil Bhera, District Sargodha",
+   "city": "Sargodha",
+   "hsd": 270.61,
+   "pmg": 255.4
+  },
+  {
+   "sno": 506,
+   "name": "SHOAIB USMAN PETROLEUM",
+   "address": "Faisal Abad-Sargodha Road, Chak 5/JB, KM 12Shadman Motorway Road",
+   "city": "Faisalabad",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 507,
+   "name": "SIKANDAR FILLING & CNG STATION",
+   "address": "Plot No. 16 To 21, Deh Sonwalhar. Taluka Kotri",
+   "city": "Jamshoro",
+   "hsd": 271.47,
+   "pmg": 256.26
+  },
+  {
+   "sno": 508,
+   "name": "SIKANDAR NOMAN PETROLEUM SERVICE",
+   "address": "Plot Khasra No.442 Khewat No.20 Khatooni No.62 to 63 at Mouza Rakh Minar Garh Opposite Telephone Exchange on Phalia Road Tehsil and District Mandi",
+   "city": "Mandi Bahauddin",
+   "hsd": 269.84,
+   "pmg": 254.63
+  },
+  {
+   "sno": 509,
+   "name": "SIKANDER HAYYAT FILLING STN",
+   "address": "mouza dhori at km # 61-62, from sargodhaon sargodha gujrat road, tehsil bahiwal",
+   "city": "Sargodha",
+   "hsd": 271.34,
+   "pmg": 256.13
+  },
+  {
+   "sno": 510,
+   "name": "Sipra Petroleum Service",
+   "address": "Chobara Road, Chowk Azam, Layyah, Punjab, Pakistan",
+   "city": "Layyah",
+   "hsd": 270.56,
+   "pmg": 255.35
+  },
+  {
+   "sno": 511,
+   "name": "SOHAIB PETROLEUM",
+   "address": "Mouza Loysum on Nawagai Road, Tehsil Khar,Bajour Agency Distt Nowshera",
+   "city": "Mohmand Agency",
+   "hsd": 271.04,
+   "pmg": 255.83
+  },
+  {
+   "sno": 512,
+   "name": "SUFI CNG & FILLING STATION",
+   "address": "Plot No 150 Deh Shahdadpur, Taluka Shahdadpur City",
+   "city": "Shahdadpur",
+   "hsd": 270.91,
+   "pmg": 255.7
+  },
+  {
+   "sno": 513,
+   "name": "SULEMAN FILING STATION",
+   "address": "Mouza Shinka B/W 13-14 KM from Hattianon Terbella Road, Tehsil: Hazara",
+   "city": "Attock",
+   "hsd": 270.7,
+   "pmg": 255.49
+  },
+  {
+   "sno": 514,
+   "name": "SULTAN FILLING STATION",
+   "address": "Survey # 83, Deh Bhiriwari, Near Maqsoodo Rind Taluka Shahdad",
+   "city": "Sanghar",
+   "hsd": 270.55,
+   "pmg": 255.34
+  },
+  {
+   "sno": 515,
+   "name": "SULTAN PETROLEUM SERVICES",
+   "address": "Chak No. 107 (Janobi), on Sargodha / Faisalabad Road",
+   "city": "Sargodha",
+   "hsd": 270.31,
+   "pmg": 255.1
+  },
+  {
+   "sno": 516,
+   "name": "SUNNY PETROLEUM",
+   "address": "At Mouza Badshapur B/W KM 3-4 From MalikwalOn Malikwal-Mandi Bahudin Tehsil Mailkwal",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.44,
+   "pmg": 255.23
+  },
+  {
+   "sno": 517,
+   "name": "SUPER BOLAN FILLING STATION",
+   "address": "Survey # 125, 134, 133, 132, Main National HighwayDeh Miani Baghat",
+   "city": "Sukkur",
+   "hsd": 269.93,
+   "pmg": 254.72
+  },
+  {
+   "sno": 518,
+   "name": "SWAT SUNRISE PETROLEUM SERVICE",
+   "address": "Mouza Mianwali Sheikhan Teh. & Distt. Rahim Yar Khan",
+   "city": "Rahim Yar Khan",
+   "hsd": 272.4,
+   "pmg": 257.19
+  },
+  {
+   "sno": 519,
+   "name": "SYED PETROLEUM SERVICE",
+   "address": "Mouza Teerah Garrah, At 8 KM from Teerah Garrah on Chak Darah-Temar Garh Road Temar Garh",
+   "city": "Lower Dir",
+   "hsd": 271.26,
+   "pmg": 256.05
+  },
+  {
+   "sno": 520,
+   "name": "TAHSEEN PETROLEUM SERVICE",
+   "address": "Chak # 110/10-P on Jhanian Raheem Shah Road in 1-2Tehsil Jhanian",
+   "city": "Jahanian",
+   "hsd": 270.04,
+   "pmg": 254.83
+  },
+  {
+   "sno": 521,
+   "name": "TAIF FILLING STATION",
+   "address": "Mouza Acher Qamar Din Ghari B/W 61-62Kmfrom Kohat Road",
+   "city": "Peshawar",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 522,
+   "name": "TAJ GUJJAR PETROLEUM",
+   "address": "49/7-R Haroon abad Distt Bahawalnagar",
+   "city": "Haroon Abad",
+   "hsd": 271.28,
+   "pmg": 256.07
+  },
+  {
+   "sno": 523,
+   "name": "TALASH FILLING STATION",
+   "address": "Mouza Sara-e-Bala Distt Lower Dir",
+   "city": "Lower Dir",
+   "hsd": 271.04,
+   "pmg": 255.83
+  },
+  {
+   "sno": 524,
+   "name": "TALHA FILLING STATION - MIRPUR SAKRO",
+   "address": "Survey # 686, Deh Mirpur Sakro Distt Thatta",
+   "city": "Thatta",
+   "hsd": 270.6,
+   "pmg": 255.39
+  },
+  {
+   "sno": 525,
+   "name": "TALHA PETROLEUM SERVICE",
+   "address": "Mouza Dhanawala, Sambrail-Sambrial-Kotli-Lahawan Road",
+   "city": "Sialkot",
+   "hsd": 270.2,
+   "pmg": 254.99
+  },
+  {
+   "sno": 526,
+   "name": "TAMEER-E-WATTAN CNG & FILLING STATION",
+   "address": "wasawe wala Havely Depapalpur Distt Okara",
+   "city": "Depalpur",
+   "hsd": 270.38,
+   "pmg": 255.17
+  },
+  {
+   "sno": 527,
+   "name": "TARAR PETROLEUM SERVICE",
+   "address": "Adda Pirmuredi, Mailsi Road, Near Chak 45/WB, Teh.",
+   "city": "Vehari",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 528,
+   "name": "TARIQ MAJEED FILLING STATION",
+   "address": "Alam Chowk, Rawalpindi Bye Pass",
+   "city": "Gujranwala",
+   "hsd": 270.37,
+   "pmg": 255.16
+  },
+  {
+   "sno": 529,
+   "name": "TASNEEM PETROLEUM",
+   "address": "Mouza Chuian Hithar, B/W 2-3Km from ChunianAllahba Rd.",
+   "city": "Chunian",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 530,
+   "name": "TAYYAB PETROLEUM SERVICE",
+   "address": "Mouza Adehorvey Qilla Naveed Singh, B/W 1316-1317KNational Highway Road",
+   "city": "Gujranwala",
+   "hsd": 270.74,
+   "pmg": 255.53
+  },
+  {
+   "sno": 531,
+   "name": "TOUQEER SHAH PETROLEUM SERVICE",
+   "address": "Plot Khasra no.135_2 Khewat No.222 Khatoni No.845 At Mouza 125_15L Km 2.7 from Mianchanu Byepass Tehsil Mianchanu Distt: Khanewal",
+   "city": "Khanewal",
+   "hsd": 270.25,
+   "pmg": 255.04
+  },
+  {
+   "sno": 532,
+   "name": "Township CNG Station",
+   "address": "Harīpur, Haripur, Khyber Pakhtunkhwa, Pakistan",
+   "city": "Haripur",
+   "hsd": 270.78,
+   "pmg": 255.57
+  },
+  {
+   "sno": 533,
+   "name": "TRIPPLE EM PETROLEUM SERVICE",
+   "address": "Mouza Garhi Awan, KM 50/51 Gujranwala Hafizabad Rd.",
+   "city": "Hafizabad",
+   "hsd": 270.22,
+   "pmg": 255.01
+  },
+  {
+   "sno": 534,
+   "name": "UMER KOT PETROLEUM SERVICES",
+   "address": "Plot # 6-8, Block 263/4, Deh Goraho, Chajro TalukaChajro Taluka Kunri",
+   "city": "Kunri",
+   "hsd": 274.29,
+   "pmg": 259.08
+  },
+  {
+   "sno": 535,
+   "name": "UMER SARFRAZ PETROLEUM SERVICE",
+   "address": "Wang Road Dist Rajan Pur",
+   "city": "Rajanpur",
+   "hsd": 271.81,
+   "pmg": 256.6
+  },
+  {
+   "sno": 536,
+   "name": "UNIQUE FILLING STATION (HARIPUR)",
+   "address": "Mouza Darwaish, District Haripur",
+   "city": "Haripur",
+   "hsd": 270.99,
+   "pmg": 255.78
+  },
+  {
+   "sno": 537,
+   "name": "UNITED CNG & FILLING STATION",
+   "address": "Mouza Jahangirabad, Khanewal Road, Opp.Pak Arab Fert.",
+   "city": "Multan",
+   "hsd": 270.35,
+   "pmg": 255.14
+  },
+  {
+   "sno": 538,
+   "name": "USMAN FILLING STATION",
+   "address": "At Mouza Jamber Kalan, Tehsil Pattoki, Dist. Kasur",
+   "city": "Pattoki",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 539,
+   "name": "UZAM FILLING STATION",
+   "address": "Dharme wala basir pur road depalpur Distt Okara",
+   "city": "Depalpur",
+   "hsd": 270.24,
+   "pmg": 255.03
+  },
+  {
+   "sno": 540,
+   "name": "Vishan Gir Petroleum Service",
+   "address": "Sawaii, Main Sanghar Road",
+   "city": "Sawaii",
+   "hsd": 270.91,
+   "pmg": 255.7
+  },
+  {
+   "sno": 541,
+   "name": "WAHAB TAREEN PETROLEUM SERVICE",
+   "address": "Mehmood kot qasba gujraat Distt Muzaffar Garh",
+   "city": "Muzaffargarh",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 542,
+   "name": "WAHEED UR REHMAN FILLING STATION",
+   "address": "Plot Khasra No.297_8_11 Khewat No.205_205 Khatooni No.526 on Noor pur Nauranga_Mubarakpur Chowk Bhatta Road in KM No.7_8 at Mouza Mubarakpur",
+   "city": "Bahawalpur",
+   "hsd": 271.77,
+   "pmg": 256.56
+  },
+  {
+   "sno": 543,
+   "name": "WALI FILLING STATION (T. T. SINGH)",
+   "address": "327 G Balair, Rajana Road, Distt T. T. Singh",
+   "city": "Toba Tek Singh",
+   "hsd": 270.9,
+   "pmg": 255.69
+  },
+  {
+   "sno": 544,
+   "name": "WALI MUHAMMAD PETROLEUM SERVICE",
+   "address": "Depalpur road renala khurd Distt Okara",
+   "city": "Renala Khurd",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 545,
+   "name": "WAQAR PETROLEUM SERVICES",
+   "address": "Survey No. 175, 176, Waggan Road Deh Bughti BalochTappo Bero Chandio",
+   "city": "Larkana",
+   "hsd": 270.63,
+   "pmg": 255.42
+  },
+  {
+   "sno": 546,
+   "name": "WAQAS FILLING STATION",
+   "address": "Mouza Waheed Baksh KLP Road, Sadiqabad Byepass",
+   "city": "Rahim Yar Khan",
+   "hsd": 271.92,
+   "pmg": 256.71
+  },
+  {
+   "sno": 547,
+   "name": "WARRAICH CNG & PETROLEUM SERVICE",
+   "address": "Khasra No 34 Khatooni No 984, Khewat No 701 Sook KKalan Jalalpur Rural Jalalpur Jattan Road",
+   "city": "Gujrat",
+   "hsd": 269.54,
+   "pmg": 254.33
+  },
+  {
+   "sno": 548,
+   "name": "WARRAICH PETROLEUM SERVICE",
+   "address": "Mouza Chak 25 (Janobi) Near Mangi Pul B/w 27-28Km from Sargodha Road,",
+   "city": "Sargodha",
+   "hsd": 270.69,
+   "pmg": 255.48
+  },
+  {
+   "sno": 549,
+   "name": "WAZIR SULTAN PETROLEUM SERVICE",
+   "address": "Mouza Kamalia, KM-1, Kamalia-Chichawatni Road",
+   "city": "Kamalia",
+   "hsd": 271.09,
+   "pmg": 255.88
+  },
+  {
+   "sno": 550,
+   "name": "YAQUOOB PETROLEUM SERVICE",
+   "address": "Pind dula bhatti Renala Khurd Distt Okara",
+   "city": "Renala Khurd",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 551,
+   "name": "YOSUF AFZAL PETROLEM SERVICES",
+   "address": "Kotla Band Ali, Jattoi-Juggiwala-Arbi RoadTehsil Jatoi",
+   "city": "Muzaffargarh",
+   "hsd": 270.69,
+   "pmg": 255.48
+  },
+  {
+   "sno": 552,
+   "name": "ZAFAR PETROLEUM SERVICE",
+   "address": "Adda Shakir, Khushab-Muzaffargarh Road Distt Jhang",
+   "city": "Jhang",
+   "hsd": 271.94,
+   "pmg": 256.73
+  },
+  {
+   "sno": 553,
+   "name": "ZAHEER PETROLEUM",
+   "address": "Mouza Tehsil Sheikhum, B/w 112-113Km from Kasur on Kasur - Kot Radha Kishan Road",
+   "city": "Kasur",
+   "hsd": 270.17,
+   "pmg": 254.96
+  },
+  {
+   "sno": 554,
+   "name": "ZAIB FILLING STATION",
+   "address": "Plot # 476, Sector-10, Bismillah Colony, Orangi Township",
+   "city": "Karachi",
+   "hsd": 269.5,
+   "pmg": 254.29
+  },
+  {
+   "sno": 555,
+   "name": "ZAIN PETROLEUM",
+   "address": "Pind Dadan Khan, Jhelum, Punjab",
+   "city": "Pind Dadan Khan",
+   "hsd": 270.93,
+   "pmg": 255.72
+  },
+  {
+   "sno": 556,
+   "name": "ZAKRIYA PETROLEUM SERVICE",
+   "address": "Mouza Faiz Khurd, B/W 20-21KM from Sheikhupuraon Sheikhupura Jaranwala Road, Tehsil Ferozwala",
+   "city": "Ferozwala",
+   "hsd": 269.81,
+   "pmg": 254.6
+  },
+  {
+   "sno": 557,
+   "name": "ZAM ZAM PETROLEUM SERVICE-MANDI BAHAUDDIN",
+   "address": "Mouza Chimman B/W 15-16Km from Mandi Bahauddinon Mandi Bahauddin - Malakwal Road",
+   "city": "Mandi Bahauddin",
+   "hsd": 270.7,
+   "pmg": 255.49
+  },
+  {
+   "sno": 558,
+   "name": "ZAM ZAMA PETROLEUM SERVICE",
+   "address": "Indus Highway, Bubak Town Survey 254, D Bakhtiarpur",
+   "city": "Bubak",
+   "hsd": 270.5,
+   "pmg": 255.29
+  },
+  {
+   "sno": 559,
+   "name": "ZAM ZAM PETROL PUMP",
+   "address": "Talpur - Dera Ghazi Khan Rd, Dera Ghazi Khan, Punjab, Pakistan",
+   "city": "Dera Ghazi Khan",
+   "hsd": 269.8,
+   "pmg": 254.59
+  },
+  {
+   "sno": 560,
+   "name": "ZAMAN FILLING STATION - SADIQABAD",
+   "address": "Khata No.7/7, Khatooni No. 23 to 32, Mouza Chak 32/NPTehsil Sadiqabad",
+   "city": "Sadiqabad",
+   "hsd": 272.19,
+   "pmg": 256.98
+  },
+  {
+   "sno": 561,
+   "name": "ZEESHAN PETROLEUM",
+   "address": "Mouza Joura B/W 19-20 Km from Authmuqam on Muzaffarabad / Authmuqam Road",
+   "city": "Muzaffarabad - Athmuqam",
+   "hsd": 268.38,
+   "pmg": 253.17
+  },
+  {
+   "sno": 562,
+   "name": "ZESHAAN PETROLEUM SERVICES",
+   "address": "Chacha Basti Chowk, Ahmad Pur East, Distt Bhawalpur",
+   "city": "Ahmedpur",
+   "hsd": 271.41,
+   "pmg": 256.2
+  },
+  {
+   "sno": 563,
+   "name": "ZUBAIR KHAN NASIR FILLING STATION",
+   "address": "Mouza Kot Khaira B/w 7/8 Km From Faisalabad/ JhangBhakkar Road Tehsil, dist Jhang",
+   "city": "Jhang",
+   "hsd": 271.04,
+   "pmg": 255.83
+  }
+ ]
+}

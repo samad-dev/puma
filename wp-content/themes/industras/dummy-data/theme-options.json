@@ -1,0 +1,20 @@
+{
+    "woocommerce_catalog_columns": "3",
+    "industras_options_woocommerce_archive_sidebar": "right",
+    "industras_options_wocommerce_column_list_view": "1",
+    "industras_options_single_product_content_meta": "[hfe_template id=\\'834\\']",
+    "industras_options_project_page": "122",
+    "industras_options_show_top_blog": "yes",
+    "industras_options_exclude_sticky": "yes",
+    "industras_options_blog_sidebar": "right",
+    "industras_options_top_blog_template": "top-blog",
+    "industras_options_blog_style": "standard",
+    "industras_options_blog_columns": "1",
+    "industras_options_blog_columns_laptop": "1",
+    "industras_options_woocommerce_product_hover": "none",
+    "industras_options_wocommerce_attribute": "",
+    "industras_options_wocommerce_single_style": "1",
+    "industras_options_wocommerce_single_sidebar": "",
+    "industras_options_single_product_gallery_layout": "horizontal",
+    "industras_options_blog_columns_tablet": "1"
+}

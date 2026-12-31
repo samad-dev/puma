@@ -1,0 +1,382 @@
+{
+ "meta": {
+  "company": "Puma Lubricants",
+  "title": "Retail Price List",
+  "effective_label": "1st June 2026",
+  "currency": "PKR",
+  "note": "Prices are inclusive of 18% GST",
+  "total": 41,
+  "source": "puma-lube-price-list-mrp-june-2026.pdf"
+ },
+ "data": [
+  {
+   "id": 1,
+   "category": "Motorcycle Oil (MCO)",
+   "product": "Puma 4T SUPER 20W50",
+   "api": "SG",
+   "sku": 0.7,
+   "price_litre": 1250.0,
+   "price_pack": 875.0
+  },
+  {
+   "id": 2,
+   "category": "Motorcycle Oil (MCO)",
+   "product": "Puma 4T SUPER 20W50",
+   "api": "SG",
+   "sku": 0.8,
+   "price_litre": 1268.75,
+   "price_pack": 1015.0
+  },
+  {
+   "id": 3,
+   "category": "Motorcycle Oil (MCO)",
+   "product": "Puma 4T SUPER 20W50",
+   "api": "SG",
+   "sku": 1.0,
+   "price_litre": 1230.0,
+   "price_pack": 1230.0
+  },
+  {
+   "id": 4,
+   "category": "Motorcycle Oil (MCO)",
+   "product": "Puma 4T Super 20W40",
+   "api": "SG",
+   "sku": 0.7,
+   "price_litre": 1228.57,
+   "price_pack": 860.0
+  },
+  {
+   "id": 5,
+   "category": "Motorcycle Oil (MCO)",
+   "product": "Puma 4T Super 20W40",
+   "api": "SG",
+   "sku": 1.0,
+   "price_litre": 1200.0,
+   "price_pack": 1200.0
+  },
+  {
+   "id": 6,
+   "category": "Motorcycle Oil (MCO)",
+   "product": "PUMA 2T (Plastic)",
+   "api": "SD",
+   "sku": 208.0,
+   "price_litre": 850.0,
+   "price_pack": 176800.0
+  },
+  {
+   "id": 7,
+   "category": "Motorcycle Oil (MCO)",
+   "product": "Puma (MP Oil)",
+   "api": "SD",
+   "sku": 20.0,
+   "price_litre": 845.0,
+   "price_pack": 16900.0
+  },
+  {
+   "id": 8,
+   "category": "Passenger Car Motor Oil (PCMO)",
+   "product": "Puma Synthetic 5W30 (Fully Syn)",
+   "api": "SN",
+   "sku": 3.0,
+   "price_litre": 1960.0,
+   "price_pack": 5880.0
+  },
+  {
+   "id": 9,
+   "category": "Passenger Car Motor Oil (PCMO)",
+   "product": "Puma Synthetic 5W30 (Fully Syn)",
+   "api": "SN",
+   "sku": 4.0,
+   "price_litre": 1960.0,
+   "price_pack": 7840.0
+  },
+  {
+   "id": 10,
+   "category": "Passenger Car Motor Oil (PCMO)",
+   "product": "Puma EXTRA 10W40 (Semi Syn)",
+   "api": "SN",
+   "sku": 3.0,
+   "price_litre": 1600.0,
+   "price_pack": 4800.0
+  },
+  {
+   "id": 11,
+   "category": "Passenger Car Motor Oil (PCMO)",
+   "product": "Puma EXTRA 10W40 (Semi Syn)",
+   "api": "SN",
+   "sku": 4.0,
+   "price_litre": 1600.0,
+   "price_pack": 6400.0
+  },
+  {
+   "id": 12,
+   "category": "Passenger Car Motor Oil (PCMO)",
+   "product": "Puma EXTRA 10W40 (Semi Syn)",
+   "api": "SN",
+   "sku": 208.0,
+   "price_litre": 1450.0,
+   "price_pack": 301600.0
+  },
+  {
+   "id": 13,
+   "category": "Passenger Car Motor Oil (PCMO)",
+   "product": "Puma SUPER 20W50",
+   "api": "SG",
+   "sku": 3.0,
+   "price_litre": 1420.0,
+   "price_pack": 4260.0
+  },
+  {
+   "id": 14,
+   "category": "Passenger Car Motor Oil (PCMO)",
+   "product": "Puma SUPER 20W50",
+   "api": "SG",
+   "sku": 4.0,
+   "price_litre": 1420.0,
+   "price_pack": 5680.0
+  },
+  {
+   "id": 15,
+   "category": "Passenger Car Motor Oil (PCMO)",
+   "product": "Puma SUPER 20W50",
+   "api": "SG",
+   "sku": 208.0,
+   "price_litre": 1225.0,
+   "price_pack": 254800.0
+  },
+  {
+   "id": 16,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma Oil 50",
+   "api": "CC",
+   "sku": 20.0,
+   "price_litre": 945.0,
+   "price_pack": 18900.0
+  },
+  {
+   "id": 17,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma Oil 50",
+   "api": "CC",
+   "sku": 208.0,
+   "price_litre": 935.0,
+   "price_pack": 194480.0
+  },
+  {
+   "id": 18,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD Mono SAE 50",
+   "api": "CD",
+   "sku": 4.0,
+   "price_litre": 1115.0,
+   "price_pack": 4460.0
+  },
+  {
+   "id": 19,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD MONO SAE 50 (Bucket)",
+   "api": "CD",
+   "sku": 8.0,
+   "price_litre": 1100.0,
+   "price_pack": 8800.0
+  },
+  {
+   "id": 20,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD Mono SAE 50",
+   "api": "CD",
+   "sku": 10.0,
+   "price_litre": 1115.0,
+   "price_pack": 11150.0
+  },
+  {
+   "id": 21,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD MONO SAE 50 (Bucket)",
+   "api": "CD",
+   "sku": 20.0,
+   "price_litre": 762.0,
+   "price_pack": 19800.0
+  },
+  {
+   "id": 22,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD Mono SAE 50",
+   "api": "CD",
+   "sku": 208.0,
+   "price_litre": 975.0,
+   "price_pack": 202800.0
+  },
+  {
+   "id": 23,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD 20W50",
+   "api": "CF-4",
+   "sku": 4.0,
+   "price_litre": 1200.0,
+   "price_pack": 4800.0
+  },
+  {
+   "id": 24,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD 20W50",
+   "api": "CF-4",
+   "sku": 6.0,
+   "price_litre": 1200.0,
+   "price_pack": 7200.0
+  },
+  {
+   "id": 25,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD 20W50",
+   "api": "CF-4",
+   "sku": 10.0,
+   "price_litre": 1200.0,
+   "price_pack": 12000.0
+  },
+  {
+   "id": 26,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD 20W50 (Bucket)",
+   "api": "CF 4",
+   "sku": 20.0,
+   "price_litre": 1125.0,
+   "price_pack": 22500.0
+  },
+  {
+   "id": 27,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD 20W50",
+   "api": "CF-4",
+   "sku": 208.0,
+   "price_litre": 1100.0,
+   "price_pack": 228800.0
+  },
+  {
+   "id": 28,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD SUPER 20W50",
+   "api": "CH-4",
+   "sku": 4.0,
+   "price_litre": 1320.0,
+   "price_pack": 5280.0
+  },
+  {
+   "id": 29,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD SUPER 20W50",
+   "api": "CH-4",
+   "sku": 10.0,
+   "price_litre": 1320.0,
+   "price_pack": 13200.0
+  },
+  {
+   "id": 30,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD SUPER 20W50",
+   "api": "CH-4",
+   "sku": 208.0,
+   "price_litre": 1250.0,
+   "price_pack": 260000.0
+  },
+  {
+   "id": 31,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD SUPER S 15W40",
+   "api": "CI-4",
+   "sku": 4.0,
+   "price_litre": 1345.0,
+   "price_pack": 5380.0
+  },
+  {
+   "id": 32,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD SUPER S 15W40",
+   "api": "CI-4",
+   "sku": 10.0,
+   "price_litre": 1345.0,
+   "price_pack": 13450.0
+  },
+  {
+   "id": 33,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD SUPER S 15W40",
+   "api": "CI-4",
+   "sku": 208.0,
+   "price_litre": 1270.0,
+   "price_pack": 264160.0
+  },
+  {
+   "id": 34,
+   "category": "Diesel Engine Oil (DEO)",
+   "product": "Puma HD SUPER S 20W50",
+   "api": "CI-4",
+   "sku": 208.0,
+   "price_litre": 1270.0,
+   "price_pack": 264160.0
+  },
+  {
+   "id": 35,
+   "category": "Hydraulic Oil",
+   "product": "Puma Hydraulic AW68 (Bucket)",
+   "api": "ISO VG 68",
+   "sku": 20.0,
+   "price_litre": 880.0,
+   "price_pack": 17600.0
+  },
+  {
+   "id": 36,
+   "category": "Hydraulic Oil",
+   "product": "Puma Hydraulic AW68",
+   "api": "ISO VG 68",
+   "sku": 208.0,
+   "price_litre": 1020.0,
+   "price_pack": 212160.0
+  },
+  {
+   "id": 37,
+   "category": "Hydraulic Oil",
+   "product": "Puma Hydraulic AW68 ULTRA",
+   "api": "ISO VG 68",
+   "sku": 20.0,
+   "price_litre": 1140.0,
+   "price_pack": 22800.0
+  },
+  {
+   "id": 38,
+   "category": "Hydraulic Oil",
+   "product": "Puma Hydraulic AW68 ULTRA",
+   "api": "ISO VG 68",
+   "sku": 208.0,
+   "price_litre": 1140.0,
+   "price_pack": 237120.0
+  },
+  {
+   "id": 39,
+   "category": "Transmission Oil",
+   "product": "Puma Gear Oil 85W140",
+   "api": "GL5",
+   "sku": 1.0,
+   "price_litre": 1325.0,
+   "price_pack": 1325.0
+  },
+  {
+   "id": 40,
+   "category": "Transmission Oil",
+   "product": "Puma Gear Oil 85W140",
+   "api": "GL5",
+   "sku": 3.0,
+   "price_litre": 1300.0,
+   "price_pack": 3900.0
+  },
+  {
+   "id": 41,
+   "category": "Transmission Oil",
+   "product": "Puma Gear Oil 85W140",
+   "api": "GL5",
+   "sku": 208.0,
+   "price_litre": 1200.0,
+   "price_pack": 249600.0
+  }
+ ]
+}

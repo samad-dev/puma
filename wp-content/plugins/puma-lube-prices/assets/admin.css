@@ -1,0 +1,23 @@
+/* Admin screens */
+.plp-wrap .plp-shortcode{padding:10px 14px;margin:14px 0}
+.plp-wrap .plp-shortcode p{margin:0 0 6px}
+.plp-wrap .plp-shortcode p:last-child{margin:0}
+
+.plp-upload-card{
+  background:#fff;border:1px solid #c3c4c7;border-left:4px solid #e2231a;
+  border-radius:3px;padding:4px 18px 10px;margin:18px 0 26px;max-width:860px;
+}
+.plp-upload-card h2{margin-top:14px}
+
+.plp-badge{
+  display:inline-block;background:#00944a;color:#fff;font-size:10px;font-weight:700;
+  letter-spacing:.1em;padding:2px 7px;border-radius:3px;margin-left:8px;vertical-align:2px;
+}
+.plp-active-row{background:#f0fbf4 !important}
+.plp-actions .button{margin-right:4px}
+.plp-actions .plp-delete{color:#b32d2e}
+.plp-actions .plp-delete:hover{color:#fff;background:#b32d2e;border-color:#b32d2e}
+
+table.plp-editor input{width:100%;font-size:13px;padding:3px 6px}
+table.plp-editor td{padding:4px 6px}
+table.plp-editor th{font-size:11px;letter-spacing:.06em;text-transform:uppercase}
